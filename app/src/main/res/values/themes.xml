@@ -1,0 +1,52 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.SPrunkee" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- TODO PRIMARY COLOR -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- TODO SECONDARY COLOR -->
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- TODO STATUS BAR COLOR -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <!-- TODO EXTENSIONS -->
+    </style>
+
+    <style name="Theme.PrankSoundAI" parent="Base.Theme.SPrunkee" />
+
+    <style name="Theme.Prank.FullScreen" parent="Base.Theme.SPrunkee">
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowDisablePreview">false</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+    </style>
+
+    <style name="AlertDialog" parent="@android:style/Theme.Translucent.NoTitleBar">
+        <item name="android:windowEnterAnimation">@anim/fade_in</item>
+        <item name="android:windowExitAnimation">@anim/fade_out</item>
+    </style>
+
+    <style name="LoadingDialog" parent="AlertDialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+
+    <style name="FadeTransition">
+        <item name="android:windowEnterAnimation">@anim/popup_show</item>
+        <item name="android:windowExitAnimation">@anim/popup_hide</item>
+    </style>
+
+    <style name="DialogFullScreen">
+        <item name="android:windowMinWidthMajor">100%</item>
+        <item name="android:windowMinWidthMinor">100%</item>
+    </style>
+
+    <style name="DialogModal" parent="Theme.AppCompat.DayNight.Dialog">
+        <item name="android:windowMinWidthMajor">65%</item>
+        <item name="android:windowMinWidthMinor">85%</item>
+    </style>
+
+</resources>

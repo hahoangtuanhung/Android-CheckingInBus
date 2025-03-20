@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:animateLayoutChanges="true"
+    android:background="@drawable/bg_app">
+
+    <com.devapp.xgame.common.TextOutlineView
+        android:id="@+id/title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:fontFamily="@font/grandstande_bold"
+        android:gravity="center"
+        android:text="@string/txt_result"
+        android:textColor="#F9850C"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:outlineColor="@color/white"
+        app:outlineSize="6dp" />
+
+    <ImageView
+        android:id="@+id/img_home"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/bg_ripple"
+        android:importantForAccessibility="no"
+        android:padding="5dp"
+        android:src="@drawable/ic_home"
+        app:layout_constraintBottom_toBottomOf="@+id/title"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/title"
+        app:tint="@color/white" />
+
+    <View
+        android:id="@+id/bg_items"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_items"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/title" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardVideo"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/bg_rate_dialog"
+        app:cardCornerRadius="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintDimensionRatio="9:16"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.7"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.55">
+
+        <androidx.media3.ui.AspectRatioFrameLayout
+            android:id="@+id/aspectRatioFrameLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:resize_mode="fit">
+
+            <TextureView
+                android:id="@id/videoView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+
+        </androidx.media3.ui.AspectRatioFrameLayout>
+    </androidx.cardview.widget.CardView>
+
+    <ImageView
+        android:id="@+id/btnZoom"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_margin="16dp"
+        android:translationZ="1000dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_zoom_in"
+        app:layout_constraintBottom_toBottomOf="@id/cardVideo"
+        app:layout_constraintEnd_toEndOf="@id/cardVideo" />
+
+    <TextView
+        android:id="@+id/btnCreateMore"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="32dp"
+        android:background="@drawable/bg_button_24"
+        android:fontFamily="@font/grandstande_bold"
+        android:gravity="center"
+        android:text="@string/txt_create_more"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintDimensionRatio="184:56"
+        app:layout_constraintEnd_toStartOf="@id/btnSetWallpaper"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/btnSetWallpaper"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/bg_button_24"
+        android:fontFamily="@font/grandstande_bold"
+        android:gravity="center"
+        android:text="@string/txt_set_wallpaper"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="@id/btnCreateMore"
+        app:layout_constraintDimensionRatio="184:56"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/btnCreateMore"
+        app:layout_constraintTop_toTopOf="@id/btnCreateMore" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

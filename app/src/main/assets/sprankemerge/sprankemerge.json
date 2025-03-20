@@ -1,0 +1,144 @@
+[
+  {
+    "id": "25_Raddy",
+    "thumb": "thumb_25_Raddy",
+    "name": "Raddy",
+    "anim": "",
+    "merge_character": [
+      {
+        "id": "28_Sky",
+        "thumb": "thumb_28_Sky",
+        "name": "Sky",
+        "anim": "",
+        "video": "video_Raddy_Sky"
+      }
+    ]
+  },
+  {
+    "id": "2_Vineria",
+    "thumb": "thumb_2_Vineria",
+    "name": "Vineria",
+    "anim": "",
+    "merge_character": [
+      {
+        "id": "13_MrBot",
+        "thumb": "thumb_13_MrBot",
+        "name": "Mr.Bot",
+        "anim": "",
+        "video": "video_MrBot_Vineria"
+      }
+    ]
+  },
+  {
+    "id": "22_Oren",
+    "thumb": "thumb_22_Oren",
+    "name": "Oren",
+    "anim": "",
+    "merge_character": [
+      {
+        "id": "35_Jevin",
+        "thumb": "thumb_35_Jevin",
+        "name": "Jevin",
+        "anim": "",
+        "video": "video_Oren_Jevin"
+      },
+      {
+        "id": "23_OWAKCX",
+        "thumb": "thumb_23_OWAKCX",
+        "name": "OWAKCX",
+        "anim": "",
+        "video": "video_Oren_OWAKCX"
+      }
+    ]
+  },
+  {
+    "id": "28_Sky",
+    "thumb": "thumb_28_Sky",
+    "name": "Sky",
+    "anim": "",
+    "merge_character": [
+      {
+        "id": "1_Brud",
+        "thumb": "thumb_1_Brud",
+        "name": "Brud",
+        "anim": "",
+        "video": "video_Sky_Brud"
+      }
+    ]
+  },
+  {
+    "id": "13_MrBot",
+    "thumb": "thumb_13_MrBot",
+    "name": "MrBot",
+    "anim": "",
+    "merge_character": [
+      {
+        "id": "32_Wenda",
+        "thumb": "thumb_32_Wenda",
+        "name": "Wenda",
+        "anim": "",
+        "video": "video_MrBot_Wenda"
+      }
+    ]
+  },
+  {
+    "id": "64_Bear",
+    "thumb": "64_Bear",
+    "name": "Bear",
+    "anim": "",
+    "merge_character": [
+      {
+        "id": "65_Guitar",
+        "thumb": "65_Guitar",
+        "name": "Guitar",
+        "anim": "",
+        "video": "video_Bear_Guitar"
+      }
+    ]
+  },
+  {
+    "id": "66_Eye",
+    "thumb": "66_Eye",
+    "name": "Eye",
+    "anim": "",
+    "merge_character": [
+      {
+        "id": "67_Rainbow",
+        "thumb": "67_Rainbow",
+        "name": "Rainbow",
+        "anim": "",
+        "video": "video_Eye_Rainbow"
+      }
+    ]
+  },
+  {
+    "id": "70_Red",
+    "thumb": "70_Red",
+    "name": "Red",
+    "anim": "",
+    "merge_character": [
+      {
+        "id": "71_Purple",
+        "thumb": "71_Purple",
+        "name": "Purple",
+        "anim": "",
+        "video": "video_Red_Purple"
+      }
+    ]
+  },
+  {
+    "id": "68_Disco",
+    "thumb": "68_Disco",
+    "name": "Disco",
+    "anim": "",
+    "merge_character": [
+      {
+        "id": "69_Blue",
+        "thumb": "69_Blue",
+        "name": "Blue",
+        "anim": "",
+        "video": "video_Disco_Blue"
+      }
+    ]
+  }
+]

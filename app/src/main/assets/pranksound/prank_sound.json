@@ -1,0 +1,261 @@
+[
+  {
+    "id": "1_Blue",
+    "name": "Blue",
+    "icon": "icon_1_Blue",
+    "sound": "https://dataresources.online/upload/project/AndroidSpanky/audio_1_Blue.wav",
+    "is_reward": false
+  },
+  {
+    "id": "2_Brud",
+    "name": "Brud",
+    "icon": "icon_2_Brud",
+    "sound": "https://dataresources.online/upload/project/AndroidSpanky/audio_2_Brown.wav",
+    "is_reward": false
+  },
+  {
+    "id": "3_MrBot",
+    "name": "Mr.Bot",
+    "icon": "icon_3_MrBot",
+    "sound": "https://dataresources.online/upload/project/AndroidSpanky/audio_3_Fun_Bot.wav",
+    "is_reward": false
+  },
+  {
+    "id": "4_Garnold",
+    "name": "Garnold",
+    "icon": "icon_4_Garnold",
+    "sound": "https://dataresources.online/upload/project/AndroidSpanky/audio_4_Gold.wav",
+    "is_reward": false
+  },
+  {
+    "id": "5_Grey",
+    "name": "Grey",
+    "icon": "icon_5_Grey",
+    "sound": "https://dataresources.online/upload/project/AndroidSpanky/audio_5_Grey.wav",
+    "is_reward": false
+  },
+  {
+    "id": "6_Vineria",
+    "name": "Vineria",
+    "icon": "icon_6_Vineria",
+    "sound": "https://dataresources.online/upload/project/AndroidSpanky/audio_6_Green.wav",
+    "is_reward": false
+  },
+  {
+    "id": "7_Owakcx",
+    "name": "Owakcx",
+    "icon": "icon_7_Owakcx",
+    "sound": "https://dataresources.online/upload/project/AndroidSpanky/audio_7_Lime.wav",
+    "is_reward": false
+  },
+  {
+    "id": "8_Mr.Computer",
+    "name": "Mr.Computer",
+    "icon": "icon_8_MrComputer",
+    "sound": "https://dataresources.online/upload/project/AndroidSpanky/audio_8_MRFun_Computer.wav",
+    "is_reward": false
+  },
+  {
+    "id": "9_Sun",
+    "name": "Sun",
+    "icon": "icon_9_Sun",
+    "sound": "https://dataresources.online/upload/project/AndroidSpanky/audio_9_MrSun.wav",
+    "is_reward": false
+  },
+  {
+    "id": "10_Oren",
+    "name": "Oren",
+    "icon": "icon_10_Oren",
+    "sound": "https://dataresources.online/upload/project/AndroidSpanky/audio_10_Orange.wav",
+    "is_reward": false
+  },
+  {
+    "id": "11_Pinki",
+    "name": "Pinki",
+    "icon": "icon_11_Pinki",
+    "sound": "https://dataresources.online/upload/project/AndroidSpanky/audio_11_Pink.wav",
+    "is_reward": false
+  },
+  {
+    "id": "12_Durple",
+    "name": "Durple",
+    "icon": "icon_12_Durple",
+    "sound": "https://dataresources.online/upload/project/AndroidSpanky/audio_12_Purple.wav",
+    "is_reward": false
+  },
+  {
+    "id": "13_Raddy",
+    "name": "Raddy",
+    "icon": "icon_13_Raddy",
+    "sound": "https://dataresources.online/upload/project/AndroidSpanky/audio_13_Red.wav",
+    "is_reward": false
+  },
+  {
+    "id": "14_Clukr",
+    "name": "Clukr",
+    "icon": "icon_14_Clukr",
+    "sound": "https://dataresources.online/upload/project/AndroidSpanky/audio_14_Silver.wav",
+    "is_reward": false
+  },
+  {
+    "id": "15_Sky",
+    "name": "Sky",
+    "icon": "icon_15_Sky",
+    "sound": "https://dataresources.online/upload/project/AndroidSpanky/audio_15_Sky_Blue.wav",
+    "is_reward": false
+  },
+  {
+    "id": "16_Tunner",
+    "name": "Tunner",
+    "icon": "icon_16_Tunner",
+    "sound": "https://dataresources.online/upload/project/AndroidSpanky/audio_16_Tan.wav",
+    "is_reward": false
+  },
+  {
+    "id": "17_Mr.Tree",
+    "name": "Mr.Tree",
+    "icon": "icon_17_MrTree",
+    "sound": "https://dataresources.online/upload/project/AndroidSpanky/audio_17_Tree.wav",
+    "is_reward": false
+  },
+  {
+    "id": "18_Wenda",
+    "name": "Wenda",
+    "icon": "icon_18_Wenda",
+    "sound": "https://dataresources.online/upload/project/AndroidSpanky/audio_18_While.wav",
+    "is_reward": false
+  },
+  {
+    "id": "19_Simon",
+    "name": "Simon",
+    "icon": "icon_19_Simon",
+    "sound": "https://dataresources.online/upload/project/AndroidSpanky/audio_19_Yellow.wav",
+    "is_reward": false
+  },
+  {
+    "id": "21_Durpla",
+    "name": "Durpla",
+    "icon": "1_Durpla",
+    "sound": "1_Durpla",
+    "is_reward": false
+  },
+  {
+    "id": "22_Pinkie",
+    "name": "Pinkie",
+    "icon": "2_Pinkie",
+    "sound": "2_Pinkie",
+    "is_reward": false
+  },
+  {
+    "id": "23_Radder",
+    "name": "Radder",
+    "icon": "3_Radder",
+    "sound": "3_Radder",
+    "is_reward": false
+  },
+  {
+    "id": "24_Clukar",
+    "name": "Clukar",
+    "icon": "4_Clukar",
+    "sound": "4_Clukar",
+    "is_reward": false
+  },
+  {
+    "id": "25_Skylo",
+    "name": "Skylo",
+    "icon": "5_Skylo",
+    "sound": "5_Skylo",
+    "is_reward": false
+  },
+  {
+    "id": "26_Javin",
+    "name": "Javin",
+    "icon": "6_Javin",
+    "sound": "6_Javin",
+    "is_reward": false
+  },
+  {
+    "id": "27_Semon",
+    "name": "Semon",
+    "icon": "7_Semon",
+    "sound": "7_Semon",
+    "is_reward": false
+  },
+  {
+    "id": "28_Wener",
+    "name": "Wener",
+    "icon": "8_Wener",
+    "sound": "8_Wener",
+    "is_reward": false
+  },
+  {
+    "id": "29_Greyo",
+    "name": "Greyo",
+    "icon": "9_Greyo",
+    "sound": "9_Greyo",
+    "is_reward": false
+  },
+  {
+    "id": "30_Bruden",
+    "name": "Bruden",
+    "icon": "10_Bruden",
+    "sound": "10_Bruden",
+    "is_reward": false
+  },
+  {
+    "id": "31_MrTry",
+    "name": "MrTry",
+    "icon": "11_MrTry",
+    "sound": "11_MrTry",
+    "is_reward": false
+  },
+  {
+    "id": "32_MrSunny",
+    "name": "MrSunny",
+    "icon": "12_MrSunny",
+    "sound": "12_MrSunny",
+    "is_reward": false
+  },
+  {
+    "id": "33_Tenner",
+    "name": "Tenner",
+    "icon": "13_Tenner",
+    "sound": "13_Tenner",
+    "is_reward": false
+  },
+  {
+    "id": "34_Oreny",
+    "name": "Oreny",
+    "icon": "14_Oreny",
+    "sound": "14_Oreny",
+    "is_reward": false
+  },
+  {
+    "id": "35_Bluck",
+    "name": "Bluck",
+    "icon": "15_Bluck",
+    "sound": "15_Bluck",
+    "is_reward": false
+  },
+  {
+    "id": "36_Owakco",
+    "name": "Owakco",
+    "icon": "16_Owakco",
+    "sound": "16_Owakco",
+    "is_reward": false
+  },
+  {
+    "id": "37_Vineron",
+    "name": "Vineron",
+    "icon": "17_Vineron",
+    "sound": "17_Vineron",
+    "is_reward": false
+  },
+  {
+    "id": "38_MrBotty",
+    "name": "MrBotty",
+    "icon": "18_MrBotty",
+    "sound": "18_MrBotty",
+    "is_reward": false
+  }
+]

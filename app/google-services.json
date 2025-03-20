@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "546038425013",
+    "project_id": "app-puzzle-9b0c1",
+    "storage_bucket": "app-puzzle-9b0c1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:546038425013:android:04c0a11c702ff153cb65fc",
+        "android_client_info": {
+          "package_name": "com.app.test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1cGV5BXwjD3YOhc8NsTnwlmibYun8_3g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

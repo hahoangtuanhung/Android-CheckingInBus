@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+        <variable
+            name="isPlaying"
+            type="Boolean" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_app">
+
+        <com.devapp.xgame.common.TextOutlineView
+            android:id="@+id/title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="40dp"
+            android:fontFamily="@font/grandstande_bold"
+            android:gravity="center"
+            android:text="@string/title_fake_messenger"
+            android:textColor="#F9850C"
+            android:textSize="24sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:outlineColor="@color/white"
+            app:outlineSize="6dp" />
+
+        <ImageView
+            android:id="@+id/img_close"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="15dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_ripple"
+            android:importantForAccessibility="no"
+            android:padding="5dp"
+            android:src="@drawable/ic_back"
+            app:layout_constraintBottom_toBottomOf="@+id/title"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/title"
+            app:tint="@color/white" />
+
+        <View
+            android:id="@+id/bg_items"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_items"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/title" />
+
+        <ImageView
+            android:id="@+id/bg_img_player"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="40dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/bg_prank_sound_player"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/bg_items"
+            app:layout_constraintWidth_percent="0.74" />
+
+        <ImageView
+            android:id="@+id/img_tap_to_start"
+            android:layout_width="130dp"
+            android:layout_height="0dp"
+            android:layout_marginBottom="-20dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/img_tap_to_start"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@id/bg_img_player"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <androidx.constraintlayout.utils.widget.ImageFilterView
+            android:id="@+id/img_item"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:scaleType="centerCrop"
+            app:layout_constraintBottom_toBottomOf="@id/bg_img_player"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintEnd_toEndOf="@id/bg_img_player"
+            app:layout_constraintStart_toStartOf="@id/bg_img_player"
+            app:layout_constraintTop_toTopOf="@id/bg_img_player"
+            app:layout_constraintWidth_percent="0.33"
+            app:round="100dp" />
+
+        <ImageView
+            android:id="@+id/img_play_pause"
+            android:layout_width="64dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="34dp"
+            android:background="@drawable/bg_ripple"
+            android:importantForAccessibility="no"
+            android:padding="3dp"
+            android:src="@{isPlaying ? @drawable/ic_pause : @drawable/ic_play }"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintEnd_toEndOf="@id/bg_img_player"
+            app:layout_constraintStart_toStartOf="@id/bg_img_player"
+            app:layout_constraintTop_toBottomOf="@id/bg_img_player"
+            app:tint="#9E59E8" />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/switch_loop"
+            android:layout_width="44dp"
+            android:layout_height="22dp"
+            android:layout_marginEnd="25dp"
+            app:layout_constraintBottom_toBottomOf="@id/img_play_pause"
+            app:layout_constraintEnd_toStartOf="@id/img_play_pause"
+            app:layout_constraintStart_toEndOf="@id/txt_loop"
+            app:layout_constraintTop_toTopOf="@id/img_play_pause" />
+
+        <TextView
+            android:id="@+id/txt_loop"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="5dp"
+            android:fontFamily="@font/grandstander_medium"
+            android:text="@string/action_loop"
+            android:textColor="#9956E1"
+            android:textSize="15sp"
+            app:layout_constraintBottom_toBottomOf="@id/switch_loop"
+            app:layout_constraintEnd_toStartOf="@id/switch_loop"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/switch_loop" />
+
+
+        <SeekBar
+            android:id="@+id/seekBar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="34dp"
+            android:layout_marginTop="24dp"
+            android:paddingStart="0dp"
+            android:paddingEnd="0dp"
+            android:progressDrawable="@drawable/seek_bar_style"
+            android:progressTint="#9956E1"
+            android:thumbTint="#9956E1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/img_play_pause" />
+
+        <ImageView
+            android:id="@+id/img_volume_up"
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:background="@drawable/bg_ripple"
+            android:importantForAccessibility="no"
+            android:paddingVertical="7dp"
+            android:paddingStart="7dp"
+            android:paddingEnd="0dp"
+            android:src="@drawable/ic_volume_up"
+            app:layout_constraintEnd_toEndOf="@id/seekBar"
+            app:layout_constraintTop_toBottomOf="@id/seekBar" />
+
+        <ImageView
+            android:id="@+id/img_volume_down"
+            android:layout_width="37.5dp"
+            android:layout_height="37.5dp"
+            android:background="@drawable/bg_ripple"
+            android:importantForAccessibility="no"
+            android:paddingStart="0dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="7dp"
+            android:paddingBottom="7dp"
+            android:src="@drawable/ic_volume_down"
+            app:layout_constraintStart_toStartOf="@id/seekBar"
+            app:layout_constraintTop_toBottomOf="@id/seekBar" />
+
+        <View
+            android:id="@+id/dim_screen"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#0D000000" />
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/dot_loader"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            app:layout_constraintBottom_toBottomOf="@id/img_item"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintEnd_toEndOf="@id/img_item"
+            app:layout_constraintStart_toStartOf="@id/img_item"
+            app:layout_constraintTop_toTopOf="@id/img_item"
+            app:lottie_autoPlay="true"
+            app:lottie_loop="true"
+            app:lottie_rawRes="@raw/anim_video_player_buffering" />
+
+        <FrameLayout
+            android:id="@+id/lo_native_ad"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_app">
+
+    <com.devapp.xgame.common.TextOutlineView
+        android:id="@+id/title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:fontFamily="@font/grandstande_bold"
+        android:gravity="center"
+        android:paddingHorizontal="5dp"
+        android:text="@string/text_setting"
+        android:textColor="#F9850C"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:outlineColor="@color/white"
+        app:outlineSize="6dp" />
+
+    <ImageView
+        android:id="@+id/back_image"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_marginStart="16dp"
+        android:importantForAccessibility="no"
+        android:padding="3dp"
+        android:src="@drawable/ic_back"
+        app:layout_constraintBottom_toBottomOf="@id/title"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/title" />
+
+    <View
+        android:id="@+id/bg_items"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_items"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/title" />
+
+    <com.devapp.xgame.common.TextOutlineView
+        android:id="@+id/text_general"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginEnd="24dp"
+        android:fontFamily="@font/grandstander_medium"
+        android:paddingHorizontal="5dp"
+        android:text="@string/text_about"
+        android:textColor="@color/white"
+        android:textSize="22sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/title"
+        app:outlineColor="#9357DF"
+        app:outlineSize="4dp" />
+
+    <View
+        android:id="@+id/bg_rate_us"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_setting"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/text_general" />
+
+    <ImageView
+        android:id="@+id/ic_voice_history"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_marginStart="16dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_setting_rate_us"
+        app:layout_constraintBottom_toBottomOf="@id/bg_rate_us"
+        app:layout_constraintStart_toStartOf="@id/bg_rate_us"
+        app:layout_constraintTop_toTopOf="@id/bg_rate_us" />
+
+    <TextView
+        android:id="@+id/text_voice_his"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="8dp"
+        android:ellipsize="end"
+        android:fontFamily="@font/grandstander_medium"
+        android:maxLines="1"
+        android:text="@string/rate_us_on_play_store"
+        android:textColor="@color/gray_7F7F7F"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="@id/ic_voice_history"
+        app:layout_constraintEnd_toEndOf="@id/bg_rate_us"
+        app:layout_constraintStart_toEndOf="@id/ic_voice_history"
+        app:layout_constraintTop_toTopOf="@id/ic_voice_history" />
+
+    <View
+        android:id="@+id/bg_share"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_setting"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/bg_rate_us" />
+
+    <ImageView
+        android:id="@+id/ic_share"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_marginStart="16dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_setting_share"
+        app:layout_constraintBottom_toBottomOf="@id/bg_share"
+        app:layout_constraintStart_toStartOf="@id/bg_share"
+        app:layout_constraintTop_toTopOf="@id/bg_share" />
+
+    <TextView
+        android:id="@+id/share_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="8dp"
+        android:ellipsize="end"
+        android:fontFamily="@font/grandstander_medium"
+        android:maxLines="1"
+        android:text="@string/share_this_app"
+        android:textColor="@color/gray_7F7F7F"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="@id/ic_share"
+        app:layout_constraintEnd_toEndOf="@id/bg_share"
+        app:layout_constraintStart_toEndOf="@id/ic_share"
+        app:layout_constraintTop_toTopOf="@id/ic_share" />
+
+    <View
+        android:id="@+id/bg_feedback"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_setting"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/bg_share" />
+
+    <ImageView
+        android:id="@+id/ic_feedback"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_marginStart="16dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_setting_feed_back"
+        app:layout_constraintBottom_toBottomOf="@id/bg_feedback"
+        app:layout_constraintStart_toStartOf="@id/bg_feedback"
+        app:layout_constraintTop_toTopOf="@id/bg_feedback" />
+
+    <TextView
+        android:id="@+id/feedback_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="8dp"
+        android:ellipsize="end"
+        android:fontFamily="@font/grandstander_medium"
+        android:maxLines="1"
+        android:text="@string/send_feedback"
+        android:textColor="@color/gray_7F7F7F"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="@id/ic_feedback"
+        app:layout_constraintEnd_toEndOf="@id/bg_feedback"
+        app:layout_constraintStart_toEndOf="@id/ic_feedback"
+        app:layout_constraintTop_toTopOf="@id/ic_feedback" />
+
+    <View
+        android:id="@+id/bg_language"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_setting"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/bg_feedback" />
+
+    <ImageView
+        android:id="@+id/ic_language"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_marginStart="16dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_setting_lanuage"
+        app:layout_constraintBottom_toBottomOf="@id/bg_language"
+        app:layout_constraintStart_toStartOf="@id/bg_language"
+        app:layout_constraintTop_toTopOf="@id/bg_language" />
+
+    <TextView
+        android:id="@+id/language_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="8dp"
+        android:ellipsize="end"
+        android:fontFamily="@font/grandstander_medium"
+        android:maxLines="1"
+        android:text="@string/text_language"
+        android:textColor="@color/gray_7F7F7F"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="@id/ic_language"
+        app:layout_constraintEnd_toEndOf="@id/bg_language"
+        app:layout_constraintStart_toEndOf="@id/ic_language"
+        app:layout_constraintTop_toTopOf="@id/ic_language" />
+
+    <com.devapp.xgame.common.TextOutlineView
+        android:id="@+id/text_term_privacy"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="24dp"
+        android:fontFamily="@font/grandstander_medium"
+        android:paddingHorizontal="5dp"
+        android:text="@string/text_term_and_privacy"
+        android:textColor="@color/white"
+        android:textSize="22sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/bg_language"
+        app:outlineColor="#9357DF"
+        app:outlineSize="4dp" />
+
+    <View
+        android:id="@+id/bg_term_condition"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_setting"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/text_term_privacy" />
+
+    <ImageView
+        android:id="@+id/ic_term_condition"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_marginStart="16dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_setting_term_condition"
+        app:layout_constraintBottom_toBottomOf="@id/bg_term_condition"
+        app:layout_constraintStart_toStartOf="@id/bg_term_condition"
+        app:layout_constraintTop_toTopOf="@id/bg_term_condition" />
+
+    <TextView
+        android:id="@+id/term_condition_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="8dp"
+        android:ellipsize="end"
+        android:fontFamily="@font/grandstander_medium"
+        android:maxLines="1"
+        android:text="@string/term_and_condition"
+        android:textColor="@color/gray_7F7F7F"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="@id/ic_term_condition"
+        app:layout_constraintEnd_toEndOf="@id/bg_term_condition"
+        app:layout_constraintStart_toEndOf="@id/ic_term_condition"
+        app:layout_constraintTop_toTopOf="@id/ic_term_condition" />
+
+    <View
+        android:id="@+id/bg_privacy"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_setting"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/bg_term_condition" />
+
+    <ImageView
+        android:id="@+id/ic_privacy"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_marginStart="16dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_setting_privacy"
+        app:layout_constraintBottom_toBottomOf="@id/bg_privacy"
+        app:layout_constraintStart_toStartOf="@id/bg_privacy"
+        app:layout_constraintTop_toTopOf="@id/bg_privacy" />
+
+    <TextView
+        android:id="@+id/term_privacy"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="8dp"
+        android:ellipsize="end"
+        android:fontFamily="@font/grandstander_medium"
+        android:maxLines="1"
+        android:text="@string/text_privacy_policy"
+        android:textColor="@color/gray_7F7F7F"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="@id/ic_privacy"
+        app:layout_constraintEnd_toEndOf="@id/bg_privacy"
+        app:layout_constraintStart_toEndOf="@id/ic_privacy"
+        app:layout_constraintTop_toTopOf="@id/ic_privacy" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

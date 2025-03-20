@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.devapp.xgame.presentation.screen.splash.SplashFragment"
+        android:label="SplashFragment" />
+
+    <fragment
+        android:id="@+id/splashFragmentTest"
+        android:name="com.devapp.xgame.presentation.screen.splash.SplashFragmentTestt"
+        android:label="SplashFragment" />
+
+    <fragment
+        android:id="@+id/homeFakeCallFragment"
+        android:name="com.devapp.xgame.presentation.screen.main.fakecall.HomeFakeCallFragment"
+        android:label="HomeFakeCallFragment" />
+
+    <action
+        android:id="@+id/action_home"
+        app:destination="@+id/homeFragment"
+        app:enterAnim="@anim/enter_from_right"
+        app:exitAnim="@anim/exit_to_left"
+        app:popEnterAnim="@anim/enter_from_left"
+        app:popExitAnim="@anim/exit_to_right" />
+
+    <action
+        android:id="@+id/action_prank_details"
+        app:destination="@+id/prankSoundDetailsFrm"
+        app:enterAnim="@anim/enter_from_right"
+        app:exitAnim="@anim/exit_to_left"
+        app:popEnterAnim="@anim/enter_from_left"
+        app:popExitAnim="@anim/exit_to_right" />
+
+    <fragment
+        android:id="@+id/fakeCallFrm"
+        android:name="com.devapp.xgame.presentation.screen.main.fakecall.FakeCallFragment"
+        android:label="fakeCallFrm" />
+
+    <fragment
+        android:id="@+id/sprankeMergeFrm"
+        android:name="com.devapp.xgame.presentation.screen.main.sprankemerge.SprankeMergeFragment"
+        android:label="fakeCallFrm" />
+
+    <fragment
+        android:id="@+id/sprankeMergeResultFrm"
+        android:name="com.devapp.xgame.presentation.screen.main.sprankemerge.SprankeMergeResultFragment"
+        android:label="fakeCallResultFrm" />
+
+    <fragment
+        android:id="@+id/prankPlayerFrm"
+        android:name="com.devapp.xgame.presentation.screen.main.pranksound.PrankSoundPlayerFragment"
+        android:label="fakeCallFrm" />
+
+    <action
+        android:id="@+id/action_fake_call"
+        app:destination="@+id/fakeCallFrm"
+        app:enterAnim="@anim/enter_from_right"
+        app:exitAnim="@anim/exit_to_left"
+        app:popEnterAnim="@anim/enter_from_left"
+        app:popExitAnim="@anim/exit_to_right" />
+
+    <fragment
+        android:id="@+id/fakeMessengerFrm"
+        android:name="com.devapp.xgame.presentation.screen.main.messenger.FakeMessengerFragment"
+        android:label="fakeCallFrm" />
+
+    <fragment
+        android:id="@+id/prankSoundFrm"
+        android:name="com.devapp.xgame.presentation.screen.main.pranksound.PrankSoundFragment"
+        android:label="prankSoundFrm" />
+
+    <action
+        android:id="@+id/action_fake_mess"
+        app:destination="@+id/fakeMessengerFrm"
+        app:enterAnim="@anim/enter_from_right"
+        app:exitAnim="@anim/exit_to_left"
+        app:popEnterAnim="@anim/enter_from_left"
+        app:popExitAnim="@anim/exit_to_right" />
+
+    <fragment
+        android:id="@+id/editMessengerFragment"
+        android:name="com.devapp.xgame.presentation.screen.main.editmess.EditMessengerFragment"
+        android:label="textingFrm" />
+
+    <fragment
+        android:id="@+id/textingFrm"
+        android:name="com.devapp.xgame.presentation.screen.main.messenger.TextingFragment"
+        android:label="textingFrm" />
+
+    <dialog
+        android:id="@+id/fakeCallChooseTypeFrm"
+        android:name="com.devapp.xgame.presentation.screen.main.fakecall.FakeCallChooseTypeFragment"
+        android:label="fakeCallChooseTypeFrm" />
+
+    <action
+        android:id="@+id/action_fake_call_choose_type"
+        app:destination="@+id/fakeCallChooseTypeFrm"
+        app:enterAnim="@anim/enter_from_right"
+        app:exitAnim="@anim/exit_to_left"
+        app:popEnterAnim="@anim/enter_from_left"
+        app:popExitAnim="@anim/exit_to_right" />
+
+    <fragment
+        android:id="@+id/fakeCallWaitFrm"
+        android:name="com.devapp.xgame.presentation.screen.main.fakecall.FakeCallWaitingFragment"
+        android:label="fakeCallWaitFrm" />
+
+    <action
+        android:id="@+id/action_fake_call_wait"
+        app:destination="@+id/fakeCallWaitFrm"
+        app:enterAnim="@anim/enter_from_right"
+        app:exitAnim="@anim/exit_to_left"
+        app:popEnterAnim="@anim/enter_from_left"
+        app:popExitAnim="@anim/exit_to_right" />
+
+    <fragment
+        android:id="@+id/inFakeCallFrm"
+        android:name="com.devapp.xgame.presentation.screen.main.fakecall.InTheFakeCallFragment"
+        android:label="inFakeCallFrm" />
+
+    <fragment
+        android:id="@+id/fakeCallEndedFrm"
+        android:name="com.devapp.xgame.presentation.screen.main.fakecall.FakeCallEndedFragment"
+        android:label="inFakeCallFrm" />
+
+    <action
+        android:id="@+id/action_in_fake_call"
+        app:destination="@+id/inFakeCallFrm"
+        app:enterAnim="@anim/enter_from_right"
+        app:exitAnim="@anim/exit_to_left"
+        app:popEnterAnim="@anim/enter_from_left"
+        app:popExitAnim="@anim/exit_to_right" />
+
+    <fragment
+        android:id="@+id/settingFragment"
+        android:name="com.devapp.xgame.presentation.screen.main.setting.SettingFragment"
+        android:label="settingFragment" />
+
+    <action
+        android:id="@+id/action_setting"
+        app:destination="@+id/settingFragment"
+        app:enterAnim="@anim/enter_from_right"
+        app:exitAnim="@anim/exit_to_left"
+        app:popEnterAnim="@anim/enter_from_left"
+        app:popExitAnim="@anim/exit_to_right" />
+
+    <action
+        android:id="@+id/action_voice_changer_history"
+        app:destination="@+id/voiceChangerHistory"
+        app:enterAnim="@anim/enter_from_right"
+        app:exitAnim="@anim/exit_to_left"
+        app:popEnterAnim="@anim/enter_from_left"
+        app:popExitAnim="@anim/exit_to_right" />
+
+    <fragment
+        android:id="@+id/introFragment"
+        android:name="com.devapp.xgame.presentation.screen.splash.IntroFragment"
+        android:label="voiceChangerHistory" />
+
+    <action
+        android:id="@+id/action_intro"
+        app:destination="@+id/introFragment"
+        app:enterAnim="@anim/enter_from_right"
+        app:exitAnim="@anim/exit_to_left"
+        app:popEnterAnim="@anim/enter_from_left"
+        app:popExitAnim="@anim/exit_to_right" />
+
+    <dialog
+        android:id="@+id/action_fake_call_dialog"
+        android:name="com.devapp.xgame.presentation.screen.main.fakecall.FakeCallWaitingDialogFragment"
+        android:label="iapFragment" />
+
+    <fragment
+        android:id="@+id/webViewFragment"
+        android:name="com.devapp.xgame.presentation.screen.main.setting.webview.WebViewFragment"
+        android:label="fragment_web_view" />
+
+    <action
+        android:id="@+id/action_web_view"
+        app:destination="@id/webViewFragment"
+        app:enterAnim="@anim/enter_from_right"
+        app:exitAnim="@anim/exit_to_left"
+        app:popEnterAnim="@anim/enter_from_left"
+        app:popExitAnim="@anim/exit_to_right" />
+
+    <fragment
+        android:id="@+id/languageFragment"
+        android:name="com.devapp.xgame.presentation.screen.main.language.LanguageFragment"
+        android:label="fragment_language" />
+
+    <action
+        android:id="@+id/action_language"
+        app:destination="@id/languageFragment"
+        app:enterAnim="@anim/enter_from_right"
+        app:exitAnim="@anim/exit_to_left"
+        app:popEnterAnim="@anim/enter_from_left"
+        app:popExitAnim="@anim/exit_to_right" />
+</navigation>

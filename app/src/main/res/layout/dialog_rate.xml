@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+        <import type="android.view.View" />
+
+        <variable
+            name="checkedStar"
+            type="Integer" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#80000000">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_percent="0.88">
+
+
+            <ImageView
+                android:id="@+id/bg"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginTop="64dp"
+                android:background="@drawable/bg_dialog_call_choose_type"
+                android:importantForAccessibility="no"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintDimensionRatio="352:312"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageView
+                android:id="@+id/image_illu"
+                android:layout_width="128dp"
+                android:layout_height="128dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/img_rate"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/message_rate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginTop="16dp"
+                android:fontFamily="@font/inter_semi_bold"
+                android:gravity="center"
+                android:text="@string/text_rate_des"
+                android:textColor="#372778"
+                android:textSize="14sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/image_illu" />
+
+            <androidx.constraintlayout.helper.widget.Flow
+                android:id="@+id/flow_star_rate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginTop="16dp"
+                android:orientation="horizontal"
+                app:constraint_referenced_ids="star_1,star_2,star_3,star_4,star_5"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/message_rate" />
+
+            <View
+                android:id="@+id/star_1"
+                isActivated="@{checkedStar >= 1}"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/rate_star_state" />
+
+            <View
+                android:id="@+id/star_2"
+                isActivated="@{checkedStar >= 2}"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/rate_star_state" />
+
+            <View
+                android:id="@+id/star_3"
+                isActivated="@{checkedStar >= 3}"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/rate_star_state" />
+
+            <View
+                android:id="@+id/star_4"
+                isActivated="@{checkedStar >= 4}"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/rate_star_state" />
+
+            <View
+                android:id="@+id/star_5"
+                isActivated="@{checkedStar >= 5}"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/rate_star_state" />
+
+            <TextView
+                android:id="@+id/button_left"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginEnd="12dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/bg_radius_20_grey"
+                android:fontFamily="@font/inter_semi_bold"
+                android:gravity="center"
+                android:text="Cancel"
+                android:textColor="#2F3030"
+                android:textSize="16sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/button_right"
+                app:layout_constraintStart_toStartOf="@id/star_1"
+                app:layout_constraintTop_toBottomOf="@id/flow_star_rate" />
+
+            <TextView
+                android:id="@+id/button_right"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_radius_20"
+                android:fontFamily="@font/inter_semi_bold"
+                android:gravity="center"
+                android:text="@string/text_rate"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                app:layout_constraintEnd_toEndOf="@id/star_5"
+                app:layout_constraintStart_toEndOf="@id/button_left"
+                app:layout_constraintTop_toTopOf="@id/button_left" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</layout>

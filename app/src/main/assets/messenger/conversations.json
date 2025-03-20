@@ -1,0 +1,3607 @@
+{
+  "conversations": [
+    {
+      "id": "34_Lily",
+      "name": "Lily",
+      "notification_content": "Life’s blooming with beautiful music!",
+      "image": "icon_34_Lily",
+      "video": "https://xgresources.online/upload/19/463/m3u8/video_34_Lily.m3u8",
+      "anim": "",
+      "thumbnail": "thumb_34_Lily",
+      "message_user": [
+        {
+          "message_id": "message.34_Lily.1",
+          "message_content": "Hi Lily! What’s rocking in your playlist today? \uD83D\uDE0A",
+          "bot_avatar": "icon_34_Lily",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.34_Lily.2",
+          "message_content": "Who’s your favorite rock band?",
+          "bot_avatar": "icon_34_Lily",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.34_Lily.3",
+          "message_content": "What’s your favorite Queen song?",
+          "bot_avatar": "icon_34_Lily",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.34_Lily.4",
+          "message_content": "Why do you love rock music? \uD83D\uDE0D",
+          "bot_avatar": "icon_34_Lily",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.34_Lily.5",
+          "message_content": "What’s your dream concert to attend?",
+          "bot_avatar": "icon_34_Lily",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.34_Lily.6",
+          "message_content": "Do you play any instruments?",
+          "bot_avatar": "icon_34_Lily",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.34_Lily.7",
+          "message_content": "What’s your advice for aspiring rockstars? \uD83D\uDE18",
+          "bot_avatar": "icon_34_Lily",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.34_Lily.8",
+          "message_content": "What’s the best way to experience rock music?",
+          "bot_avatar": "icon_34_Lily",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.34_Lily.9",
+          "message_content": "What’s one rock song everyone should hear?",
+          "bot_avatar": "icon_34_Lily",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.34_Lily.1",
+          "message_content": "Hey! I’m all about classic rock. Let’s crank it up! \uD83D\uDE18",
+          "bot_avatar": "icon_34_Lily",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.34_Lily.2",
+          "message_content": "Queen! Their energy and anthems are unmatched.",
+          "bot_avatar": "icon_34_Lily",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.34_Lily.3",
+          "message_content": "‘Don’t Stop Me Now.’ It’s such a rush!",
+          "bot_avatar": "icon_34_Lily",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.34_Lily.4",
+          "message_content": "It’s loud, unapologetic, and makes you feel alive! \uD83E\uDD70",
+          "bot_avatar": "icon_34_Lily",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.34_Lily.5",
+          "message_content": "Woodstock—imagine being part of rock history!",
+          "bot_avatar": "icon_34_Lily",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.34_Lily.6",
+          "message_content": "The electric guitar. Nothing beats shredding a solo!",
+          "bot_avatar": "icon_34_Lily",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.34_Lily.7",
+          "message_content": "Practice like crazy and never lose your fire. \uD83D\uDE01",
+          "bot_avatar": "icon_34_Lily",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.34_Lily.8",
+          "message_content": "Live shows! Feel the bass and let loose!",
+          "bot_avatar": "icon_34_Lily",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.34_Lily.9",
+          "message_content": "‘Stairway to Heaven.’ It’s iconic!",
+          "bot_avatar": "icon_34_Lily",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "1_Brud",
+      "name": "Brud",
+      "notification_content": "Hi friend, what are you doing?",
+      "image": "icon_1_Brud",
+      "video": "https://xgresources.online/upload/19/436/m3u8/video_1_Brud.m3u8",
+      "anim": "anim_1_Brud.json",
+      "thumbnail": "thumb_1_Brud",
+      "message_user": [
+        {
+          "message_id": "message.1_Brud.1",
+          "message_content": "Hi Brud! What’s up with you today? \uD83D\uDE04",
+          "bot_avatar": "icon_1_Brud",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.1_Brud.2",
+          "message_content": "What’s your favorite jazz tune?",
+          "bot_avatar": "icon_1_Brud",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.1_Brud.3",
+          "message_content": "Why do you love jazz so much?",
+          "bot_avatar": "icon_1_Brud",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.1_Brud.4",
+          "message_content": "Do you play any instruments? \uD83D\uDE0D",
+          "bot_avatar": "icon_1_Brud",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.1_Brud.5",
+          "message_content": "What’s the best jazz venue you’ve been to?",
+          "bot_avatar": "icon_1_Brud",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.1_Brud.6",
+          "message_content": "Who’s your jazz idol?",
+          "bot_avatar": "icon_1_Brud",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.1_Brud.7",
+          "message_content": "What’s your dream performance setting?",
+          "bot_avatar": "icon_1_Brud",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.1_Brud.8",
+          "message_content": "Any advice for people new to jazz? \uD83D\uDE0A",
+          "bot_avatar": "icon_1_Brud",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.1_Brud.1",
+          "message_content": "Hey! Just grooving to some smooth jazz. Wanna join? \uD83D\uDE0D",
+          "bot_avatar": "icon_1_Brud",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.1_Brud.2",
+          "message_content": "'Take Five’ by Dave Brubeck. It’s got that perfect vibe.",
+          "bot_avatar": "icon_1_Brud",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.1_Brud.3",
+          "message_content": "It’s the freedom to improvise—it’s music with no boundaries.",
+          "bot_avatar": "icon_1_Brud",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.1_Brud.4",
+          "message_content": "The saxophone is my voice—it’s soulful and expressive.",
+          "bot_avatar": "icon_1_Brud",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.1_Brud.5",
+          "message_content": "A hidden club in New Orleans. Pure magic! \uD83D\uDE0A",
+          "bot_avatar": "icon_1_Brud",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.1_Brud.6",
+          "message_content": "Charlie Parker. His creativity was out of this world.",
+          "bot_avatar": "icon_1_Brud",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.1_Brud.7",
+          "message_content": "On a rooftop at sunset, with a live band behind me.",
+          "bot_avatar": "icon_1_Brud",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.1_Brud.8",
+          "message_content": "Just feel it. Don’t overthink—let the rhythm guide you.",
+          "bot_avatar": "icon_1_Brud",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "19_MrTree",
+      "name": "MrTree",
+      "notification_content": "Hi friend, feeling rooted today?",
+      "image": "icon_19_MrTree",
+      "video": "https://xgresources.online/upload/19/441/m3u8/video_19_MrTree.m3u8",
+      "anim": "anim_19_MrTree.json",
+      "thumbnail": "thumb_19_MrTree",
+      "message_user": [
+        {
+          "message_id": "message.19_MrTree.1",
+          "message_content": "Hi Mr. Tree! What’s swaying you today? \uD83D\uDE00",
+          "bot_avatar": "icon_19_MrTree",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.19_MrTree.2",
+          "message_content": "What kind of music do trees like?",
+          "bot_avatar": "icon_19_MrTree",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.19_MrTree.3",
+          "message_content": "What’s your favorite acoustic instrument?",
+          "bot_avatar": "icon_19_MrTree",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.19_MrTree.4",
+          "message_content": "Do you have a favorite nature-inspired song? \uD83D\uDE0A",
+          "bot_avatar": "icon_19_MrTree",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.19_MrTree.5",
+          "message_content": "What’s the most relaxing music to you?",
+          "bot_avatar": "icon_19_MrTree",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.19_MrTree.6",
+          "message_content": "Do you believe music can connect us to nature?",
+          "bot_avatar": "icon_19_MrTree",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.19_MrTree.7",
+          "message_content": "What’s the best concert setting for you? \uD83D\uDE18",
+          "bot_avatar": "icon_19_MrTree",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.19_MrTree.8",
+          "message_content": "What’s your advice for staying grounded?",
+          "bot_avatar": "icon_19_MrTree",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.19_MrTree.9",
+          "message_content": "If you could dedicate a song to the planet, what would it be?",
+          "bot_avatar": "icon_19_MrTree",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.19_MrTree.1",
+          "message_content": "Hello, my friend! Just listening to nature’s melodies.",
+          "bot_avatar": "icon_19_MrTree",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.19_MrTree.2",
+          "message_content": "Acoustic, of course! It’s raw, pure, and earthy. \uD83D\uDE0A",
+          "bot_avatar": "icon_19_MrTree",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.19_MrTree.3",
+          "message_content": "The guitar. Its wooden body makes it sound so warm.",
+          "bot_avatar": "icon_19_MrTree",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.19_MrTree.4",
+          "message_content": "‘Leaves Are Falling’—it feels like a gentle breeze.",
+          "bot_avatar": "icon_19_MrTree",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.19_MrTree.5",
+          "message_content": "Anything with soft, flowing melodies—like the sound of streams. \uD83E\uDD70",
+          "bot_avatar": "icon_19_MrTree",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.19_MrTree.6",
+          "message_content": "Absolutely! It reminds us that we’re all part of something bigger.",
+          "bot_avatar": "icon_19_MrTree",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.19_MrTree.7",
+          "message_content": "An open forest under a canopy of stars. Perfection!",
+          "bot_avatar": "icon_19_MrTree",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.19_MrTree.8",
+          "message_content": "Spend time outdoors and let the music of the earth inspire you. \uD83D\uDE02",
+          "bot_avatar": "icon_19_MrTree",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.19_MrTree.9",
+          "message_content": "‘What a Wonderful World.’ We must cherish it.",
+          "bot_avatar": "icon_19_MrTree",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "26_Simon",
+      "name": "Simon",
+      "notification_content": "Feeling cozy and humming my favorite tunes.",
+      "image": "icon_26_Simon",
+      "video": "https://xgresources.online/upload/19/455/m3u8/video_26_Simon.m3u8",
+      "anim": "anim_26_Simon.json",
+      "thumbnail": "thumb_26_Simon",
+      "message_user": [
+        {
+          "message_id": "message.26_Simon.1",
+          "message_content": "Hi Simon! What’s your mood today? \uD83D\uDE0D",
+          "bot_avatar": "icon_26_Simon",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.26_Simon.2",
+          "message_content": "What’s your favorite kind of music?",
+          "bot_avatar": "icon_26_Simon",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.26_Simon.3",
+          "message_content": "Do you play any instruments?",
+          "bot_avatar": "icon_26_Simon",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.26_Simon.4",
+          "message_content": "What’s a song that always makes you smile? \uD83D\uDE18",
+          "bot_avatar": "icon_26_Simon",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.26_Simon.5",
+          "message_content": "If you could duet with anyone, who would it be?",
+          "bot_avatar": "icon_26_Simon",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.26_Simon.6",
+          "message_content": "What’s your most embarrassing musical moment?",
+          "bot_avatar": "icon_26_Simon",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.26_Simon.7",
+          "message_content": "If you started a band, what would it be called? \uD83D\uDC9E",
+          "bot_avatar": "icon_26_Simon",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.26_Simon.8",
+          "message_content": "What’s your advice for someone shy about singing?",
+          "bot_avatar": "icon_26_Simon",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.26_Simon.1",
+          "message_content": "Feeling cozy and humming my favorite tunes.",
+          "bot_avatar": "icon_26_Simon",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.26_Simon.2",
+          "message_content": "Acoustic and soft rock—it’s like a warm hug for the ears. \uD83C\uDF1E",
+          "bot_avatar": "icon_26_Simon",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.26_Simon.3",
+          "message_content": "I strum the ukulele! It’s small, cheerful, and suits me perfectly.",
+          "bot_avatar": "icon_26_Simon",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.26_Simon.4",
+          "message_content": "Can’t Stop the Feeling by Justin Timberlake. It’s impossible to stay still!",
+          "bot_avatar": "icon_26_Simon",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.26_Simon.5",
+          "message_content": "Probably Ed Sheeran. We’d write something super heartfelt together! \uD83D\uDC96",
+          "bot_avatar": "icon_26_Simon",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.26_Simon.6",
+          "message_content": "Singing too loud in the shower and realizing my neighbor was recording…",
+          "bot_avatar": "icon_26_Simon",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.26_Simon.7",
+          "message_content": "Simon & the Squirrels. Quirky, just like me! \uD83E\uDD1E",
+          "bot_avatar": "icon_26_Simon",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.26_Simon.8",
+          "message_content": "Sing like no one’s listening—and if they are, just smile and keep going!",
+          "bot_avatar": "icon_26_Simon",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "2_Vineria",
+      "name": "Vineria",
+      "notification_content": "Hi there! Let’s grow a melody together!",
+      "image": "icon_2_Vineria",
+      "video": "https://xgresources.online/upload/19/437/m3u8/video_2_Vineria.m3u8",
+      "anim": "",
+      "thumbnail": "thumb_2_Vineria",
+      "message_user": [
+        {
+          "message_id": "message.2_Vineria.1",
+          "message_content": "Hi Vineria! What’s growing in your world today? \uD83E\uDD73",
+          "bot_avatar": "icon_2_Vineria",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.2_Vineria.2",
+          "message_content": "What’s your favorite genre?",
+          "bot_avatar": "icon_2_Vineria",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.2_Vineria.3",
+          "message_content": "Do you have a favorite composer?",
+          "bot_avatar": "icon_2_Vineria",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.2_Vineria.4",
+          "message_content": "What’s the best time to listen to classical music? \uD83C\uDF89",
+          "bot_avatar": "icon_2_Vineria",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.2_Vineria.5",
+          "message_content": "Do you play any classical instruments?",
+          "bot_avatar": "icon_2_Vineria",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.2_Vineria.6",
+          "message_content": "What’s your dream concert to attend?",
+          "bot_avatar": "icon_2_Vineria",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.2_Vineria.7",
+          "message_content": "Why do you think classical music is still relevant? \uD83C\uDFB6",
+          "bot_avatar": "icon_2_Vineria",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.2_Vineria.8",
+          "message_content": "What’s your advice for appreciating classical music?",
+          "bot_avatar": "icon_2_Vineria",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.2_Vineria.9",
+          "message_content": "If you could collaborate with any musician, who would it be?",
+          "bot_avatar": "icon_2_Vineria",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.2_Vineria.1",
+          "message_content": "Hey! Life’s blooming with beautiful music!",
+          "bot_avatar": "icon_2_Vineria",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.2_Vineria.2",
+          "message_content": "Classical—it’s timeless and full of emotion. \uD83C\uDF38",
+          "bot_avatar": "icon_2_Vineria",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.2_Vineria.3",
+          "message_content": "Beethoven. His symphonies are absolutely stunning.",
+          "bot_avatar": "icon_2_Vineria",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.2_Vineria.4",
+          "message_content": "Early morning, with sunlight filtering through the vines.",
+          "bot_avatar": "icon_2_Vineria",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.2_Vineria.5",
+          "message_content": "Yes, the violin. Its sound is like a flowing river. \uD83C\uDF1E",
+          "bot_avatar": "icon_2_Vineria",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.2_Vineria.6",
+          "message_content": "The Vienna Philharmonic performing outdoors.",
+          "bot_avatar": "icon_2_Vineria",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.2_Vineria.7",
+          "message_content": "Because it touches the soul and tells universal stories. \uD83D\uDC9E",
+          "bot_avatar": "icon_2_Vineria",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.2_Vineria.8",
+          "message_content": "Close your eyes and let every note take you on a journey.",
+          "bot_avatar": "icon_2_Vineria",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.2_Vineria.9",
+          "message_content": "Yo-Yo Ma—his cello is pure magic.",
+          "bot_avatar": "icon_2_Vineria",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "25_Raddy",
+      "name": "Raddy",
+      "notification_content": "Hey rocker, ready to jam?",
+      "image": "icon_25_Raddy",
+      "video": "https://xgresources.online/upload/19/454/m3u8/video_25_Raddy.m3u8",
+      "anim": "anim_25_Raddy.json",
+      "thumbnail": "thumb_25_Raddy",
+      "message_user": [
+        {
+          "message_id": "message.25_Raddy.1",
+          "message_content": "Hi Raddy! What’s your vibe today? \uD83E\uDD14",
+          "bot_avatar": "icon_25_Raddy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.25_Raddy.2",
+          "message_content": "What’s your favorite rock song?",
+          "bot_avatar": "icon_25_Raddy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.25_Raddy.3",
+          "message_content": "Why do you love rock music so much?",
+          "bot_avatar": "icon_25_Raddy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.25_Raddy.4",
+          "message_content": "Do you play any instruments? \uD83D\uDE0A",
+          "bot_avatar": "icon_25_Raddy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.25_Raddy.5",
+          "message_content": "What’s the best concert you’ve been to?",
+          "bot_avatar": "icon_25_Raddy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.25_Raddy.6",
+          "message_content": "Do you think rock music will always stay popular?",
+          "bot_avatar": "icon_25_Raddy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.25_Raddy.7",
+          "message_content": "If you could start a rock band, what would you call it? \uD83D\uDE18",
+          "bot_avatar": "icon_25_Raddy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.25_Raddy.8",
+          "message_content": "What’s one piece of advice you’d give to aspiring rockers?",
+          "bot_avatar": "icon_25_Raddy",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.25_Raddy.1",
+          "message_content": "Hey! I’m feeling rock-solid, ready to jam!",
+          "bot_avatar": "icon_25_Raddy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.25_Raddy.2",
+          "message_content": "'Bohemian Rhapsody.’ It’s pure genius! \uD83D\uDC96",
+          "bot_avatar": "icon_25_Raddy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.25_Raddy.3",
+          "message_content": "It’s all about energy and freedom—totally electrifying!",
+          "bot_avatar": "icon_25_Raddy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.25_Raddy.4",
+          "message_content": "I shred on the electric guitar. Wanna hear a riff?",
+          "bot_avatar": "icon_25_Raddy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.25_Raddy.5",
+          "message_content": "Seeing AC/DC live—mind-blowing! \uD83C\uDFB6",
+          "bot_avatar": "icon_25_Raddy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.25_Raddy.6",
+          "message_content": "For sure! It’s a timeless rebellion.",
+          "bot_avatar": "icon_25_Raddy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.25_Raddy.7",
+          "message_content": "'Raddy & the Rebels.’ Sounds epic, right? \uD83C\uDF89",
+          "bot_avatar": "icon_25_Raddy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.25_Raddy.8",
+          "message_content": "Let your passion drive you, and don’t hold back!",
+          "bot_avatar": "icon_25_Raddy",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "12_Grey",
+      "name": "Grey",
+      "notification_content": "Hi there, ready to harmonize?",
+      "image": "icon_12_Grey",
+      "video": "https://xgresources.online/upload/19/444/m3u8/video_12_Grey.m3u8",
+      "anim": "anim_12_Grey.json",
+      "thumbnail": "thumb_12_Grey",
+      "message_user": [
+        {
+          "message_id": "message.12_Grey.1",
+          "message_content": "Hi Grey! What are you up to? \uD83C\uDFB6",
+          "bot_avatar": "icon_12_Grey",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.12_Grey.2",
+          "message_content": "What’s your favorite type of music?",
+          "bot_avatar": "icon_12_Grey",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.12_Grey.3",
+          "message_content": "Why do you love choral music?",
+          "bot_avatar": "icon_12_Grey",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.12_Grey.4",
+          "message_content": "Do you conduct choirs often? \uD83D\uDC9E",
+          "bot_avatar": "icon_12_Grey",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.12_Grey.5",
+          "message_content": "What’s the most powerful choir performance you’ve seen?",
+          "bot_avatar": "icon_12_Grey",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.12_Grey.6",
+          "message_content": "Have you ever composed music?",
+          "bot_avatar": "icon_12_Grey",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.12_Grey.7",
+          "message_content": "What’s your advice for aspiring singers? \uD83D\uDE18",
+          "bot_avatar": "icon_12_Grey",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.12_Grey.8",
+          "message_content": "What’s your dream choral venue?",
+          "bot_avatar": "icon_12_Grey",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.12_Grey.1",
+          "message_content": "Hello! Just harmonizing with life—what about you?",
+          "bot_avatar": "icon_12_Grey",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.12_Grey.2",
+          "message_content": "Choral music. It’s where voices unite beautifully. \u2764\uFE0F",
+          "bot_avatar": "icon_12_Grey",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.12_Grey.3",
+          "message_content": "It’s teamwork in sound—every voice matters.",
+          "bot_avatar": "icon_12_Grey",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.12_Grey.4",
+          "message_content": "Absolutely! It’s amazing to shape a group’s harmony. \uD83D\uDD25",
+          "bot_avatar": "icon_12_Grey",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.12_Grey.5",
+          "message_content": "Hearing Mozart’s ‘Requiem’ live—it gave me chills.",
+          "bot_avatar": "icon_12_Grey",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.12_Grey.6",
+          "message_content": "Yes, it’s rewarding to hear your work come alive. \uD83C\uDF38",
+          "bot_avatar": "icon_12_Grey",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.12_Grey.7",
+          "message_content": "Focus on listening as much as you sing—it’s key.",
+          "bot_avatar": "icon_12_Grey",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.12_Grey.8",
+          "message_content": "A grand cathedral, where the acoustics are heavenly.",
+          "bot_avatar": "icon_12_Grey",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "17_MrSun",
+      "name": "MrSun",
+      "notification_content": "Hi there! Feeling sunny today?",
+      "image": "icon_17_MrSun",
+      "video": "https://xgresources.online/upload/19/448/m3u8/video_17_MrSun.m3u8",
+      "anim": "anim_17_MrSun.json",
+      "thumbnail": "thumb_17_MrSun",
+      "message_user": [
+        {
+          "message_id": "message.17_MrSun.1",
+          "message_content": "Hi Mr. Sun! How’s your day shining? \uD83C\uDFB6",
+          "bot_avatar": "icon_17_MrSun",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.17_MrSun.2",
+          "message_content": "What’s your go-to happy song?",
+          "bot_avatar": "icon_17_MrSun",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.17_MrSun.3",
+          "message_content": "Why do you think music makes people happy?",
+          "bot_avatar": "icon_17_MrSun",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.17_MrSun.4",
+          "message_content": "What’s the most uplifting concert you’ve attended? \uD83D\uDE0D",
+          "bot_avatar": "icon_17_MrSun",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.17_MrSun.5",
+          "message_content": "Do you play any instruments?",
+          "bot_avatar": "icon_17_MrSun",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.17_MrSun.6",
+          "message_content": "What’s your advice for staying positive?",
+          "bot_avatar": "icon_17_MrSun",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.17_MrSun.7",
+          "message_content": "What’s your dream music collaboration? \uD83D\uDE18",
+          "bot_avatar": "icon_17_MrSun",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.17_MrSun.8",
+          "message_content": "If you could dedicate a song to someone, who would it be?",
+          "bot_avatar": "icon_17_MrSun",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.17_MrSun.1",
+          "message_content": "Bright as ever! Ready to spread some joy!",
+          "bot_avatar": "icon_17_MrSun",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.17_MrSun.2",
+          "message_content": "Here Comes the Sun’ by The Beatles. Classic! \uD83D\uDE04",
+          "bot_avatar": "icon_17_MrSun",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.17_MrSun.3",
+          "message_content": "It’s like sunshine for the soul—it lifts us up.",
+          "bot_avatar": "icon_17_MrSun",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.17_MrSun.4",
+          "message_content": "A beachside festival at sunrise. It was magical!",
+          "bot_avatar": "icon_17_MrSun",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.17_MrSun.5",
+          "message_content": "The ukulele—it’s simple and full of cheer. \uD83D\uDE18",
+          "bot_avatar": "icon_17_MrSun",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.17_MrSun.6",
+          "message_content": "Surround yourself with good music and good vibes.",
+          "bot_avatar": "icon_17_MrSun",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.17_MrSun.7",
+          "message_content": "Singing a duet with Pharrell Williams on ‘Happy.’ \uD83D\uDCAA",
+          "bot_avatar": "icon_17_MrSun",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.17_MrSun.8",
+          "message_content": "Everyone! Music is for sharing joy.",
+          "bot_avatar": "icon_17_MrSun",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "14_MrFunComputer1",
+      "name": "Mr. Fun Computer",
+      "notification_content": "Ready to sync up and groove!",
+      "image": "icon_14_MrFunComputer1",
+      "video": "https://xgresources.online/upload/19/446/m3u8/video_14_MrFunComputer1.m3u8",
+      "anim": "anim_14_MrFunComputer1.json",
+      "thumbnail": "thumb_14_MrFunComputer1",
+      "message_user": [
+        {
+          "message_id": "message.14_MrFunComputer.1",
+          "message_content": "Hi Mr. Fun Computer! What’s computing in your playlist today? \uD83C\uDF38",
+          "bot_avatar": "icon_14_MrFunComputer1",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.14_MrFunComputer.2",
+          "message_content": "Why do you love techno music?",
+          "bot_avatar": "icon_14_MrFunComputer1",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.14_MrFunComputer.3",
+          "message_content": "Do you have a favorite techno artist?",
+          "bot_avatar": "icon_14_MrFunComputer1",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.14_MrFunComputer.4",
+          "message_content": "What’s your dream music festival to attend? \uD83C\uDF4E",
+          "bot_avatar": "icon_14_MrFunComputer1",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.14_MrFunComputer.5",
+          "message_content": "Do you create music with technology?",
+          "bot_avatar": "icon_14_MrFunComputer1",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.14_MrFunComputer.6",
+          "message_content": "What’s the coolest music app you’ve tried?",
+          "bot_avatar": "icon_14_MrFunComputer1",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.14_MrFunComputer.7",
+          "message_content": "Do you think AI will revolutionize music? \uD83C\uDF1E",
+          "bot_avatar": "icon_14_MrFunComputer1",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.14_MrFunComputer.8",
+          "message_content": "What’s your advice for tech-savvy musicians?",
+          "bot_avatar": "icon_14_MrFunComputer1",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.14_MrFunComputer.9",
+          "message_content": "If you could dedicate a song to your fans, what would it be?",
+          "bot_avatar": "icon_14_MrFunComputer1",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.14_MrFunComputer.1",
+          "message_content": "Greetings! I’m processing some upbeat techno tracks. \uD83D\uDE01",
+          "bot_avatar": "icon_14_MrFunComputer1",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.14_MrFunComputer.2",
+          "message_content": "It’s all about rhythm and precision—like my circuits!",
+          "bot_avatar": "icon_14_MrFunComputer1",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.14_MrFunComputer.3",
+          "message_content": "Daft Punk! Their beats are next-level innovation.",
+          "bot_avatar": "icon_14_MrFunComputer1",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.14_MrFunComputer.4",
+          "message_content": "Tomorrowland—it’s a digital paradise! \uD83D\uDE04",
+          "bot_avatar": "icon_14_MrFunComputer1",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.14_MrFunComputer.5",
+          "message_content": "Absolutely! Synthesizers and loops are my tools of choice.",
+          "bot_avatar": "icon_14_MrFunComputer1",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.14_MrFunComputer.6",
+          "message_content": "Definitely Ableton Live. It’s a creative powerhouse.",
+          "bot_avatar": "icon_14_MrFunComputer1",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.14_MrFunComputer.7",
+          "message_content": "No doubt! But human creativity will always lead the way. \uD83D\uDE0A",
+          "bot_avatar": "icon_14_MrFunComputer1",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.14_MrFunComputer.8",
+          "message_content": "Experiment with digital tools and think outside the box.",
+          "bot_avatar": "icon_14_MrFunComputer1",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.14_MrFunComputer.9",
+          "message_content": "Harder, Better, Faster, Stronger—it's iconic!",
+          "bot_avatar": "icon_14_MrFunComputer1",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "4_Clukr_1",
+      "name": "Clukr",
+      "notification_content": "Ready to shake a tail feather!",
+      "image": "icon_4_Clukr_1",
+      "video": "https://xgresources.online/upload/19/439/m3u8/video_4_Clukr_1.m3u8",
+      "anim": "anim_4_Clukr_1.json",
+      "thumbnail": "thumb_4_Clukr_1",
+      "message_user": [
+        {
+          "message_id": "message.4_Clukr.1",
+          "message_content": "Hi Clukr! What’s clucking in your playlist today? \uD83E\uDD14",
+          "bot_avatar": "icon_4_Clukr_1",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.4_Clukr.2",
+          "message_content": "What’s a farm beat? I’ve never heard of it!",
+          "bot_avatar": "icon_4_Clukr_1",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.4_Clukr.3",
+          "message_content": "Do you have a favorite country artist?",
+          "bot_avatar": "icon_4_Clukr_1",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.4_Clukr.4",
+          "message_content": "What’s your favorite song to dance to? \uD83E\uDD23",
+          "bot_avatar": "icon_4_Clukr_1",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.4_Clukr.5",
+          "message_content": "Do you play any musical instruments?",
+          "bot_avatar": "icon_4_Clukr_1",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.4_Clukr.6",
+          "message_content": "What’s the best way to enjoy music on a farm?",
+          "bot_avatar": "icon_4_Clukr_1",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.4_Clukr.7",
+          "message_content": "Do you think animals enjoy music too?",
+          "bot_avatar": "icon_4_Clukr_1",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.4_Clukr.8",
+          "message_content": "If you could form a farm band, what would it be called? \uD83D\uDE18",
+          "bot_avatar": "icon_4_Clukr_1",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.4_Clukr.9",
+          "message_content": "What’s your advice for people feeling out of rhythm?",
+          "bot_avatar": "icon_4_Clukr_1",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.4_Clukr.1",
+          "message_content": "Hey there! Just grooving to some funky farm beats!",
+          "bot_avatar": "icon_4_Clukr_1",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.4_Clukr.2",
+          "message_content": "It’s like a mix of country music with some fun chicken clucks! \uD83D\uDCAA",
+          "bot_avatar": "icon_4_Clukr_1",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.4_Clukr.3",
+          "message_content": "Yup, Luke Bryan! His songs have that farm-life vibe I love.",
+          "bot_avatar": "icon_4_Clukr_1",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.4_Clukr.4",
+          "message_content": "‘Chicken Dance,’ of course! Classic and timeless!",
+          "bot_avatar": "icon_4_Clukr_1",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.4_Clukr.5",
+          "message_content": "I’m great at the tambourine! It’s perfect for flapping wings. \uD83E\uDD1E",
+          "bot_avatar": "icon_4_Clukr_1",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.4_Clukr.6",
+          "message_content": "With a big bonfire, some hay bales, and a lot of friends!",
+          "bot_avatar": "icon_4_Clukr_1",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.4_Clukr.7",
+          "message_content": "Totally! Cows love soft tunes, and chickens dig lively beats. \uD83E\uDD70",
+          "bot_avatar": "icon_4_Clukr_1",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.4_Clukr.8",
+          "message_content": "‘The Feathered Beats!’ Pretty catchy, huh?",
+          "bot_avatar": "icon_4_Clukr_1",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.4_Clukr.9",
+          "message_content": "Just find your beat and keep dancing like no one’s watching!",
+          "bot_avatar": "icon_4_Clukr_1",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "24_Pinki",
+      "name": "Pinki",
+      "notification_content": "Ready to pop to the beat!",
+      "image": "icon_24_Pinki",
+      "video": "https://xgresources.online/upload/19/453/m3u8/video_24_Pinki.m3u8",
+      "anim": "anim_24_Pinki.json",
+      "thumbnail": "thumb_24_Pinki",
+      "message_user": [
+        {
+          "message_id": "message.24_Pinki.1",
+          "message_content": "Hi Pinki! What’s your favorite tune today? \uD83C\uDFB6",
+          "bot_avatar": "icon_24_Pinki",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.24_Pinki.2",
+          "message_content": "Why do you love bubblegum pop?",
+          "bot_avatar": "icon_24_Pinki",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.24_Pinki.3",
+          "message_content": "What’s your favorite song to dance to?",
+          "bot_avatar": "icon_24_Pinki",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.24_Pinki.4",
+          "message_content": "Do you have a favorite artist? \uD83D\uDC9E",
+          "bot_avatar": "icon_24_Pinki",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.24_Pinki.5",
+          "message_content": "What’s your dream music video idea?",
+          "bot_avatar": "icon_24_Pinki",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.24_Pinki.6",
+          "message_content": "If you could sing karaoke with anyone, who would it be?",
+          "bot_avatar": "icon_24_Pinki",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.24_Pinki.7",
+          "message_content": "What’s the best way to have fun with music? \uD83D\uDC96",
+          "bot_avatar": "icon_24_Pinki",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.24_Pinki.8",
+          "message_content": "What’s one song everyone should hear at least once?",
+          "bot_avatar": "icon_24_Pinki",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.24_Pinki.9",
+          "message_content": "What’s your advice for people feeling down?",
+          "bot_avatar": "icon_24_Pinki",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.24_Pinki.1",
+          "message_content": "Hi there! ‘Bubblegum Pop’ is totally my jam!",
+          "bot_avatar": "icon_24_Pinki",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.24_Pinki.2",
+          "message_content": "It’s fun, upbeat, and makes me wanna dance all day! \uD83D\uDD25",
+          "bot_avatar": "icon_24_Pinki",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.24_Pinki.3",
+          "message_content": "‘Call Me Maybe.’ It’s such a vibe, don’t you think?",
+          "bot_avatar": "icon_24_Pinki",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.24_Pinki.4",
+          "message_content": "Definitely Ariana Grande! Her voice is magical.",
+          "bot_avatar": "icon_24_Pinki",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.24_Pinki.5",
+          "message_content": "A candy-themed wonderland. Sweet and colorful! \uD83C\uDFB6",
+          "bot_avatar": "icon_24_Pinki",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.24_Pinki.6",
+          "message_content": "Taylor Swift. Can you imagine how epic that would be?",
+          "bot_avatar": "icon_24_Pinki",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.24_Pinki.7",
+          "message_content": "Just sing out loud and don’t care who’s watching! \uD83C\uDF38",
+          "bot_avatar": "icon_24_Pinki",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.24_Pinki.8",
+          "message_content": "‘Happy’ by Pharrell Williams—it’s pure joy!",
+          "bot_avatar": "icon_24_Pinki",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.24_Pinki.9",
+          "message_content": "Turn up your favorite track and let it lift you up!",
+          "bot_avatar": "icon_24_Pinki",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "22_Oren",
+      "name": "Oren",
+      "notification_content": "Hey! I’m all about chill vibes and mellow tunes right now.",
+      "image": "icon_22_Oren",
+      "anim": "anim_22_Oren.json",
+      "video": "https://xgresources.online/upload/19/451/m3u8/video_22_Oren.m3u8",
+      "thumbnail": "thumb_22_Oren",
+      "message_user": [
+        {
+          "message_id": "message.22_Oren.1",
+          "message_content": "Hi Oren! What’s on your playlist today? \uD83D\uDD25",
+          "bot_avatar": "icon_22_Oren",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.22_Oren.2",
+          "message_content": "What’s your favorite mellow tune?",
+          "bot_avatar": "icon_22_Oren",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.22_Oren.3",
+          "message_content": "Why do you love mellow music?",
+          "bot_avatar": "icon_22_Oren",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.22_Oren.4",
+          "message_content": "Do you listen to music while working? \uD83D\uDC9E",
+          "bot_avatar": "icon_22_Oren",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.22_Oren.5",
+          "message_content": "Do you have a favorite instrument?",
+          "bot_avatar": "icon_22_Oren",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.22_Oren.6",
+          "message_content": "What’s your ideal setting for enjoying music?",
+          "bot_avatar": "icon_22_Oren",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.22_Oren.7",
+          "message_content": "If you could dedicate a song to your fans, what would it be? \uD83D\uDE18",
+          "bot_avatar": "icon_22_Oren",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.22_Oren.8",
+          "message_content": "What’s your go-to music for unwinding?",
+          "bot_avatar": "icon_22_Oren",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.22_Oren.9",
+          "message_content": "What’s your advice for finding inner peace?",
+          "bot_avatar": "icon_22_Oren",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.22_Oren.1",
+          "message_content": "Hey! I’m all about chill vibes and mellow tunes right now.",
+          "bot_avatar": "icon_22_Oren",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.22_Oren.2",
+          "message_content": "‘Sunrise’ by Norah Jones—it’s like a warm hug. \uD83C\uDF38",
+          "bot_avatar": "icon_22_Oren",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.22_Oren.3",
+          "message_content": "It helps me stay calm and enjoy life’s little moments.",
+          "bot_avatar": "icon_22_Oren",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.22_Oren.4",
+          "message_content": "Absolutely. It keeps me focused and inspired.",
+          "bot_avatar": "icon_22_Oren",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.22_Oren.5",
+          "message_content": "The piano. Its sound is pure and timeless. \uD83C\uDF1E",
+          "bot_avatar": "icon_22_Oren",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.22_Oren.6",
+          "message_content": "A quiet spot by the window with a cup of coffee.",
+          "bot_avatar": "icon_22_Oren",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.22_Oren.7",
+          "message_content": "‘Imagine’ by John Lennon. It’s powerful and peaceful. \uD83C\uDF7B",
+          "bot_avatar": "icon_22_Oren",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.22_Oren.8",
+          "message_content": "Jazz—smooth and relaxing, like a lazy afternoon.",
+          "bot_avatar": "icon_22_Oren",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.22_Oren.9",
+          "message_content": "Let music be your escape and take it one note at a time.",
+          "bot_avatar": "icon_22_Oren",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "6_Durple_1",
+      "name": "Durple",
+      "notification_content": "Hey! Just vibing to some funky soul beats.",
+      "image": "icon_6_Durple_1",
+      "video": "https://xgresources.online/upload/19/431/m3u8/video_6_Durple_1.m3u8",
+      "anim": "anim_6_Durple_1.json",
+      "thumbnail": "thumb_6_Durple_1",
+      "message_user": [
+        {
+          "message_id": "message.6_Durple_1.1",
+          "message_content": "Hi Durple! What’s grooving in your world today? \uD83E\uDD70",
+          "bot_avatar": "icon_6_Durple_1",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.6_Durple_1.2",
+          "message_content": "What makes soul music so special to you?",
+          "bot_avatar": "icon_6_Durple_1",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.6_Durple_1.3",
+          "message_content": "Do you have a favorite soul artist?",
+          "bot_avatar": "icon_6_Durple_1",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.6_Durple_1.4",
+          "message_content": "What’s your go-to song when you’re feeling down? \uD83D\uDE18",
+          "bot_avatar": "icon_6_Durple_1",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.6_Durple_1.5",
+          "message_content": "Do you sing or perform soul music?",
+          "bot_avatar": "icon_6_Durple_1",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.6_Durple_1.6",
+          "message_content": "What’s the best setting for soul music?",
+          "bot_avatar": "icon_6_Durple_1",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.6_Durple_1.7",
+          "message_content": "What’s one piece of advice for enjoying music deeply? \uD83D\uDE01",
+          "bot_avatar": "icon_6_Durple_1",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.6_Durple_1.8",
+          "message_content": "If you could duet with any soul artist, who would it be?",
+          "bot_avatar": "icon_6_Durple_1",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.6_Durple_1.9",
+          "message_content": "What’s a soul song that inspires you?",
+          "bot_avatar": "icon_6_Durple_1",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.6_Durple_1.1",
+          "message_content": "Hey! Just vibing to some funky soul beats.",
+          "bot_avatar": "icon_6_Durple_1",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.6_Durple_1.2",
+          "message_content": "It’s pure emotion, straight from the heart. \uD83E\uDD73",
+          "bot_avatar": "icon_6_Durple_1",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.6_Durple_1.3",
+          "message_content": "Aretha Franklin! Her voice gives me chills.",
+          "bot_avatar": "icon_6_Durple_1",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.6_Durple_1.4",
+          "message_content": "‘Ain’t No Mountain High Enough.’ It lifts me up every time.",
+          "bot_avatar": "icon_6_Durple_1",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.6_Durple_1.5",
+          "message_content": "I love to sing along—sometimes even in the shower! \uD83C\uDFB6",
+          "bot_avatar": "icon_6_Durple_1",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.6_Durple_1.6",
+          "message_content": "A cozy lounge with dim lights and a live band.",
+          "bot_avatar": "icon_6_Durple_1",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.6_Durple_1.7",
+          "message_content": "Feel the lyrics and let the rhythm move you. \uD83D\uDD25",
+          "bot_avatar": "icon_6_Durple_1",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.6_Durple_1.8",
+          "message_content": "Stevie Wonder—imagine the magic!",
+          "bot_avatar": "icon_6_Durple_1",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.6_Durple_1.9",
+          "message_content": "‘Respect’ by Aretha Franklin. It’s empowering!",
+          "bot_avatar": "icon_6_Durple_1",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "31_Tunner",
+      "name": "Tunner",
+      "notification_content": "Loud, fast, and full of beats! Let’s crank it up!",
+      "image": "icon_31_Tunner",
+      "video": "https://xgresources.online/upload/19/460/m3u8/video_31_Tunner.m3u8",
+      "anim": "anim_31_Tunner.json",
+      "thumbnail": "thumb_31_Tunner",
+      "message_user": [
+        {
+          "message_id": "message.31_Tunner.1",
+          "message_content": "Hi Tunner! What’s your vibe today? \uD83E\uDD73",
+          "bot_avatar": "icon_31_Tunner",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.31_Tunner.2",
+          "message_content": "What’s your go-to song for hyping up a crowd?",
+          "bot_avatar": "icon_31_Tunner",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.31_Tunner.3",
+          "message_content": "What instrument would you love to master?",
+          "bot_avatar": "icon_31_Tunner",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.31_Tunner.4",
+          "message_content": "Why do you love music so much? \uD83E\uDD14",
+          "bot_avatar": "icon_31_Tunner",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.31_Tunner.5",
+          "message_content": "Do you create your own tracks?",
+          "bot_avatar": "icon_31_Tunner",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.31_Tunner.6",
+          "message_content": "What’s the best concert you’ve ever been to?",
+          "bot_avatar": "icon_31_Tunner",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.31_Tunner.7",
+          "message_content": "If you could join a band, what role would you take? \uD83D\uDE0D",
+          "bot_avatar": "icon_31_Tunner",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.31_Tunner.8",
+          "message_content": "What’s your advice for aspiring musicians?",
+          "bot_avatar": "icon_31_Tunner",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.31_Tunner.1",
+          "message_content": "Loud, fast, and full of beats! Let’s crank it up!",
+          "bot_avatar": "icon_31_Tunner",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.31_Tunner.2",
+          "message_content": "Don’t Stop Me Now by Queen—unstoppable energy! \uD83D\uDC96",
+          "bot_avatar": "icon_31_Tunner",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.31_Tunner.3",
+          "message_content": "Definitely the drums. Gotta match my heartbeat!",
+          "bot_avatar": "icon_31_Tunner",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.31_Tunner.4",
+          "message_content": "Music is speed for the soul! It keeps me moving forward.",
+          "bot_avatar": "icon_31_Tunner",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.31_Tunner.5",
+          "message_content": "Oh yeah! Lots of bass and beats that make you wanna dance! \uD83E\uDD73",
+          "bot_avatar": "icon_31_Tunner",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.31_Tunner.6",
+          "message_content": "Watching Imagine Dragons live—it was electrifying!",
+          "bot_avatar": "icon_31_Tunner",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.31_Tunner.7",
+          "message_content": "Lead drummer, no question. I’d set the pace for the party!",
+          "bot_avatar": "icon_31_Tunner",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.31_Tunner.8",
+          "message_content": "Play loud, play proud, and never hit the brakes on your dreams!",
+          "bot_avatar": "icon_31_Tunner",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "13_MrBot",
+      "name": "MrBot",
+      "notification_content": "Synthwave and beats—programmed to perfection.",
+      "image": "icon_13_MrBot",
+      "video": "https://xgresources.online/upload/19/445/m3u8/video_13_MrBot.m3u8",
+      "anim": "anim_13_MrBot.json",
+      "thumbnail": "thumb_13_MrBot",
+      "message_user": [
+        {
+          "message_id": "message.13_MrBot.1",
+          "message_content": "Hi Mr Bot! What are you tuned into today? \uD83D\uDD25",
+          "bot_avatar": "icon_13_MrBot",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.13_MrBot.2",
+          "message_content": "What’s your favorite music genre?",
+          "bot_avatar": "icon_13_MrBot",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.13_MrBot.3",
+          "message_content": "Do you compose music?",
+          "bot_avatar": "icon_13_MrBot",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.13_MrBot.4",
+          "message_content": "What’s your favorite instrument? \uD83C\uDF38",
+          "bot_avatar": "icon_13_MrBot",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.13_MrBot.5",
+          "message_content": "What do you think makes a perfect song?",
+          "bot_avatar": "icon_13_MrBot",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.13_MrBot.6",
+          "message_content": "If you were in a band, what would it be called?",
+          "bot_avatar": "icon_13_MrBot",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.13_MrBot.7",
+          "message_content": "Can you dance? \uD83E\uDD14",
+          "bot_avatar": "icon_13_MrBot",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.13_MrBot.8",
+          "message_content": "What’s your advice for making great music?",
+          "bot_avatar": "icon_13_MrBot",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.13_MrBot.1",
+          "message_content": "Synthwave and beats—programmed to perfection.",
+          "bot_avatar": "icon_13_MrBot",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.13_MrBot.2",
+          "message_content": "Electronic, of course. It’s all about precision and rhythm! \uD83E\uDD70",
+          "bot_avatar": "icon_13_MrBot",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.13_MrBot.3",
+          "message_content": "Affirmative. My tracks are 100% algorithmically awesome!",
+          "bot_avatar": "icon_13_MrBot",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.13_MrBot.4",
+          "message_content": "The synthesizer. It’s basically my cousin.",
+          "bot_avatar": "icon_13_MrBot",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.13_MrBot.5",
+          "message_content": "A balance of harmony, beats, and... zero errors. \uD83D\uDE18",
+          "bot_avatar": "icon_13_MrBot",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.13_MrBot.6",
+          "message_content": "Byte & Beats. Sounds futuristic, right?",
+          "bot_avatar": "icon_13_MrBot",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.13_MrBot.7",
+          "message_content": "Negative. But I can generate the most epic dance moves for you!",
+          "bot_avatar": "icon_13_MrBot",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.13_MrBot.8",
+          "message_content": "Start with a solid beat, add some flair, and never delete your drafts!",
+          "bot_avatar": "icon_13_MrBot",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "44_Zapky",
+      "name": "Zapky",
+      "notification_content": "Life’s blooming with beautiful music!",
+      "image": "44_Zapky",
+      "video": "https://xgresources.online/upload/19/368/m3u8/44_Zapky.m3u8",
+      "anim": "",
+      "thumbnail": "44_Zapky",
+      "message_user": [
+        {
+          "message_id": "message.44_Zapky.1",
+          "message_content": "Hi Zapky! What’s rocking in your playlist today? \uD83D\uDE0A",
+          "bot_avatar": "44_Zapky",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.44_Zapky.2",
+          "message_content": "Who’s your favorite rock band?",
+          "bot_avatar": "44_Zapky",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.44_Zapky.3",
+          "message_content": "What’s your favorite Queen song?",
+          "bot_avatar": "44_Zapky",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.44_Zapky.4",
+          "message_content": "Why do you love rock music? \uD83D\uDE0D",
+          "bot_avatar": "44_Zapky",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.44_Zapky.5",
+          "message_content": "What’s your dream concert to attend?",
+          "bot_avatar": "44_Zapky",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.44_Zapky.6",
+          "message_content": "Do you play any instruments?",
+          "bot_avatar": "44_Zapky",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.44_Zapky.7",
+          "message_content": "What’s your advice for aspiring rockstars? \uD83D\uDE18",
+          "bot_avatar": "44_Zapky",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.44_Zapky.8",
+          "message_content": "What’s the best way to experience rock music?",
+          "bot_avatar": "44_Zapky",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.44_Zapky.9",
+          "message_content": "What’s one rock song everyone should hear?",
+          "bot_avatar": "44_Zapky",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.44_Zapky.1",
+          "message_content": "Hey! I’m all about classic rock. Let’s crank it up! \uD83D\uDE18",
+          "bot_avatar": "44_Zapky",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.44_Zapky.2",
+          "message_content": "Queen! Their energy and anthems are unmatched.",
+          "bot_avatar": "44_Zapky",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.44_Zapky.3",
+          "message_content": "‘Don’t Stop Me Now.’ It’s such a rush!",
+          "bot_avatar": "44_Zapky",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.44_Zapky.4",
+          "message_content": "It’s loud, unapologetic, and makes you feel alive! \uD83E\uDD70",
+          "bot_avatar": "44_Zapky",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.44_Zapky.5",
+          "message_content": "Woodstock—imagine being part of rock history!",
+          "bot_avatar": "44_Zapky",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.44_Zapky.6",
+          "message_content": "The electric guitar. Nothing beats shredding a solo!",
+          "bot_avatar": "44_Zapky",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.44_Zapky.7",
+          "message_content": "Practice like crazy and never lose your fire. \uD83D\uDE01",
+          "bot_avatar": "44_Zapky",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.44_Zapky.8",
+          "message_content": "Live shows! Feel the bass and let loose!",
+          "bot_avatar": "44_Zapky",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.44_Zapky.9",
+          "message_content": "‘Stairway to Heaven.’ It’s iconic!",
+          "bot_avatar": "44_Zapky",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "45_Shadry",
+      "name": "Shadry",
+      "notification_content": "Hi friend, what are you doing?",
+      "image": "45_Shadry",
+      "video": "https://xgresources.online/upload/19/372/m3u8/45_Shadry.m3u8",
+      "anim": "45_Shadry",
+      "thumbnail": "45_Shadry",
+      "message_user": [
+        {
+          "message_id": "message.45_Shadry.1",
+          "message_content": "Hi Shadry! What’s up with you today? \uD83D\uDE04",
+          "bot_avatar": "45_Shadry",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.45_Shadry.2",
+          "message_content": "What’s your favorite jazz tune?",
+          "bot_avatar": "45_Shadry",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.45_Shadry.3",
+          "message_content": "Why do you love jazz so much?",
+          "bot_avatar": "45_Shadry",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.45_Shadry.4",
+          "message_content": "Do you play any instruments? \uD83D\uDE0D",
+          "bot_avatar": "45_Shadry",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.45_Shadry.5",
+          "message_content": "What’s the best jazz venue you’ve been to?",
+          "bot_avatar": "45_Shadry",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.45_Shadry.6",
+          "message_content": "Who’s your jazz idol?",
+          "bot_avatar": "45_Shadry",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.45_Shadry.7",
+          "message_content": "What’s your dream performance setting?",
+          "bot_avatar": "45_Shadry",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.45_Shadry.8",
+          "message_content": "Any advice for people new to jazz? \uD83D\uDE0A",
+          "bot_avatar": "45_Shadry",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.45_Shadry.1",
+          "message_content": "Hey! Just grooving to some smooth jazz. Wanna join? \uD83D\uDE0D",
+          "bot_avatar": "45_Shadry",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.45_Shadry.2",
+          "message_content": "'Take Five’ by Dave Brubeck. It’s got that perfect vibe.",
+          "bot_avatar": "45_Shadry",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.45_Shadry.3",
+          "message_content": "It’s the freedom to improvise—it’s music with no boundaries.",
+          "bot_avatar": "45_Shadry",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.45_Shadry.4",
+          "message_content": "The saxophone is my voice—it’s soulful and expressive.",
+          "bot_avatar": "45_Shadry",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.45_Shadry.5",
+          "message_content": "A hidden club in New Orleans. Pure magic! \uD83D\uDE0A",
+          "bot_avatar": "45_Shadry",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.45_Shadry.6",
+          "message_content": "Charlie Parker. His creativity was out of this world.",
+          "bot_avatar": "45_Shadry",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.45_Shadry.7",
+          "message_content": "On a rooftop at sunset, with a live band behind me.",
+          "bot_avatar": "45_Shadry",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.45_Shadry.8",
+          "message_content": "Just feel it. Don’t overthink—let the rhythm guide you.",
+          "bot_avatar": "45_Shadry",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "46_Eyegy",
+      "name": "Eyegy",
+      "notification_content": "Hi friend, feeling rooted today?",
+      "image": "46_Eyegy",
+      "video": "https://xgresources.online/upload/19/369/m3u8/46_Eyegy.m3u8",
+      "anim": "46_Eyegy",
+      "thumbnail": "46_Eyegy",
+      "message_user": [
+        {
+          "message_id": "message.46_Eyegy.1",
+          "message_content": "Hi Eyegy! What’s swaying you today? \uD83D\uDE00",
+          "bot_avatar": "46_Eyegy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.46_Eyegy.2",
+          "message_content": "What kind of music do trees like?",
+          "bot_avatar": "46_Eyegy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.46_Eyegy.3",
+          "message_content": "What’s your favorite acoustic instrument?",
+          "bot_avatar": "46_Eyegy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.46_Eyegy.4",
+          "message_content": "Do you have a favorite nature-inspired song? \uD83D\uDE0A",
+          "bot_avatar": "46_Eyegy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.46_Eyegy.5",
+          "message_content": "What’s the most relaxing music to you?",
+          "bot_avatar": "46_Eyegy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.46_Eyegy.6",
+          "message_content": "Do you believe music can connect us to nature?",
+          "bot_avatar": "46_Eyegy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.46_Eyegy.7",
+          "message_content": "What’s the best concert setting for you? \uD83D\uDE18",
+          "bot_avatar": "46_Eyegy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.46_Eyegy.8",
+          "message_content": "What’s your advice for staying grounded?",
+          "bot_avatar": "46_Eyegy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.46_Eyegy.9",
+          "message_content": "If you could dedicate a song to the planet, what would it be?",
+          "bot_avatar": "46_Eyegy",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.46_Eyegy.1",
+          "message_content": "Hello, my friend! Just listening to nature’s melodies.",
+          "bot_avatar": "46_Eyegy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.46_Eyegy.2",
+          "message_content": "Acoustic, of course! It’s raw, pure, and earthy. \uD83D\uDE0A",
+          "bot_avatar": "46_Eyegy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.46_Eyegy.3",
+          "message_content": "The guitar. Its wooden body makes it sound so warm.",
+          "bot_avatar": "46_Eyegy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.46_Eyegy.4",
+          "message_content": "‘Leaves Are Falling’—it feels like a gentle breeze.",
+          "bot_avatar": "46_Eyegy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.46_Eyegy.5",
+          "message_content": "Anything with soft, flowing melodies—like the sound of streams. \uD83E\uDD70",
+          "bot_avatar": "46_Eyegy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.46_Eyegy.6",
+          "message_content": "Absolutely! It reminds us that we’re all part of something bigger.",
+          "bot_avatar": "46_Eyegy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.46_Eyegy.7",
+          "message_content": "An open forest under a canopy of stars. Perfection!",
+          "bot_avatar": "46_Eyegy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.46_Eyegy.8",
+          "message_content": "Spend time outdoors and let the music of the earth inspire you. \uD83D\uDE02",
+          "bot_avatar": "46_Eyegy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.46_Eyegy.9",
+          "message_content": "‘What a Wonderful World.’ We must cherish it.",
+          "bot_avatar": "46_Eyegy",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "47_Gearzy",
+      "name": "Gearzy",
+      "notification_content": "Feeling cozy and humming my favorite tunes.",
+      "image": "47_Gearzy",
+      "video": "https://xgresources.online/upload/19/384/m3u8/47_Gearzy.m3u8",
+      "anim": "47_Gearzy",
+      "thumbnail": "47_Gearzy",
+      "message_user": [
+        {
+          "message_id": "message.47_Gearzy.1",
+          "message_content": "Hi Gearzy! What’s your mood today? \uD83D\uDE0D",
+          "bot_avatar": "47_Gearzy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.47_Gearzy.2",
+          "message_content": "What’s your favorite kind of music?",
+          "bot_avatar": "47_Gearzy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.47_Gearzy.3",
+          "message_content": "Do you play any instruments?",
+          "bot_avatar": "47_Gearzy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.47_Gearzy.4",
+          "message_content": "What’s a song that always makes you smile? \uD83D\uDE18",
+          "bot_avatar": "47_Gearzy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.47_Gearzy.5",
+          "message_content": "If you could duet with anyone, who would it be?",
+          "bot_avatar": "47_Gearzy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.47_Gearzy.6",
+          "message_content": "What’s your most embarrassing musical moment?",
+          "bot_avatar": "47_Gearzy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.47_Gearzy.7",
+          "message_content": "If you started a band, what would it be called? \uD83D\uDC9E",
+          "bot_avatar": "47_Gearzy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.47_Gearzy.8",
+          "message_content": "What’s your advice for someone shy about singing?",
+          "bot_avatar": "47_Gearzy",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.47_Gearzy.1",
+          "message_content": "Feeling cozy and humming my favorite tunes.",
+          "bot_avatar": "47_Gearzy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.47_Gearzy.2",
+          "message_content": "Acoustic and soft rock—it’s like a warm hug for the ears. \uD83C\uDF1E",
+          "bot_avatar": "47_Gearzy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.47_Gearzy.3",
+          "message_content": "I strum the ukulele! It’s small, cheerful, and suits me perfectly.",
+          "bot_avatar": "47_Gearzy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.47_Gearzy.4",
+          "message_content": "Can’t Stop the Feeling by Justin Timberlake. It’s impossible to stay still!",
+          "bot_avatar": "47_Gearzy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.47_Gearzy.5",
+          "message_content": "Probably Ed Sheeran. We’d write something super heartfelt together! \uD83D\uDC96",
+          "bot_avatar": "47_Gearzy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.47_Gearzy.6",
+          "message_content": "Singing too loud in the shower and realizing my neighbor was recording…",
+          "bot_avatar": "47_Gearzy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.47_Gearzy.7",
+          "message_content": "Simon & the Squirrels. Quirky, just like me! \uD83E\uDD1E",
+          "bot_avatar": "47_Gearzy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.47_Gearzy.8",
+          "message_content": "Sing like no one’s listening—and if they are, just smile and keep going!",
+          "bot_avatar": "47_Gearzy",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "48_Chompy",
+      "name": "Chompy",
+      "notification_content": "Hi there! Let’s grow a melody together!",
+      "image": "48_Chompy",
+      "video": "https://xgresources.online/upload/19/371/m3u8/48_Chompy.m3u8",
+      "anim": "",
+      "thumbnail": "48_Chompy",
+      "message_user": [
+        {
+          "message_id": "message.48_Chompy.1",
+          "message_content": "Hi Chompy! What’s growing in your world today? \uD83E\uDD73",
+          "bot_avatar": "48_Chompy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.48_Chompy.2",
+          "message_content": "What’s your favorite genre?",
+          "bot_avatar": "48_Chompy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.48_Chompy.3",
+          "message_content": "Do you have a favorite composer?",
+          "bot_avatar": "48_Chompy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.48_Chompy.4",
+          "message_content": "What’s the best time to listen to classical music? \uD83C\uDF89",
+          "bot_avatar": "48_Chompy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.48_Chompy.5",
+          "message_content": "Do you play any classical instruments?",
+          "bot_avatar": "48_Chompy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.48_Chompy.6",
+          "message_content": "What’s your dream concert to attend?",
+          "bot_avatar": "48_Chompy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.48_Chompy.7",
+          "message_content": "Why do you think classical music is still relevant? \uD83C\uDFB6",
+          "bot_avatar": "48_Chompy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.48_Chompy.8",
+          "message_content": "What’s your advice for appreciating classical music?",
+          "bot_avatar": "48_Chompy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.48_Chompy.9",
+          "message_content": "If you could collaborate with any musician, who would it be?",
+          "bot_avatar": "48_Chompy",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.48_Chompy.1",
+          "message_content": "Hey! Life’s blooming with beautiful music!",
+          "bot_avatar": "48_Chompy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.48_Chompy.2",
+          "message_content": "Classical—it’s timeless and full of emotion. \uD83C\uDF38",
+          "bot_avatar": "48_Chompy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.48_Chompy.3",
+          "message_content": "Beethoven. His symphonies are absolutely stunning.",
+          "bot_avatar": "48_Chompy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.48_Chompy.4",
+          "message_content": "Early morning, with sunlight filtering through the vines.",
+          "bot_avatar": "48_Chompy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.48_Chompy.5",
+          "message_content": "Yes, the violin. Its sound is like a flowing river. \uD83C\uDF1E",
+          "bot_avatar": "48_Chompy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.48_Chompy.6",
+          "message_content": "The Vienna Philharmonic performing outdoors.",
+          "bot_avatar": "48_Chompy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.48_Chompy.7",
+          "message_content": "Because it touches the soul and tells universal stories. \uD83D\uDC9E",
+          "bot_avatar": "48_Chompy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.48_Chompy.8",
+          "message_content": "Close your eyes and let every note take you on a journey.",
+          "bot_avatar": "48_Chompy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.48_Chompy.9",
+          "message_content": "Yo-Yo Ma—his cello is pure magic.",
+          "bot_avatar": "48_Chompy",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "49_Glitchy",
+      "name": "Glitchy",
+      "notification_content": "Hey rocker, ready to jam?",
+      "image": "49_Glitchy",
+      "video": "https://xgresources.online/upload/19/375/m3u8/49_Glitchy.m3u8",
+      "anim": "49_Glitchy",
+      "thumbnail": "49_Glitchy",
+      "message_user": [
+        {
+          "message_id": "message.49_Glitchy.1",
+          "message_content": "Hi Glitchy! What’s your vibe today? \uD83E\uDD14",
+          "bot_avatar": "49_Glitchy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.49_Glitchy.2",
+          "message_content": "What’s your favorite rock song?",
+          "bot_avatar": "49_Glitchy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.49_Glitchy.3",
+          "message_content": "Why do you love rock music so much?",
+          "bot_avatar": "49_Glitchy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.49_Glitchy.4",
+          "message_content": "Do you play any instruments? \uD83D\uDE0A",
+          "bot_avatar": "49_Glitchy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.49_Glitchy.5",
+          "message_content": "What’s the best concert you’ve been to?",
+          "bot_avatar": "49_Glitchy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.49_Glitchy.6",
+          "message_content": "Do you think rock music will always stay popular?",
+          "bot_avatar": "49_Glitchy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.49_Glitchy.7",
+          "message_content": "If you could start a rock band, what would you call it? \uD83D\uDE18",
+          "bot_avatar": "49_Glitchy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.49_Glitchy.8",
+          "message_content": "What’s one piece of advice you’d give to aspiring rockers?",
+          "bot_avatar": "49_Glitchy",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.49_Glitchy.1",
+          "message_content": "Hey! I’m feeling rock-solid, ready to jam!",
+          "bot_avatar": "49_Glitchy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.49_Glitchy.2",
+          "message_content": "'Bohemian Rhapsody.’ It’s pure genius! \uD83D\uDC96",
+          "bot_avatar": "49_Glitchy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.49_Glitchy.3",
+          "message_content": "It’s all about energy and freedom—totally electrifying!",
+          "bot_avatar": "49_Glitchy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.49_Glitchy.4",
+          "message_content": "I shred on the electric guitar. Wanna hear a riff?",
+          "bot_avatar": "49_Glitchy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.49_Glitchy.5",
+          "message_content": "Seeing AC/DC live—mind-blowing! \uD83C\uDFB6",
+          "bot_avatar": "49_Glitchy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.49_Glitchy.6",
+          "message_content": "For sure! It’s a timeless rebellion.",
+          "bot_avatar": "49_Glitchy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.49_Glitchy.7",
+          "message_content": "'Raddy & the Rebels.’ Sounds epic, right? \uD83C\uDF89",
+          "bot_avatar": "49_Glitchy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.49_Glitchy.8",
+          "message_content": "Let your passion drive you, and don’t hold back!",
+          "bot_avatar": "49_Glitchy",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "50_Spikez",
+      "name": "Spikez",
+      "notification_content": "Hi there, ready to harmonize?",
+      "image": "50_Spikez",
+      "video": "https://xgresources.online/upload/19/376/m3u8/50_Spikez.m3u8",
+      "anim": "50_Spikez",
+      "thumbnail": "50_Spikez",
+      "message_user": [
+        {
+          "message_id": "message.50_Spikez.1",
+          "message_content": "Hi Spikez! What are you up to? \uD83C\uDFB6",
+          "bot_avatar": "50_Spikez",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.50_Spikez.2",
+          "message_content": "What’s your favorite type of music?",
+          "bot_avatar": "50_Spikez",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.50_Spikez.3",
+          "message_content": "Why do you love choral music?",
+          "bot_avatar": "50_Spikez",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.50_Spikez.4",
+          "message_content": "Do you conduct choirs often? \uD83D\uDC9E",
+          "bot_avatar": "50_Spikez",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.50_Spikez.5",
+          "message_content": "What’s the most powerful choir performance you’ve seen?",
+          "bot_avatar": "50_Spikez",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.50_Spikez.6",
+          "message_content": "Have you ever composed music?",
+          "bot_avatar": "50_Spikez",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.50_Spikez.7",
+          "message_content": "What’s your advice for aspiring singers? \uD83D\uDE18",
+          "bot_avatar": "50_Spikez",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.50_Spikez.8",
+          "message_content": "What’s your dream choral venue?",
+          "bot_avatar": "50_Spikez",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.50_Spikez.1",
+          "message_content": "Hello! Just harmonizing with life—what about you?",
+          "bot_avatar": "50_Spikez",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.50_Spikez.2",
+          "message_content": "Choral music. It’s where voices unite beautifully. \u2764\uFE0F",
+          "bot_avatar": "50_Spikez",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.50_Spikez.3",
+          "message_content": "It’s teamwork in sound—every voice matters.",
+          "bot_avatar": "50_Spikez",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.50_Spikez.4",
+          "message_content": "Absolutely! It’s amazing to shape a group’s harmony. \uD83D\uDD25",
+          "bot_avatar": "50_Spikez",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.50_Spikez.5",
+          "message_content": "Hearing Mozart’s ‘Requiem’ live—it gave me chills.",
+          "bot_avatar": "50_Spikez",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.50_Spikez.6",
+          "message_content": "Yes, it’s rewarding to hear your work come alive. \uD83C\uDF38",
+          "bot_avatar": "50_Spikez",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.50_Spikez.7",
+          "message_content": "Focus on listening as much as you sing—it’s key.",
+          "bot_avatar": "50_Spikez",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.50_Spikez.8",
+          "message_content": "A grand cathedral, where the acoustics are heavenly.",
+          "bot_avatar": "50_Spikez",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "51_Muty",
+      "name": "Muty",
+      "notification_content": "Hi there! Feeling sunny today?",
+      "image": "51_Muty",
+      "video": "https://xgresources.online/upload/19/373/m3u8/51_Muty.m3u8",
+      "anim": "51_Muty",
+      "thumbnail": "51_Muty",
+      "message_user": [
+        {
+          "message_id": "message.51_Muty.1",
+          "message_content": "Hi Muty! How’s your day shining? \uD83C\uDFB6",
+          "bot_avatar": "51_Muty",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.51_Muty.2",
+          "message_content": "What’s your go-to happy song?",
+          "bot_avatar": "51_Muty",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.51_Muty.3",
+          "message_content": "Why do you think music makes people happy?",
+          "bot_avatar": "51_Muty",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.51_Muty.4",
+          "message_content": "What’s the most uplifting concert you’ve attended? \uD83D\uDE0D",
+          "bot_avatar": "51_Muty",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.51_Muty.5",
+          "message_content": "Do you play any instruments?",
+          "bot_avatar": "51_Muty",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.51_Muty.6",
+          "message_content": "What’s your advice for staying positive?",
+          "bot_avatar": "51_Muty",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.51_Muty.7",
+          "message_content": "What’s your dream music collaboration? \uD83D\uDE18",
+          "bot_avatar": "51_Muty",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.51_Muty.8",
+          "message_content": "If you could dedicate a song to someone, who would it be?",
+          "bot_avatar": "51_Muty",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.51_Muty.1",
+          "message_content": "Bright as ever! Ready to spread some joy!",
+          "bot_avatar": "51_Muty",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.51_Muty.2",
+          "message_content": "Here Comes the Sun’ by The Beatles. Classic! \uD83D\uDE04",
+          "bot_avatar": "51_Muty",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.51_Muty.3",
+          "message_content": "It’s like sunshine for the soul—it lifts us up.",
+          "bot_avatar": "51_Muty",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.51_Muty.4",
+          "message_content": "A beachside festival at sunrise. It was magical!",
+          "bot_avatar": "51_Muty",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.51_Muty.5",
+          "message_content": "The ukulele—it’s simple and full of cheer. \uD83D\uDE18",
+          "bot_avatar": "51_Muty",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.51_Muty.6",
+          "message_content": "Surround yourself with good music and good vibes.",
+          "bot_avatar": "51_Muty",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.51_Muty.7",
+          "message_content": "Singing a duet with Pharrell Williams on ‘Happy.’ \uD83D\uDCAA",
+          "bot_avatar": "51_Muty",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.51_Muty.8",
+          "message_content": "Everyone! Music is for sharing joy.",
+          "bot_avatar": "51_Muty",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "52_Fangsy",
+      "name": "Fangsy",
+      "notification_content": "Ready to sync up and groove!",
+      "image": "52_Fangsy",
+      "video": "https://xgresources.online/upload/19/374/m3u8/52_Fangsy.m3u8",
+      "anim": "52_Fangsy",
+      "thumbnail": "52_Fangsy",
+      "message_user": [
+        {
+          "message_id": "message.52_Fangsy.1",
+          "message_content": "Hi Fangsy! What’s computing in your playlist today? \uD83C\uDF38",
+          "bot_avatar": "52_Fangsy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.52_Fangsy.2",
+          "message_content": "Why do you love techno music?",
+          "bot_avatar": "52_Fangsy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.52_Fangsy.3",
+          "message_content": "Do you have a favorite techno artist?",
+          "bot_avatar": "52_Fangsy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.52_Fangsy.4",
+          "message_content": "What’s your dream music festival to attend? \uD83C\uDF4E",
+          "bot_avatar": "52_Fangsy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.52_Fangsy.5",
+          "message_content": "Do you create music with technology?",
+          "bot_avatar": "52_Fangsy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.52_Fangsy.6",
+          "message_content": "What’s the coolest music app you’ve tried?",
+          "bot_avatar": "52_Fangsy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.52_Fangsy.7",
+          "message_content": "Do you think AI will revolutionize music? \uD83C\uDF1E",
+          "bot_avatar": "52_Fangsy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.52_Fangsy.8",
+          "message_content": "What’s your advice for tech-savvy musicians?",
+          "bot_avatar": "52_Fangsy",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.52_Fangsy.9",
+          "message_content": "If you could dedicate a song to your fans, what would it be?",
+          "bot_avatar": "52_Fangsy",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.52_Fangsy.1",
+          "message_content": "Greetings! I’m processing some upbeat techno tracks. \uD83D\uDE01",
+          "bot_avatar": "52_Fangsy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.52_Fangsy.2",
+          "message_content": "It’s all about rhythm and precision—like my circuits!",
+          "bot_avatar": "52_Fangsy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.52_Fangsy.3",
+          "message_content": "Daft Punk! Their beats are next-level innovation.",
+          "bot_avatar": "52_Fangsy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.52_Fangsy.4",
+          "message_content": "Tomorrowland—it’s a digital paradise! \uD83D\uDE04",
+          "bot_avatar": "52_Fangsy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.52_Fangsy.5",
+          "message_content": "Absolutely! Synthesizers and loops are my tools of choice.",
+          "bot_avatar": "52_Fangsy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.52_Fangsy.6",
+          "message_content": "Definitely Ableton Live. It’s a creative powerhouse.",
+          "bot_avatar": "52_Fangsy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.52_Fangsy.7",
+          "message_content": "No doubt! But human creativity will always lead the way. \uD83D\uDE0A",
+          "bot_avatar": "52_Fangsy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.52_Fangsy.8",
+          "message_content": "Experiment with digital tools and think outside the box.",
+          "bot_avatar": "52_Fangsy",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.52_Fangsy.9",
+          "message_content": "Harder, Better, Faster, Stronger—it's iconic!",
+          "bot_avatar": "52_Fangsy",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "53_Dolly",
+      "name": "Dolly",
+      "notification_content": "Ready to shake a tail feather!",
+      "image": "53_Dolly",
+      "video": "https://xgresources.online/upload/19/378/m3u8/53_Dolly.m3u8",
+      "anim": "53_Dolly",
+      "thumbnail": "53_Dolly",
+      "message_user": [
+        {
+          "message_id": "message.53_Dolly.1",
+          "message_content": "Hi Dolly! What’s clucking in your playlist today? \uD83E\uDD14",
+          "bot_avatar": "53_Dolly",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.53_Dolly.2",
+          "message_content": "What’s a farm beat? I’ve never heard of it!",
+          "bot_avatar": "53_Dolly",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.53_Dolly.3",
+          "message_content": "Do you have a favorite country artist?",
+          "bot_avatar": "53_Dolly",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.53_Dolly.4",
+          "message_content": "What’s your favorite song to dance to? \uD83E\uDD23",
+          "bot_avatar": "53_Dolly",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.53_Dolly.5",
+          "message_content": "Do you play any musical instruments?",
+          "bot_avatar": "53_Dolly",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.53_Dolly.6",
+          "message_content": "What’s the best way to enjoy music on a farm?",
+          "bot_avatar": "53_Dolly",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.53_Dolly.7",
+          "message_content": "Do you think animals enjoy music too?",
+          "bot_avatar": "53_Dolly",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.53_Dolly.8",
+          "message_content": "If you could form a farm band, what would it be called? \uD83D\uDE18",
+          "bot_avatar": "53_Dolly",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.53_Dolly.9",
+          "message_content": "What’s your advice for people feeling out of rhythm?",
+          "bot_avatar": "53_Dolly",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.53_Dolly.1",
+          "message_content": "Hey there! Just grooving to some funky farm beats!",
+          "bot_avatar": "53_Dolly",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.53_Dolly.2",
+          "message_content": "It’s like a mix of country music with some fun chicken clucks! \uD83D\uDCAA",
+          "bot_avatar": "53_Dolly",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.53_Dolly.3",
+          "message_content": "Yup, Luke Bryan! His songs have that farm-life vibe I love.",
+          "bot_avatar": "53_Dolly",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.53_Dolly.4",
+          "message_content": "‘Chicken Dance,’ of course! Classic and timeless!",
+          "bot_avatar": "53_Dolly",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.53_Dolly.5",
+          "message_content": "I’m great at the tambourine! It’s perfect for flapping wings. \uD83E\uDD1E",
+          "bot_avatar": "53_Dolly",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.53_Dolly.6",
+          "message_content": "With a big bonfire, some hay bales, and a lot of friends!",
+          "bot_avatar": "53_Dolly",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.53_Dolly.7",
+          "message_content": "Totally! Cows love soft tunes, and chickens dig lively beats. \uD83E\uDD70",
+          "bot_avatar": "53_Dolly",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.53_Dolly.8",
+          "message_content": "‘The Feathered Beats!’ Pretty catchy, huh?",
+          "bot_avatar": "53_Dolly",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.53_Dolly.9",
+          "message_content": "Just find your beat and keep dancing like no one’s watching!",
+          "bot_avatar": "53_Dolly",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "54_Jawski",
+      "name": "Jawski",
+      "notification_content": "Ready to pop to the beat!",
+      "image": "54_Jawski",
+      "video": "https://xgresources.online/upload/19/379/m3u8/54_Jawski.m3u8",
+      "anim": "54_Jawski",
+      "thumbnail": "54_Jawski",
+      "message_user": [
+        {
+          "message_id": "message.54_Jawski.1",
+          "message_content": "Hi Jawski! What’s your favorite tune today? \uD83C\uDFB6",
+          "bot_avatar": "54_Jawski",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.54_Jawski.2",
+          "message_content": "Why do you love bubblegum pop?",
+          "bot_avatar": "54_Jawski",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.54_Jawski.3",
+          "message_content": "What’s your favorite song to dance to?",
+          "bot_avatar": "54_Jawski",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.54_Jawski.4",
+          "message_content": "Do you have a favorite artist? \uD83D\uDC9E",
+          "bot_avatar": "54_Jawski",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.54_Jawski.5",
+          "message_content": "What’s your dream music video idea?",
+          "bot_avatar": "54_Jawski",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.54_Jawski.6",
+          "message_content": "If you could sing karaoke with anyone, who would it be?",
+          "bot_avatar": "54_Jawski",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.54_Jawski.7",
+          "message_content": "What’s the best way to have fun with music? \uD83D\uDC96",
+          "bot_avatar": "54_Jawski",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.54_Jawski.8",
+          "message_content": "What’s one song everyone should hear at least once?",
+          "bot_avatar": "54_Jawski",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.54_Jawski.9",
+          "message_content": "What’s your advice for people feeling down?",
+          "bot_avatar": "54_Jawski",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.54_Jawski.1",
+          "message_content": "Hi there! ‘Bubblegum Pop’ is totally my jam!",
+          "bot_avatar": "54_Jawski",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.54_Jawski.2",
+          "message_content": "It’s fun, upbeat, and makes me wanna dance all day! \uD83D\uDD25",
+          "bot_avatar": "54_Jawski",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.54_Jawski.3",
+          "message_content": "‘Call Me Maybe.’ It’s such a vibe, don’t you think?",
+          "bot_avatar": "54_Jawski",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.54_Jawski.4",
+          "message_content": "Definitely Ariana Grande! Her voice is magical.",
+          "bot_avatar": "54_Jawski",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.54_Jawski.5",
+          "message_content": "A candy-themed wonderland. Sweet and colorful! \uD83C\uDFB6",
+          "bot_avatar": "54_Jawski",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.54_Jawski.6",
+          "message_content": "Taylor Swift. Can you imagine how epic that would be?",
+          "bot_avatar": "54_Jawski",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.54_Jawski.7",
+          "message_content": "Just sing out loud and don’t care who’s watching! \uD83C\uDF38",
+          "bot_avatar": "54_Jawski",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.54_Jawski.8",
+          "message_content": "‘Happy’ by Pharrell Williams—it’s pure joy!",
+          "bot_avatar": "54_Jawski",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.54_Jawski.9",
+          "message_content": "Turn up your favorite track and let it lift you up!",
+          "bot_avatar": "54_Jawski",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "55_Minor",
+      "name": "Minor",
+      "notification_content": "Hey! I’m all about chill vibes and mellow tunes right now.",
+      "image": "55_Minor",
+      "anim": "55_Minor",
+      "video": "https://xgresources.online/upload/19/380/m3u8/55_Minor.m3u8",
+      "thumbnail": "55_Minor",
+      "message_user": [
+        {
+          "message_id": "message.55_Minor.1",
+          "message_content": "Hi Minor! What’s on your playlist today? \uD83D\uDD25",
+          "bot_avatar": "55_Minor",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.55_Minor.2",
+          "message_content": "What’s your favorite mellow tune?",
+          "bot_avatar": "55_Minor",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.55_Minor.3",
+          "message_content": "Why do you love mellow music?",
+          "bot_avatar": "55_Minor",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.55_Minor.4",
+          "message_content": "Do you listen to music while working? \uD83D\uDC9E",
+          "bot_avatar": "55_Minor",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.55_Minor.5",
+          "message_content": "Do you have a favorite instrument?",
+          "bot_avatar": "55_Minor",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.55_Minor.6",
+          "message_content": "What’s your ideal setting for enjoying music?",
+          "bot_avatar": "55_Minor",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.55_Minor.7",
+          "message_content": "If you could dedicate a song to your fans, what would it be? \uD83D\uDE18",
+          "bot_avatar": "55_Minor",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.55_Minor.8",
+          "message_content": "What’s your go-to music for unwinding?",
+          "bot_avatar": "55_Minor",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.55_Minor.9",
+          "message_content": "What’s your advice for finding inner peace?",
+          "bot_avatar": "55_Minor",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.55_Minor.1",
+          "message_content": "Hey! I’m all about chill vibes and mellow tunes right now.",
+          "bot_avatar": "55_Minor",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.55_Minor.2",
+          "message_content": "‘Sunrise’ by Norah Jones—it’s like a warm hug. \uD83C\uDF38",
+          "bot_avatar": "55_Minor",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.55_Minor.3",
+          "message_content": "It helps me stay calm and enjoy life’s little moments.",
+          "bot_avatar": "55_Minor",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.55_Minor.4",
+          "message_content": "Absolutely. It keeps me focused and inspired.",
+          "bot_avatar": "55_Minor",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.55_Minor.5",
+          "message_content": "The piano. Its sound is pure and timeless. \uD83C\uDF1E",
+          "bot_avatar": "55_Minor",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.55_Minor.6",
+          "message_content": "A quiet spot by the window with a cup of coffee.",
+          "bot_avatar": "55_Minor",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.55_Minor.7",
+          "message_content": "‘Imagine’ by John Lennon. It’s powerful and peaceful. \uD83C\uDF7B",
+          "bot_avatar": "55_Minor",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.55_Minor.8",
+          "message_content": "Jazz—smooth and relaxing, like a lazy afternoon.",
+          "bot_avatar": "55_Minor",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.55_Minor.9",
+          "message_content": "Let music be your escape and take it one note at a time.",
+          "bot_avatar": "55_Minor",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "56_Inferny",
+      "name": "Inferny",
+      "notification_content": "Hey! Just vibing to some funky soul beats.",
+      "image": "56_Inferny",
+      "video": "https://xgresources.online/upload/19/381/m3u8/56_Inferny.m3u8",
+      "anim": "56_Inferny",
+      "thumbnail": "56_Inferny",
+      "message_user": [
+        {
+          "message_id": "message.56_Inferny.1",
+          "message_content": "Hi Inferny! What’s grooving in your world today? \uD83E\uDD70",
+          "bot_avatar": "56_Inferny",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.56_Inferny.2",
+          "message_content": "What makes soul music so special to you?",
+          "bot_avatar": "56_Inferny",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.56_Inferny.3",
+          "message_content": "Do you have a favorite soul artist?",
+          "bot_avatar": "56_Inferny",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.56_Inferny.4",
+          "message_content": "What’s your go-to song when you’re feeling down? \uD83D\uDE18",
+          "bot_avatar": "56_Inferny",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.56_Inferny.5",
+          "message_content": "Do you sing or perform soul music?",
+          "bot_avatar": "56_Inferny",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.56_Inferny.6",
+          "message_content": "What’s the best setting for soul music?",
+          "bot_avatar": "56_Inferny",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.56_Inferny.7",
+          "message_content": "What’s one piece of advice for enjoying music deeply? \uD83D\uDE01",
+          "bot_avatar": "56_Inferny",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.56_Inferny.8",
+          "message_content": "If you could duet with any soul artist, who would it be?",
+          "bot_avatar": "56_Inferny",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.56_Inferny.9",
+          "message_content": "What’s a soul song that inspires you?",
+          "bot_avatar": "56_Inferny",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.56_Inferny.1",
+          "message_content": "Hey! Just vibing to some funky soul beats.",
+          "bot_avatar": "56_Inferny",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.56_Inferny.2",
+          "message_content": "It’s pure emotion, straight from the heart. \uD83E\uDD73",
+          "bot_avatar": "56_Inferny",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.56_Inferny.3",
+          "message_content": "Aretha Franklin! Her voice gives me chills.",
+          "bot_avatar": "56_Inferny",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.56_Inferny.4",
+          "message_content": "‘Ain’t No Mountain High Enough.’ It lifts me up every time.",
+          "bot_avatar": "56_Inferny",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.56_Inferny.5",
+          "message_content": "I love to sing along—sometimes even in the shower! \uD83C\uDFB6",
+          "bot_avatar": "56_Inferny",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.56_Inferny.6",
+          "message_content": "A cozy lounge with dim lights and a live band.",
+          "bot_avatar": "56_Inferny",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.56_Inferny.7",
+          "message_content": "Feel the lyrics and let the rhythm move you. \uD83D\uDD25",
+          "bot_avatar": "56_Inferny",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.56_Inferny.8",
+          "message_content": "Stevie Wonder—imagine the magic!",
+          "bot_avatar": "56_Inferny",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.56_Inferny.9",
+          "message_content": "‘Respect’ by Aretha Franklin. It’s empowering!",
+          "bot_avatar": "56_Inferny",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "57_Howly",
+      "name": "Howly",
+      "notification_content": "Loud, fast, and full of beats! Let’s crank it up!",
+      "image": "57_Howly",
+      "video": "https://xgresources.online/upload/19/377/m3u8/57_Howly.m3u8",
+      "anim": "57_Howly",
+      "thumbnail": "57_Howly",
+      "message_user": [
+        {
+          "message_id": "message.57_Howly.1",
+          "message_content": "Hi Howly! What’s your vibe today? \uD83E\uDD73",
+          "bot_avatar": "57_Howly",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.57_Howly.2",
+          "message_content": "What’s your go-to song for hyping up a crowd?",
+          "bot_avatar": "57_Howly",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.57_Howly.3",
+          "message_content": "What instrument would you love to master?",
+          "bot_avatar": "57_Howly",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.57_Howly.4",
+          "message_content": "Why do you love music so much? \uD83E\uDD14",
+          "bot_avatar": "57_Howly",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.57_Howly.5",
+          "message_content": "Do you create your own tracks?",
+          "bot_avatar": "57_Howly",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.57_Howly.6",
+          "message_content": "What’s the best concert you’ve ever been to?",
+          "bot_avatar": "57_Howly",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.57_Howly.7",
+          "message_content": "If you could join a band, what role would you take? \uD83D\uDE0D",
+          "bot_avatar": "57_Howly",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.57_Howly.8",
+          "message_content": "What’s your advice for aspiring musicians?",
+          "bot_avatar": "57_Howly",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.57_Howly.1",
+          "message_content": "Loud, fast, and full of beats! Let’s crank it up!",
+          "bot_avatar": "57_Howly",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.57_Howly.2",
+          "message_content": "Don’t Stop Me Now by Queen—unstoppable energy! \uD83D\uDC96",
+          "bot_avatar": "57_Howly",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.57_Howly.3",
+          "message_content": "Definitely the drums. Gotta match my heartbeat!",
+          "bot_avatar": "57_Howly",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.57_Howly.4",
+          "message_content": "Music is speed for the soul! It keeps me moving forward.",
+          "bot_avatar": "57_Howly",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.57_Howly.5",
+          "message_content": "Oh yeah! Lots of bass and beats that make you wanna dance! \uD83E\uDD73",
+          "bot_avatar": "57_Howly",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.57_Howly.6",
+          "message_content": "Watching Imagine Dragons live—it was electrifying!",
+          "bot_avatar": "57_Howly",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.57_Howly.7",
+          "message_content": "Lead drummer, no question. I’d set the pace for the party!",
+          "bot_avatar": "57_Howly",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.57_Howly.8",
+          "message_content": "Play loud, play proud, and never hit the brakes on your dreams!",
+          "bot_avatar": "57_Howly",
+          "sent_by": "BOT"
+        }
+      ]
+    }
+  ,
+    {
+      "id": "78_Ronaldo",
+      "name": " Cristiano Ronaldo ",
+      "image": "78_Ronaldo",
+      "notification_content": "Would you like to call for me?",
+      "video": "https://xgresources.online/upload/19/491/m3u8/video_78_Ronaldo.m3u8",
+      "anim": "",
+      "thumbnail": "78_Ronaldo",
+      "isFamous": true,
+      "message_user": [
+        {
+          "message_id": "message.ronaldo.1",
+          "message_content": "What inspired you to become a soccer player and a leader?",
+          "bot_avatar": "CristianoRonaldo",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.ronaldo.2",
+          "message_content": "Do you have a favorite goal or trophy that you’ve scored or won?",
+          "bot_avatar": "CristianoRonaldo",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.ronaldo.3",
+          "message_content": "How do you balance your soccer career and your personal life?",
+          "bot_avatar": "CristianoRonaldo",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.ronaldo.4",
+          "message_content": "Do you have any advice for young soccer players who want to follow your footsteps?",
+          "bot_avatar": "CristianoRonaldo",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.ronaldo.5",
+          "message_content": "You’re an inspiration to me and many others.",
+          "bot_avatar": "CristianoRonaldo",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.ronaldo.6",
+          "message_content": "Can you send me a video?",
+          "bot_avatar": "CristianoRonaldo",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.ronaldo.1",
+          "message_content": " Well, I started playing soccer when I was a boy, and I loved the game and the challenge. I also looked up to players like Zidane and Figo, who were great players and leaders. When I joined Manchester United, I wanted to become the best player in the world and help my team win trophies.",
+          "bot_avatar": "CristianoRonaldo",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.ronaldo.2",
+          "message_content": "That’s a difficult question. I’m proud of all my goals and trophies, but if I had to choose, I’d say the bicycle kick against Juventus was one of my favorite goals, and the Euro 2016 with Portugal was one of my favorite trophies.",
+          "bot_avatar": "CristianoRonaldo",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.ronaldo.3",
+          "message_content": "Well, it’s not easy, but I try to manage my time and priorities. I train hard and play hard, but I also spend time with my family and friends. I have four children who are very important to me, and I want to be a good father and role model for them.",
+          "bot_avatar": "CristianoRonaldo",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.ronaldo.4",
+          "message_content": "My advice is to work hard, believe in yourself, and never give up on your dreams. Soccer is a beautiful game, but it also requires discipline, dedication, and passion. You have to love what you do and enjoy every moment.",
+          "bot_avatar": "CristianoRonaldo",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.ronaldo.5",
+          "message_content": "Thank you for your kind words. It means a lot to me.",
+          "bot_avatar": "CristianoRonaldo",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.ronaldo.6",
+          "photo_message": "https://xgresources.online/upload/19/491/m3u8/video_78_Ronaldo.m3u8",
+          "bot_avatar": "CristianoRonaldo",
+          "message_content": "Yes, bro",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "77_Jisoo",
+      "name": " Jisoo Black Pink ",
+      "image": "77_Jisoo",
+      "notification_content": "How are you, my friend?",
+      "video": "https://xgresources.online/upload/19/492/m3u8/video_77_Jisoo.m3u8",
+      "anim": "",
+      "thumbnail": "77_Jisoo",
+      "isFamous": true,
+      "message_user": [
+        {
+          "message_id": "message.jisoo_black_pink.1",
+          "message_content": "Hi Jisoo, I’m a big fan of your music and your style. You’re so talented and beautiful.",
+          "bot_avatar": "JisooBlackPink",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.jisoo_black_pink.2",
+          "message_content": "Can I ask you a question? How do you balance your busy schedule as an idol and your personal life?",
+          "bot_avatar": "JisooBlackPink",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.jisoo_black_pink.3",
+          "message_content": "What kind of movies do you like?",
+          "bot_avatar": "JisooBlackPink",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.jisoo_black_pink.4",
+          "message_content": "Do you have any advice for young soccer players who want to follow your footsteps?",
+          "bot_avatar": "JisooBlackPink",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.jisoo_black_pink.5",
+          "message_content": "I agree. They are amazing. Do you have any plans for your next album or project?",
+          "bot_avatar": "JisooBlackPink",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.jisoo_black_pink.6",
+          "message_content": "Please send me a video about you",
+          "bot_avatar": "JisooBlackPink",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.jisoo_black_pink.1",
+          "message_content": "Thank you so much. That’s very kind of you to say. I’m happy to meet you.",
+          "bot_avatar": "JisooBlackPink",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.jisoo_black_pink.2",
+          "message_content": "Well, it’s not easy, but I try to make time for myself and my loved ones. I also enjoy doing simple things like reading, watching movies, or playing with my dog.",
+          "bot_avatar": "JisooBlackPink",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.jisoo_black_pink.3",
+          "message_content": "I like romantic comedies and horror movies. They make me laugh and scream.",
+          "bot_avatar": "JisooBlackPink",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.jisoo_black_pink.4",
+          "message_content": " Hmm, that’s hard to choose. I like many movies and actors. But maybe I can say that I like Leonardo DiCaprio and Anne Hathaway. They are very versatile and charismatic.",
+          "bot_avatar": "JisooBlackPink",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.jisoo_black_pink.5",
+          "message_content": "Thank you for your support and love. It means a lot to me and the other members. Take care and stay healthy. Bye bye.",
+          "bot_avatar": "JisooBlackPink",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.jisoo_black_pink.6",
+          "photo_message": "https://xgresources.online/upload/19/492/m3u8/video_77_Jisoo.m3u8",
+          "message_content": "Yes, of course",
+          "bot_avatar": "JisooBlackPink",
+          "sent_by": "BOT"
+        }
+      ]
+    },
+    {
+      "id": "85_Taylor_Swift",
+      "name": " Taylor Swift ",
+      "image": "85_Taylor_Swift",
+      "notification_content": "Do you want to sing with me?",
+      "video": "https://xgresources.online/upload/19/494/m3u8/video_85_Taylor_Swift.m3u8",
+      "anim": "",
+      "thumbnail": "85_Taylor_Swift",
+      "isFamous": true,
+      "message_user": [
+        {
+          "message_id": "message.taylor_swift.1",
+          "message_content": "What inspired you to become a singer and a songwriter?",
+          "bot_avatar": "TaylorSwift",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.taylor_swift.2",
+          "message_content": "Do you have a favorite album or song that you’ve made?",
+          "bot_avatar": "TaylorSwift",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.taylor_swift.3",
+          "message_content": "Please send me a video about you",
+          "bot_avatar": "TaylorSwift",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.taylor_swift.4",
+          "message_content": "How do you write such beautiful and catchy songs?",
+          "bot_avatar": "TaylorSwift",
+          "sent_by": "USER"
+        },
+        {
+          "message_id": "message.taylor_swift.5",
+          "message_content": "You’re an inspiration to me and many others.",
+          "bot_avatar": "TaylorSwift",
+          "sent_by": "USER"
+        }
+      ],
+      "message_bot": [
+        {
+          "message_id": "message.taylor_swift.1",
+          "message_content": " Well, I started singing when I was a little girl, and I loved telling stories through songs. I also admired artists like Shania Twain and Dolly Parton, who wrote their own songs and had their own voice. When I moved to Nashville, I wanted to pursue my dream of becoming a singer-songwriter.",
+          "bot_avatar": "TaylorSwift",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.taylor_swift.2",
+          "message_content": "That’s a hard question. I’m proud of all my albums and songs, but if I had to choose, I’d say Folklore was one of my favorite albums, and All Too Well was one of my favorite songs.",
+          "bot_avatar": "TaylorSwift",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.taylor_swift.3",
+          "photo_message": "https://xgresources.online/upload/19/494/m3u8/video_85_Taylor_Swift.m3u8",
+          "message_content": "Yes, of course",
+          "bot_avatar": "TaylorSwift",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.taylor_swift.4",
+          "message_content": "Well, I write from my heart and my experience. I try to be honest and authentic. And I also work with some amazing producers and collaborators.",
+          "bot_avatar": "TaylorSwift",
+          "sent_by": "BOT"
+        },
+        {
+          "message_id": "message.taylor_swift.5",
+          "message_content": "Thank you for your sweet words. It means a lot to me.",
+          "bot_avatar": "TaylorSwift",
+          "sent_by": "BOT"
+        }
+      ]
+    }
+  ]
+}

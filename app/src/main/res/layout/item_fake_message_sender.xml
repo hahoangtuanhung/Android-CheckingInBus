@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    android:layout_gravity="bottom">
+
+    <TextView
+        android:id="@+id/tvMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/background_item_message_sender"
+        android:fontFamily="@font/grandstander_regular"
+        android:gravity="center"
+        android:maxLines="3"
+        android:paddingHorizontal="8dp"
+        android:paddingTop="18dp"
+        android:paddingBottom="18dp"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        tools:layout_width="match_parent"
+        tools:text="Any ideas "
+        tools:visibility="visible" />
+</FrameLayout>

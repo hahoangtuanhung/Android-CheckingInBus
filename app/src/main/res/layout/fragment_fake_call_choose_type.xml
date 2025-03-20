@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#80000000">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_percent="0.8">
+
+            <ImageView
+                android:id="@+id/bg"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginTop="64dp"
+                android:background="@drawable/bg_dialog_call_choose_type"
+                android:importantForAccessibility="no"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintDimensionRatio="324:260"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageView
+                android:id="@+id/img_back"
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:layout_marginTop="14dp"
+                android:layout_marginEnd="12dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_close_call_choose_type"
+                app:layout_constraintEnd_toEndOf="@id/bg"
+                app:layout_constraintTop_toTopOf="@id/bg" />
+
+            <androidx.constraintlayout.utils.widget.ImageFilterView
+                android:id="@+id/img_contact"
+                android:layout_width="128dp"
+                android:layout_height="0dp"
+                android:scaleType="centerCrop"
+                app:layout_constraintDimensionRatio="1:1"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:round="200dp"
+                tools:background="@color/primary" />
+
+            <TextView
+                android:id="@+id/contact_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="@font/grandstande_bold"
+                android:textColor="#9956E1"
+                android:textSize="26sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/img_contact"
+                tools:text="Adele" />
+
+            <ImageView
+                android:id="@+id/img_call"
+                android:layout_width="56dp"
+                android:layout_height="0dp"
+                android:layout_marginTop="32dp"
+                android:layout_marginEnd="68dp"
+                android:background="@drawable/bg_ripple"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_call"
+                app:layout_constraintDimensionRatio="1:1"
+                app:layout_constraintEnd_toStartOf="@id/img_face_time"
+                app:layout_constraintHorizontal_chainStyle="packed"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/contact_name" />
+
+            <TextView
+                android:id="@+id/txt_phone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="@font/grandstander_medium"
+                android:text="@string/text_phone"
+                android:textColor="#A559F6"
+                android:textSize="16sp"
+                app:layout_constraintEnd_toEndOf="@id/img_call"
+                app:layout_constraintStart_toStartOf="@id/img_call"
+                app:layout_constraintTop_toBottomOf="@id/img_call" />
+
+            <ImageView
+                android:id="@+id/img_face_time"
+                android:layout_width="56dp"
+                android:layout_height="0dp"
+                android:background="@drawable/bg_ripple"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_face_time"
+                app:layout_constraintBottom_toBottomOf="@id/img_call"
+                app:layout_constraintDimensionRatio="1:1"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/img_call"
+                app:layout_constraintTop_toTopOf="@id/img_call" />
+
+            <TextView
+                android:id="@+id/txt_face_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="@font/grandstander_medium"
+                android:text="@string/text_face_time"
+                android:textColor="#A559F6"
+                android:textSize="16sp"
+                app:layout_constraintEnd_toEndOf="@id/img_face_time"
+                app:layout_constraintStart_toStartOf="@id/img_face_time"
+                app:layout_constraintTop_toBottomOf="@id/img_face_time" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

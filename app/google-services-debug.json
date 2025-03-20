@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "236719089283",
+    "project_id": "monstercallchatprank",
+    "storage_bucket": "monstercallchatprank.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:236719089283:android:309f9c27a8d9bd5be25db6",
+        "android_client_info": {
+          "package_name": "com.monster.call.chat.prank"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8YaoT9gOma5x80VR5_vv4wfGb-K85KtE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
