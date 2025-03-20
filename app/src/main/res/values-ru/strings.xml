@@ -62,13 +62,20 @@
     <string name="share_this_app">Поделиться этим приложением</string>
     <string name="text_about">О приложении</string>
     <string name="text_term_and_privacy">Условия и конфиденциальность</string>
-    <string name="title_intro_1">Позови монстра прямо сейчас!</string>
-    <string name="title_intro_2">Готовы к сюрпризу?</string>
-    <string name="title_intro_3">Подключитесь прямо сейчас!</string>
-    <string name="sub_title_intro_1">Испытайте таинственный зов легендарного Монстра</string>
-    <string name="sub_title_intro_2">Монстр заставит вас смеяться или замереть от шока.</string>
+    <string name="title_intro_1">Звонит Rat Dance</string>
+    <string name="title_intro_2">Сообщение от Rat Dance</string>
+    <string name="title_intro_3">Подключитесь сейчас!</string>
+    <string name="sub_title_intro_1">Посмотри, как танцует крыса, &amp; разыграй друзей!</string>
+    <string name="sub_title_intro_2">Новое сообщение… от крысы?!</string>
     <string name="sub_title_intro_3">Кто звонит? Монстр ждет, когда вы ответите!</string>
     <string name="txt_reset">Сбросить</string>
     <string name="txt_no_internet">Нет интернета…\nПожалуйста, подключитесь и попробуйте снова</string>
     <string name="txt_incoming_call">Входящий звонок…</string>
+
+    <string name="txt_do_you_like_the_app">Вам нравится это приложение?</string>
+    <string name="text_btn_rate">Оценить</string>
+    <string name="txt_the_best_we_can_get">Лучшее, что мы можем получить!</string>
+    <string name="txt_cancel">Отмена</string>
+    <string name="text_rate_5_star">Поделитесь своим опытом.\n5 звёзд — это лучшее на Google Play!</string>
+
 </resources>

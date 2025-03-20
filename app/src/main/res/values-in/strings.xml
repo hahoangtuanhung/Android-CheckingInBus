@@ -62,13 +62,20 @@
     <string name="share_this_app">Bagikan Aplikasi Ini</string>
     <string name="text_about">Tentang</string>
     <string name="text_term_and_privacy">Syarat &amp; Privasi</string>
-    <string name="title_intro_1">Panggil Monster Sekarang!</string>
-    <string name="title_intro_2">Siap untuk Kejutan?</string>
-    <string name="title_intro_3">Hubungkan Sekarang!</string>
-    <string name="sub_title_intro_1">Rasakan panggilan misterius dari Monster legendaris</string>
-    <string name="sub_title_intro_2">Monster akan membuatmu tertawa atau membeku karena terkejut.</string>
+    <string name="title_intro_1">Rat Dance sedang memanggil</string>
+    <string name="title_intro_2">Pesan dari Rat Dance</string>
+    <string name="title_intro_3">Sambungkan sekarang!</string>
+    <string name="sub_title_intro_1">Lihat tikus berjoget &amp; kerjai temanmu!</string>
+    <string name="sub_title_intro_2">Pesan baru… dari tikus?!</string>
     <string name="sub_title_intro_3">Siapa yang menelepon? Monster sedang menunggu jawabanmu!</string>
     <string name="txt_reset">Atur Ulang</string>
     <string name="txt_no_internet">Tidak Ada Internet…\n Harap sambungkan kembali dan coba lagi</string>
     <string name="txt_incoming_call">Panggilan Masuk…</string>
+
+    <string name="txt_do_you_like_the_app">Apakah kamu suka aplikasinya?</string>
+    <string name="text_btn_rate">Nilai</string>
+    <string name="txt_the_best_we_can_get">Yang terbaik yang bisa kami dapatkan!</string>
+    <string name="txt_cancel">Batal</string>
+    <string name="text_rate_5_star">Beri tahu kami pengalamanmu.\n5 bintang adalah yang terbaik di Google Play!</string>
+
 </resources>

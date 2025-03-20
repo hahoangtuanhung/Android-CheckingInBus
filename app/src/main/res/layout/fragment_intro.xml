@@ -39,7 +39,7 @@
                 android:layout_alignParentEnd="true"
                 android:layout_centerVertical="true"
                 android:layout_marginEnd="16dp"
-                android:background="@drawable/bg_gradient_24"
+                android:background="@drawable/bg_button_gradient_rate"
                 android:clickable="true"
                 android:focusable="true">
 

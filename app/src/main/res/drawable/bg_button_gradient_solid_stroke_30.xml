@@ -3,21 +3,21 @@
     <item>
         <shape android:shape="rectangle">
             <stroke
-                android:width="3dp"
-                android:color="#9357DF" />
-            <corners android:radius="24dp" />
+                android:width="2dp"
+                android:color="#DB4D54" />
+            <corners android:radius="30dp" />
         </shape>
     </item>
 
-    <item android:bottom="3dp">
+    <item android:bottom="2dp">
         <shape android:shape="rectangle">
             <gradient
                 android:angle="0"
-                android:endColor="#C3A0F1"
-                android:startColor="#FFCDAEF4"
+                android:endColor="#FFCA56"
+                android:startColor="#FF457A"
                 android:type="linear" />
 
-            <corners android:radius="24dp" />
+            <corners android:radius="30dp" />
         </shape>
     </item>
 </layer-list>

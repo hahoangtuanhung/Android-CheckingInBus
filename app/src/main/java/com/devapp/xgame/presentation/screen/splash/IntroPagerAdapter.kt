@@ -52,17 +52,21 @@ class IntroPagerAdapter(
                     loNativeAd.hide()
                     ivIntro.setImageResource(data[position].image)
                     tvIntro.text = context?.let { ContextCompat.getString(it, data[position].name) }
+                    tvIntroBack.text = context?.let { ContextCompat.getString(it, data[position].name) }
                     tvDes.text = context?.let { ContextCompat.getString(it, data[position].des) }
 
                 } else if (position == data.size - 1) {
                     ivIntro.setImageResource(data[position].image)
                     tvIntro.text = context?.let { ContextCompat.getString(it, data[position].name) }
+                    tvIntroBack.text = context?.let { ContextCompat.getString(it, data[position].name) }
                     tvDes.text = context?.let { ContextCompat.getString(it, data[position].des) }
                     loNativeAd.hide()
                 } else {
                     if (item.name != 0) {
                         ivIntro.setImageResource(data[position].image)
                         tvIntro.text =
+                            context?.let { ContextCompat.getString(it, data[position].name) }
+                        tvIntroBack.text =
                             context?.let { ContextCompat.getString(it, data[position].name) }
                         tvDes.text =
                             context?.let { ContextCompat.getString(it, data[position].des) }

@@ -62,13 +62,19 @@
     <string name="share_this_app">इस ऐप को साझा करें</string>
     <string name="text_about">के बारे में</string>
     <string name="text_term_and_privacy">शर्तें और गोपनीयता</string>
-    <string name="title_intro_1">मॉन्स्टर को अभी बुलाओ!</string>
-    <string name="title_intro_2">एक आश्चर्य के लिए तैयार?</string>
-    <string name="title_intro_3">अभी जुड़ें!</string>
-    <string name="sub_title_intro_1">महान राक्षस की रहस्यमय कॉल का अनुभव करेंं</string>
-    <string name="sub_title_intro_2">राक्षस आपको हंसाएगा या सदमे में जमा देगा।</string>
+    <string name="title_intro_1">Rat Dance कॉल कर रहा है</string>
+    <string name="title_intro_2">Rat Dance से संदेश</string>
+    <string name="title_intro_3">अभी कनेक्ट करें!</string>
+    <string name="sub_title_intro_1">चूहे का डांस देखें &amp; अपने दोस्तों को चौंकाएं!</string>
+    <string name="sub_title_intro_2">नया संदेश... एक चूहे से?!</string>
     <string name="sub_title_intro_3">कौन कॉल कर रहा है? राक्षस आपके जवाब देने की प्रतीक्षा कर रहा है!</string>
     <string name="txt_reset">रीसेट करें</string>
     <string name="txt_no_internet">कोई इंटरनेट नहीं…\n कृपया फिर से कनेक्ट करें और पुनः प्रयास करें</string>
     <string name="txt_incoming_call">आने वाली कॉल…</string>
+    <string name="txt_do_you_like_the_app">क्या आपको यह ऐप पसंद है?</string>
+    <string name="text_btn_rate">रेट करें</string>
+    <string name="txt_the_best_we_can_get">जो सबसे अच्छा हम पा सकते हैं!</string>
+    <string name="txt_cancel">रद्द करें</string>
+    <string name="text_rate_5_star">हमें अपने अनुभव के बारे में बताएं।\nGoogle Play पर 5 स्टार सबसे अच्छा है!</string>
+
 </resources>

@@ -62,13 +62,20 @@
     <string name="share_this_app">앱 공유하기</string>
     <string name="text_about">정보</string>
     <string name="text_term_and_privacy">약관 및 개인정보 보호</string>
-    <string name="title_intro_1">지금 몬스터를 불러!</string>
-    <string name="title_intro_2">놀라운 일이 일어날 준비 되셨나요?</string>
+    <string name="title_intro_1">랫댄스가 전화 중</string>
+    <string name="title_intro_2">랫댄스의 메시지</string>
     <string name="title_intro_3">지금 연결하세요!</string>
-    <string name="sub_title_intro_1">전설적인 몬스터의 신비한 부름을 경험하세요</string>
-    <string name="sub_title_intro_2">몬스터가 당신을 웃게 하거나 충격으로 얼어붙게 만들 것입니다.</string>
+    <string name="sub_title_intro_1">쥐의 댄스를 보고 &amp; 친구를 놀래켜보세요!</string>
+    <string name="sub_title_intro_2">새 메시지… 쥐에게서?!</string>
     <string name="sub_title_intro_3">누가 전화하고 있나요? 몬스터가 당신의 응답을 기다리고 있습니다!</string>
     <string name="txt_reset">리셋</string>
     <string name="txt_no_internet">인터넷 연결이 없습니다…\n 다시 연결하고 시도해주세요</string>
     <string name="txt_incoming_call">수신 전화…</string>
+
+    <string name="txt_do_you_like_the_app">이 앱이 마음에 드시나요?</string>
+    <string name="text_btn_rate">평가하기</string>
+    <string name="txt_the_best_we_can_get">우리가 얻을 수 있는 최고의 것!</string>
+    <string name="txt_cancel">취소</string>
+    <string name="text_rate_5_star">경험을 알려주세요.\n구글 플레이에서 별 5개가 최고입니다!</string>
+
 </resources>

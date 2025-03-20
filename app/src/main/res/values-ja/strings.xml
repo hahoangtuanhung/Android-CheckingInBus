@@ -62,13 +62,19 @@
     <string name="share_this_app">このアプリをシェア</string>
     <string name="text_about">約</string>
     <string name="text_term_and_privacy">利用規約とプライバシー</string>
-    <string name="title_intro_1">モンスターを今すぐ呼ぼう！</string>
-    <string name="title_intro_2">サプライズの準備はできた？</string>
+    <string name="title_intro_1">ラットダンスからの着信</string>
+    <string name="title_intro_2">ラットダンスからのメッセージ</string>
     <string name="title_intro_3">今すぐ接続！</string>
-    <string name="sub_title_intro_1">伝説のモンスターからの神秘的な呼びかけを体験しよう</string>
-    <string name="sub_title_intro_2">モンスターはあなたを笑わせるか、ショックで凍りつかせるでしょう。</string>
+    <string name="sub_title_intro_1">ネズミのダンスを見て &amp; 友達にドッキリを仕掛けよう！</string>
+    <string name="sub_title_intro_2">新着メッセージ…ネズミから?!</string>
     <string name="sub_title_intro_3">誰が電話しているの？ モンスターがあなたの応答を待っています！</string>
     <string name="txt_reset">リセット</string>
     <string name="txt_no_internet">インターネットなし…\n 再接続して再試行してください</string>
     <string name="txt_incoming_call">着信…</string>
+    <string name="txt_do_you_like_the_app">このアプリは気に入りましたか？</string>
+    <string name="text_btn_rate">評価する</string>
+    <string name="txt_the_best_we_can_get">私たちが得られる最高のもの！</string>
+    <string name="txt_cancel">キャンセル</string>
+    <string name="text_rate_5_star">ご感想をお聞かせください。\nGoogle Playでは5つ星が最高です！</string>
+
 </resources>

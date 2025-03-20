@@ -21,6 +21,7 @@ import com.devapp.xgame.common.sendMail
 import com.devapp.xgame.common.setSingleClick
 import com.devapp.xgame.databinding.DialogRateBinding
 import com.devapp.xgame.utils.iaa.utils.PreferenceHelper
+import kotlin.text.get
 
 
 class DialogRate : DialogFragment() {
@@ -38,17 +39,13 @@ class DialogRate : DialogFragment() {
 
     override fun onCreateDialog(savedInstanceState: Bundle?): Dialog {
         val dialog = super.onCreateDialog(savedInstanceState)
-        isCancelable = true
         dialog.window?.setBackgroundDrawable(ColorDrawable(Color.TRANSPARENT))
         dialog.window?.setWindowAnimations(R.style.FadeTransition)
-        context?.let {
-            dialog.window?.statusBarColor = ContextCompat.getColor(it, R.color.black)
-        }
         return dialog
     }
 
     override fun getTheme(): Int {
-        return R.style.DialogFullScreen
+        return R.style.DialogModal
     }
 
 
@@ -58,47 +55,57 @@ class DialogRate : DialogFragment() {
         addEvents()
     }
 
-    @SuppressLint("ClickableViewAccessibility")
     private fun addEvents() {
         binding.checkedStar = 5
         binding.star1.setOnClickListener {
             binding.checkedStar = 1
             starRate = 1
+            binding.imageIllu.setImageResource(R.drawable.ic_rate_1_star)
         }
         binding.star2.setOnClickListener {
             binding.checkedStar = 2
             starRate = 2
+            binding.imageIllu.setImageResource(R.drawable.ic_rate_2_star)
         }
         binding.star3.setOnClickListener {
             binding.checkedStar = 3
             starRate = 3
+            binding.imageIllu.setImageResource(R.drawable.ic_rate_3_star)
         }
         binding.star4.setOnClickListener {
             binding.checkedStar = 4
             starRate = 4
+            binding.imageIllu.setImageResource(R.drawable.ic_rate_4_star)
         }
         binding.star5.setOnClickListener {
             binding.checkedStar = 5
             starRate = 5
+            binding.imageIllu.setImageResource(R.drawable.ic_rate_5_star)
         }
 
         binding.buttonLeft.setOnClickListener {
-            dismiss()
+            try {
+                if (!isAdded || context == null) return@setOnClickListener
+                dismiss()
+            } catch (e: Exception) {
+                e.printStackTrace()
+            }
         }
-
-        binding.main.setSingleClick {
-            dismiss()
-        }
-
-        binding.bg.setOnTouchListener { _, _ ->
-            return@setOnTouchListener true
-        }
-
         binding.buttonRight.setOnClickListener {
             if (starRate <= 3) {
                 context?.sendMail()
             } else {
-                PreferenceHelper.getInstance().setValue(Constants.ActionRate.GAVE_GOOD_RATED, true)
+                val count =
+                    PreferenceHelper.getInstance().get(Constants.GAVE_GOOD_RATED, 0)
+                PreferenceHelper.getInstance().setValue(Constants.GAVE_GOOD_RATED, count + 1)
+                val countGoodRate =
+                    PreferenceHelper.getInstance().get(Constants.GAVE_GOOD_RATED, 0)
+                if (countGoodRate < 2) {
+                    dismiss()
+                    return@setOnClickListener
+                } else {
+                    PreferenceHelper.getInstance().setValue(Constants.RATE_ENABLE, false)
+                }
                 val appPackageName = activity?.packageName ?: return@setOnClickListener
                 try {
                     startActivity(

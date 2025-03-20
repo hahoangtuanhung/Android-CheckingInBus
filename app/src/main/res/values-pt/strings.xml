@@ -62,13 +62,20 @@
     <string name="share_this_app">Compartilhar este App</string>
     <string name="text_about">Sobre</string>
     <string name="text_term_and_privacy">Termos e Privacidade</string>
-    <string name="title_intro_1">Chame o Monstro Agora!</string>
-    <string name="title_intro_2">Pronto para uma Surpresa?</string>
-    <string name="title_intro_3">Conecte-se Agora!</string>
-    <string name="sub_title_intro_1">Experimente a chamada misteriosa do lendário Monstro</string>
-    <string name="sub_title_intro_2">O monstro fará você rir ou congelar de choque.</string>
+    <string name="title_intro_1">Rat Dance está chamando</string>
+    <string name="title_intro_2">Mensagem do Rat Dance</string>
+    <string name="title_intro_3">Conecte-se agora!</string>
+    <string name="sub_title_intro_1">Veja o rato dançar &amp; pregue peças nos seus amigos!</string>
+    <string name="sub_title_intro_2">Nova mensagem... de um rato?!</string>
     <string name="sub_title_intro_3">Quem está ligando? O monstro está esperando você atender!</string>
     <string name="txt_reset">Redefinir</string>
     <string name="txt_no_internet">Sem Internet…\n Por favor, reconecte e tente novamente</string>
     <string name="txt_incoming_call">Chamada de Entrada…</string>
+
+    <string name="txt_do_you_like_the_app">Você gosta do aplicativo?</string>
+    <string name="text_btn_rate">Avaliar</string>
+    <string name="txt_the_best_we_can_get">O melhor que podemos conseguir!</string>
+    <string name="txt_cancel">Cancelar</string>
+    <string name="text_rate_5_star">Conte-nos sua experiência.\n5 estrelas é o melhor no Google Play!</string>
+
 </resources>

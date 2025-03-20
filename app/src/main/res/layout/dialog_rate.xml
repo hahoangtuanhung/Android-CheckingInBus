@@ -11,72 +11,68 @@
             type="Integer" />
     </data>
 
-    <androidx.constraintlayout.widget.ConstraintLayout
-        android:id="@+id/main"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:background="#80000000">
-
         <androidx.constraintlayout.widget.ConstraintLayout
-            android:layout_width="0dp"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="@android:color/transparent"
-            app:layout_constraintBottom_toBottomOf="parent"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginHorizontal="24dp"
+            android:background="@drawable/bg_dialog_setting_rate"
             app:layout_constraintTop_toTopOf="parent"
-            app:layout_constraintWidth_percent="0.88">
-
-
-            <ImageView
-                android:id="@+id/bg"
-                android:layout_width="0dp"
-                android:layout_height="0dp"
-                android:layout_marginTop="64dp"
-                android:background="@drawable/bg_dialog_call_choose_type"
-                android:importantForAccessibility="no"
-                app:layout_constraintBottom_toBottomOf="parent"
-                app:layout_constraintDimensionRatio="352:312"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toTopOf="parent" />
+            app:layout_constraintStart_toStartOf="parent">
 
             <ImageView
                 android:id="@+id/image_illu"
-                android:layout_width="128dp"
-                android:layout_height="128dp"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_marginTop="14dp"
                 android:importantForAccessibility="no"
-                android:src="@drawable/img_rate"
+                android:src="@drawable/ic_rate_5_star"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toTopOf="parent" />
+                app:layout_constraintTop_toBottomOf="@id/message_rate" />
+
+            <com.devapp.xgame.common.TextOutlineView
+                android:id="@+id/txt_do_you_like_the_app"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/grandstande_bold"
+                android:text="@string/txt_do_you_like_the_app"
+                android:gravity="center"
+                android:textSize="22dp"
+                android:textColor="#FFFFFF"
+                app:outlineColor="#C159FF"
+                app:outlineSize="6dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                android:layout_marginHorizontal="31dp"
+                android:layout_marginTop="16dp" />
 
             <TextView
                 android:id="@+id/message_rate"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginHorizontal="20dp"
-                android:layout_marginTop="16dp"
-                android:fontFamily="@font/inter_semi_bold"
+                android:layout_marginHorizontal="32dp"
+                android:layout_marginTop="0dp"
+                android:fontFamily="@font/grandstander_medium"
                 android:gravity="center"
-                android:text="@string/text_rate_des"
-                android:textColor="#372778"
-                android:textSize="14sp"
+                android:text="@string/text_rate_5_star"
+                android:textColor="#979797"
+                android:textSize="16sp"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@id/image_illu" />
+                app:layout_constraintTop_toBottomOf="@id/txt_do_you_like_the_app" />
 
             <androidx.constraintlayout.helper.widget.Flow
                 android:id="@+id/flow_star_rate"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_marginHorizontal="20dp"
-                android:layout_marginTop="16dp"
+                android:layout_marginHorizontal="29dp"
+                android:layout_marginTop="20dp"
                 android:orientation="horizontal"
                 app:constraint_referenced_ids="star_1,star_2,star_3,star_4,star_5"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@id/message_rate" />
+                app:layout_constraintTop_toBottomOf="@id/image_illu" />
 
             <View
                 android:id="@+id/star_1"
@@ -116,36 +112,69 @@
             <TextView
                 android:id="@+id/button_left"
                 android:layout_width="0dp"
-                android:layout_height="48dp"
-                android:layout_marginEnd="12dp"
-                android:layout_marginBottom="8dp"
-                android:background="@drawable/bg_radius_20_grey"
-                android:fontFamily="@font/inter_semi_bold"
+                android:layout_height="60dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="33dp"
+                android:background="@drawable/bg_button_gradient_cancel"
+                android:ellipsize="end"
+                android:fontFamily="@font/grandstande_bold"
                 android:gravity="center"
-                android:text="Cancel"
-                android:textColor="#2F3030"
+                android:maxLines="1"
+                android:text="@string/txt_cancel"
+                android:textColor="#FFFFFF"
                 android:textSize="16sp"
                 app:layout_constraintBottom_toBottomOf="parent"
-                app:layout_constraintEnd_toStartOf="@id/button_right"
-                app:layout_constraintStart_toStartOf="@id/star_1"
-                app:layout_constraintTop_toBottomOf="@id/flow_star_rate" />
+                app:layout_constraintEnd_toEndOf="@+id/button_right"
+                app:layout_constraintStart_toStartOf="@+id/button_right"
+                app:layout_constraintTop_toBottomOf="@+id/button_right" />
 
             <TextView
                 android:id="@+id/button_right"
                 android:layout_width="0dp"
-                android:layout_height="48dp"
-                android:background="@drawable/bg_radius_20"
-                android:fontFamily="@font/inter_semi_bold"
+                android:layout_height="60dp"
+                android:layout_marginTop="24dp"
+                android:background="@drawable/bg_button_gradient_rate"
+                android:ellipsize="end"
+                android:fontFamily="@font/grandstande_bold"
                 android:gravity="center"
-                android:text="@string/text_rate"
+                android:maxLines="1"
+                android:text="@string/text_btn_rate"
                 android:textColor="#FFFFFF"
                 android:textSize="16sp"
-                app:layout_constraintEnd_toEndOf="@id/star_5"
-                app:layout_constraintStart_toEndOf="@id/button_left"
-                app:layout_constraintTop_toTopOf="@id/button_left" />
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/txt_the_best_can_we_get"
+                app:layout_constraintWidth_percent="0.8" />
+
+            <TextView
+                android:id="@+id/txt_the_best_can_we_get"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="-20dp"
+                android:layout_marginEnd="6dp"
+                android:ellipsize="end"
+                android:fontFamily="@font/grandstande_bold"
+                android:gravity="right"
+                android:maxLines="1"
+                android:text="@string/txt_the_best_we_can_get"
+                android:textColor="#979797"
+                android:textSize="14sp"
+                app:layout_constraintEnd_toStartOf="@id/image_vector2"
+                app:layout_constraintStart_toStartOf="@id/message_rate"
+                app:layout_constraintTop_toBottomOf="@+id/image_vector2" />
+
+            <ImageView
+                android:id="@+id/image_vector2"
+                android:layout_width="30dp"
+                android:layout_height="25dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="32dp"
+                android:src="@drawable/vector1"
+                app:layout_constraintEnd_toEndOf="@+id/flow_star_rate"
+
+                app:layout_constraintTop_toBottomOf="@+id/star_5" />
+
 
         </androidx.constraintlayout.widget.ConstraintLayout>
-
-    </androidx.constraintlayout.widget.ConstraintLayout>
 
 </layout>

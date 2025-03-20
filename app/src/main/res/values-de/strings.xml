@@ -62,13 +62,20 @@
     <string name="share_this_app">Diese App teilen</string>
     <string name="text_about">Über</string>
     <string name="text_term_and_privacy">Nutzung &amp; Datenschutz</string>
-    <string name="title_intro_1">Rufe das Monster jetzt!</string>
-    <string name="title_intro_2">Bereit für eine Überraschung?</string>
+    <string name="title_intro_1">Rat Dance ruft an</string>
+    <string name="title_intro_2">Nachricht von Rat Dance</string>
     <string name="title_intro_3">Jetzt verbinden!</string>
-    <string name="sub_title_intro_1">Erlebe den mysteriösen Ruf des legendären Monsters</string>
-    <string name="sub_title_intro_2">Das Monster wird dich zum Lachen bringen oder vor Schock erstarren lassen.</string>
+    <string name="sub_title_intro_1">Sieh dir den tanzenden Ratten an &amp; veräpple deine Freunde!</string>
+    <string name="sub_title_intro_2">Neue Nachricht… von einer Ratte?!</string>
     <string name="sub_title_intro_3">Wer ruft an? Das Monster wartet darauf, dass du antwortest!</string>
     <string name="txt_reset">Zurücksetzen</string>
     <string name="txt_no_internet">Kein Internet…\n Bitte erneut verbinden und versuchen</string>
     <string name="txt_incoming_call">Eingehender Anruf…</string>
+
+    <string name="txt_do_you_like_the_app">Gefällt dir die App?</string>
+    <string name="text_btn_rate">Bewerten</string>
+    <string name="txt_the_best_we_can_get">Das Beste, was wir bekommen können!</string>
+    <string name="txt_cancel">Abbrechen</string>
+    <string name="text_rate_5_star">Teile uns deine Erfahrung mit.\n5 Sterne sind das Beste auf Google Play!</string>
+
 </resources>

@@ -1,14 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/transparent">
 
+
     <androidx.constraintlayout.widget.ConstraintLayout
         android:id="@+id/lo_intro"
         android:layout_width="match_parent"
-        android:layout_height="match_parent">
+        android:layout_height="match_parent"
+        tools:layout_editor_absoluteX="59dp"
+        tools:layout_editor_absoluteY="16dp">
 
         <ImageView
             android:id="@+id/iv_intro"
@@ -21,30 +25,46 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
 
-        <TextView
+
+        <com.devapp.xgame.common.TextOutlineView
+            android:id="@+id/tv_intro_back"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/grandstande_bold"
+            android:gravity="center"
+            android:layout_marginTop="2dp"
+            android:layout_marginStart="2dp"
+            android:paddingHorizontal="10dp"
+            android:textColor="#C55CFF"
+            android:textSize="26sp"
+            app:layout_constraintTop_toBottomOf="@+id/iv_intro"
+            app:outlineColor="#999999"
+            app:outlineSize="2dp"/>
+        <com.devapp.xgame.common.TextOutlineView
             android:id="@+id/tv_intro"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:fontFamily="@font/nunito_extrabold"
+            android:fontFamily="@font/grandstande_bold"
             android:gravity="center"
             android:paddingHorizontal="10dp"
-            android:textColor="#430065"
-            android:textSize="22sp"
-            app:layout_constraintTop_toBottomOf="@+id/iv_intro" />
+            android:textColor="#C55CFF"
+            android:textSize="26sp"
+            app:layout_constraintTop_toBottomOf="@+id/iv_intro"
+            app:outlineColor="#FFFFFF"
+            app:outlineSize="4dp" />
 
         <TextView
             android:id="@+id/tv_des"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:fontFamily="@font/nuosu_sil_regular"
+            android:fontFamily="@font/outfit_medium"
             android:gravity="center"
             android:paddingHorizontal="10dp"
             android:textColor="#2E2E2E"
-            android:textSize="20sp"
+            android:textSize="18sp"
             app:layout_constraintTop_toBottomOf="@+id/tv_intro" />
 
     </androidx.constraintlayout.widget.ConstraintLayout>
-
 
     <FrameLayout
         android:id="@+id/lo_native_ad"

@@ -62,13 +62,20 @@
     <string name="share_this_app">แชร์แอปนี้</string>
     <string name="text_about">เกี่ยวกับแอป</string>
     <string name="text_term_and_privacy">ข้อกำหนดและความเป็นส่วนตัว</string>
-    <string name="title_intro_1">เรียกมอนสเตอร์ตอนนี้เลย!</string>
-    <string name="title_intro_2">พร้อมสำหรับเซอร์ไพรส์หรือยัง?</string>
-    <string name="title_intro_3">เชื่อมต่อเดี๋ยวนี้!</string>
-    <string name="sub_title_intro_1">สัมผัสเสียงเรียกลึกลับจากมอนสเตอร์ในตำนาน</string>
-    <string name="sub_title_intro_2">มอนสเตอร์จะทำให้คุณหัวเราะหรือแข็งค้างด้วยความตกใจ</string>
+    <string name="title_intro_1">Rat Dance กำลังโทรมา</string>
+    <string name="title_intro_2">ข้อความจาก Rat Dance</string>
+    <string name="title_intro_3">เชื่อมต่อเลย!</string>
+    <string name="sub_title_intro_1">ดูหนูเต้น &amp; แกล้งเพื่อนของคุณ!</string>
+    <string name="sub_title_intro_2">ข้อความใหม่… จากหนู?!</string>
     <string name="sub_title_intro_3">ใครโทรมา? มอนสเตอร์กำลังรอให้คุณรับสาย!</string>
     <string name="txt_reset">รีเซ็ต</string>
     <string name="txt_no_internet">ไม่มีอินเทอร์เน็ต…\nกรุณาเชื่อมต่อและลองใหม่</string>
     <string name="txt_incoming_call">สายเข้า…</string>
+
+    <string name="txt_do_you_like_the_app">คุณชอบแอปนี้ไหม?</string>
+    <string name="text_btn_rate">ให้คะแนน</string>
+    <string name="txt_the_best_we_can_get">สิ่งที่ดีที่สุดที่เราจะได้รับ!</string>
+    <string name="txt_cancel">ยกเลิก</string>
+    <string name="text_rate_5_star">บอกเราถึงประสบการณ์ของคุณ\n5 ดาวคือดีที่สุดใน Google Play!</string>
+
 </resources>

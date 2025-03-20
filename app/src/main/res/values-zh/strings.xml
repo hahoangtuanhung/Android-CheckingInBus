@@ -62,13 +62,20 @@
     <string name="share_this_app">分享此应用</string>
     <string name="text_about">关于应用</string>
     <string name="text_term_and_privacy">条款与隐私</string>
-    <string name="title_intro_1">立即召唤怪物</string>
-    <string name="title_intro_2">准备好惊讶了吗？</string>
+    <string name="title_intro_1">老鼠舞来电了</string>
+    <string name="title_intro_2">来自老鼠舞的消息</string>
     <string name="title_intro_3">立即连接！</string>
-    <string name="sub_title_intro_1">体验来自传奇怪物的神秘召唤</string>
-    <string name="sub_title_intro_2">怪物会让你笑出声或因震惊而僵住。</string>
+    <string name="sub_title_intro_1">观看老鼠跳舞 &amp; 捉弄你的朋友！</string>
+    <string name="sub_title_intro_2">新消息……来自老鼠？！</string>
     <string name="sub_title_intro_3">谁在打电话？怪物正在等你接听！</string>
     <string name="txt_reset">重置</string>
     <string name="txt_no_internet">没有网络…\n请连接并重试</string>
     <string name="txt_incoming_call">来电…</string>
+
+    <string name="txt_do_you_like_the_app">你喜欢这个应用吗？</string>
+    <string name="text_btn_rate">评分</string>
+    <string name="txt_the_best_we_can_get">我们能得到的最好的！</string>
+    <string name="txt_cancel">取消</string>
+    <string name="text_rate_5_star">告诉我们你的体验。\n在 Google Play 上，5 星是最好的！</string>
+
 </resources>

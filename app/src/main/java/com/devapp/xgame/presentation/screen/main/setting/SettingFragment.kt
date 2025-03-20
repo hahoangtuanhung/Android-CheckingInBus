@@ -20,11 +20,11 @@ class SettingFragment : BaseFragment<FragmentSettingBinding>(FragmentSettingBind
     }
 
     override fun FragmentSettingBinding.initListener() {
-        backImage.setSingleClick {
-            checkIfFragmentAttached {
-                navController.navigateUp()
-            }
-        }
+//        backImage.setSingleClick {
+//            checkIfFragmentAttached {
+//                navController.navigateUp()
+//            }
+//        }
 
         bgRateUs.setSingleClick {
             val dialog = DialogRate()

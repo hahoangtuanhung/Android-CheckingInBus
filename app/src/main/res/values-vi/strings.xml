@@ -61,14 +61,20 @@
     <string name="send_feedback">Gửi phản hồi</string>
     <string name="share_this_app">Chia sẻ ứng dụng này</string>
     <string name="text_about">Về ứng dụng</string>
-    <string name="text_term_and_privacy">Điều khoản và bảo mật</string>
-    <string name="title_intro_1">Gọi cho quái vật ngay bây giờ!</string>
-    <string name="title_intro_2">Sẵn sàng cho một bất ngờ?</string>
-    <string name="title_intro_3">Kết nối ngay bây giờ!</string>
-    <string name="sub_title_intro_1">Trải nghiệm cuộc gọi bí ẩn từ Quái vật huyền thoại</string>
-    <string name="sub_title_intro_2">Quái vật sẽ khiến bạn cười hoặc đứng hình vì sốc.</string>
+    <string name="text_term_and_privacy">Điều khoản và bảo mật</string><string name="title_intro_1">Chuột nhảy đang gọi</string>
+    <string name="title_intro_2">Tin nhắn từ Chuột nhảy</string>
+    <string name="title_intro_3">Kết nối ngay!</string>
+    <string name="sub_title_intro_1">Xem chuột nhảy &amp; chọc phá bạn bè của bạn!</string>
+    <string name="sub_title_intro_2">Tin nhắn mới… từ một con chuột?!</string>
     <string name="sub_title_intro_3">Ai đang gọi? Quái vật đang chờ câu trả lời của bạn!</string>
     <string name="txt_reset">Đặt lại</string>
     <string name="txt_no_internet">Không có internet…\nVui lòng kết nối lại và thử lại</string>
     <string name="txt_incoming_call">Cuộc gọi đến…</string>
+
+    <string name="txt_do_you_like_the_app">Bạn có thích ứng dụng này không?</string>
+    <string name="text_btn_rate">Đánh giá</string>
+    <string name="txt_the_best_we_can_get">Điều tuyệt nhất mà chúng tôi có thể nhận được!</string>
+    <string name="txt_cancel">Hủy</string>
+    <string name="text_rate_5_star">Hãy cho chúng tôi biết trải nghiệm của bạn.\n5 sao là đánh giá cao nhất trên Google Play!</string>
+
 </resources>

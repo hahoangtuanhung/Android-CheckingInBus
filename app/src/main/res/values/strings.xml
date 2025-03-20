@@ -62,11 +62,11 @@
     <string name="share_this_app">Share this App</string>
     <string name="text_about">About</string>
     <string name="text_term_and_privacy">Term &amp; Privacy</string>
-    <string name="title_intro_1">Call Monster Now!</string>
-    <string name="title_intro_2">Ready for a Surprise?</string>
+    <string name="title_intro_1">Rat Dance is Calling</string>
+    <string name="title_intro_2">Message from Rat Dance</string>
     <string name="title_intro_3">Connect Now!</string>
-    <string name="sub_title_intro_1">Experience the mysterious call from legendary Monster</string>
-    <string name="sub_title_intro_2">Monster will make you laugh or freeze in shock.</string>
+    <string name="sub_title_intro_1">Watch the rat groove &amp; prank your friends!</string>
+    <string name="sub_title_intro_2">New message… from a rat?!</string>
     <string name="sub_title_intro_3">Who\'s calling? Monster is waiting for you to answer!</string>
     <string name="txt_reset">Reset</string>
     <string name="txt_no_internet">No Internet…\n Please reconnect and try again</string>
@@ -85,4 +85,10 @@
     <string name="txt_home_screen">Home Screen</string>
     <string name="txt_home_and_lock">Home Screen and Lock Screen</string>
 
+    // rate
+    <string name="txt_do_you_like_the_app">Do you like the app?</string>
+    <string name="text_btn_rate">Rate</string>
+    <string name="txt_the_best_we_can_get">The best we can get!</string>
+    <string name="txt_cancel">Cancel</string>
+    <string name="text_rate_5_star">Let us know your experience.\n5 stars is the best on Google Play!</string>
 </resources>

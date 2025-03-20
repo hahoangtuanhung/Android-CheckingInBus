@@ -102,6 +102,9 @@ object Constants {
     const val FOLDER_VOICE_CHANGER_AUDIO_TARGET = "VoiceChangerAudioTarget"
     const val FOLDER_TTS_TARGET = "TTSTarget"
 
+    const val RATE_ENABLE = "RATE_ENABLE"
+    const val GAVE_GOOD_RATED = "GAVE_GOOD_RATED"
+
     const val MP4_EXTENSION = "mp4"
     const val MP3_EXTENSION = "mp3"
     const val WAV_EXTENSION = "wav"

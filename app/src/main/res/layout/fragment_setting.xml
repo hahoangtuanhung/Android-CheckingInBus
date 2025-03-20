@@ -2,39 +2,19 @@
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:background="@drawable/bg_app">
+    android:layout_height="match_parent">
 
-    <com.devapp.xgame.common.TextOutlineView
-        android:id="@+id/title"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_alignParentTop="true"
-        android:layout_centerHorizontal="true"
-        android:layout_marginTop="40dp"
-        android:fontFamily="@font/grandstande_bold"
-        android:gravity="center"
-        android:paddingHorizontal="5dp"
-        android:text="@string/text_setting"
-        android:textColor="#F9850C"
-        android:textSize="24sp"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:outlineColor="@color/white"
-        app:outlineSize="6dp" />
 
     <ImageView
-        android:id="@+id/back_image"
-        android:layout_width="32dp"
-        android:layout_height="32dp"
-        android:layout_marginStart="16dp"
-        android:importantForAccessibility="no"
-        android:padding="3dp"
-        android:src="@drawable/ic_back"
-        app:layout_constraintBottom_toBottomOf="@id/title"
+        android:id="@+id/img_setting_title"
+        android:layout_width="162dp"
+        android:layout_height="47dp"
+        android:src="@drawable/img_setting"
+        app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="@id/title" />
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="62dp"/>
+
 
     <View
         android:id="@+id/bg_items"
@@ -43,7 +23,7 @@
         android:layout_marginTop="16dp"
         android:background="@drawable/bg_items"
         app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/title" />
+        app:layout_constraintTop_toBottomOf="@id/img_setting_title" />
 
     <com.devapp.xgame.common.TextOutlineView
         android:id="@+id/text_general"
@@ -59,7 +39,7 @@
         android:textSize="22sp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/title"
+        app:layout_constraintTop_toBottomOf="@id/img_setting_title"
         app:outlineColor="#9357DF"
         app:outlineSize="4dp" />
 
@@ -197,7 +177,7 @@
         android:layout_height="24dp"
         android:layout_marginStart="16dp"
         android:importantForAccessibility="no"
-        android:src="@drawable/ic_setting_lanuage"
+        android:src="@drawable/ic_setting_language"
         app:layout_constraintBottom_toBottomOf="@id/bg_language"
         app:layout_constraintStart_toStartOf="@id/bg_language"
         app:layout_constraintTop_toTopOf="@id/bg_language" />
