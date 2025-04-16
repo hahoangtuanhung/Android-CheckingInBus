@@ -1,14 +1,164 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".presentation.screen.main.ghibli.GuideFragment">
+    android:padding="32dp"
+    android:background="@drawable/background_app"
+    android:layout_marginBottom="40dp">
 
-    <!-- TODO: Update blank fragment layout -->
+    <!-- Title -->
     <TextView
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:text="@string/hello_blank_fragment" />
+        android:id="@+id/tv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Selection Guide"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:layout_marginTop="32dp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
 
-</FrameLayout>
+    <!-- GOOD example section -->
+    <LinearLayout
+        android:id="@+id/layout_good"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@id/tv_title"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:gravity="center"
+        android:weightSum="3">
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="168dp"
+            android:layout_weight="1"
+            android:scaleType="centerCrop"
+            android:src="@drawable/image"
+            android:layout_margin="4dp" />
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="168dp"
+            android:layout_weight="1"
+            android:scaleType="centerCrop"
+            android:src="@drawable/img_good2"
+            android:layout_margin="4dp" />
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="168dp"
+            android:layout_weight="1"
+            android:scaleType="centerCrop"
+            android:src="@drawable/img_good2"
+            android:layout_margin="4dp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_good_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Good Example"
+        android:textColor="#BD4DFF"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/layout_good"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_good_desc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Good photos example for Avatar Generator"
+        android:textColor="#AAAAAA"
+        android:textSize="12sp"
+        app:layout_constraintTop_toBottomOf="@id/tv_good_label"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="4dp" />
+
+    <!-- BAD example section -->
+    <LinearLayout
+        android:id="@+id/layout_bad"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal"
+        android:weightSum="3"
+        app:layout_constraintTop_toBottomOf="@id/tv_good_desc"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:gravity="center">
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="168dp"
+            android:layout_weight="1"
+            android:scaleType="centerCrop"
+            android:src="@drawable/img_bad1"
+            android:layout_margin="4dp" />
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="168dp"
+            android:layout_weight="1"
+            android:scaleType="centerCrop"
+            android:src="@drawable/img_bad2"
+            android:layout_margin="4dp" />
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="168dp"
+            android:layout_weight="1"
+            android:scaleType="centerCrop"
+            android:src="@drawable/img_bad3"
+            android:layout_margin="4dp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_bad_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bad Example"
+        android:textColor="#FF5E5E"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/layout_bad"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_bad_desc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bad photos example for Avatar Generator"
+        android:textColor="#AAAAAA"
+        android:textSize="12sp"
+        app:layout_constraintTop_toBottomOf="@id/tv_bad_label"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="4dp" />
+
+    <!-- Continue Button -->
+    <Button
+        android:id="@+id/btn_continue"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="24dp"
+        android:text="Continue"
+        android:layout_marginHorizontal="64dp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/bg_gradient_10"
+        app:layout_constraintTop_toBottomOf="@id/tv_bad_desc"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,14 +1,90 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".presentation.screen.main.ghibli.HomeFragment">
+    android:layout_marginBottom="40dp"
+    android:paddingVertical="16dp"
+    android:background="@drawable/background_app">
 
-    <!-- TODO: Update blank fragment layout -->
-    <TextView
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/viewPager"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:text="@string/hello_blank_fragment" />
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@id/bottom_bar"
+        app:layout_constraintTop_toTopOf="parent" />
 
-</FrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/bottom_bar"
+        android:layout_width="0dp"
+        android:layout_height="72dp"
+        android:background="@drawable/background_app"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:paddingTop="8dp">
+
+        <ImageView
+            android:id="@+id/ic_ai"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="53dp"
+            android:background="@drawable/background_app"
+            android:src="@drawable/ic_ghibli_ai_select"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tv_ai"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="AI Art"
+            android:textColor="@color/white"
+            app:layout_constraintEnd_toEndOf="@id/ic_ai"
+            app:layout_constraintStart_toStartOf="@id/ic_ai"
+            app:layout_constraintTop_toBottomOf="@id/ic_ai" />
+
+        <ImageView
+            android:id="@+id/ic_ai_tool"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/ic_ghibli_hub"
+            android:background="@drawable/background_app"
+            app:layout_constraintEnd_toStartOf="@id/ic_collection"
+            app:layout_constraintStart_toEndOf="@id/ic_ai"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tv_tool"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="AI Tools"
+            android:textColor="#A8A8A8"
+            app:layout_constraintEnd_toEndOf="@id/ic_ai_tool"
+            app:layout_constraintStart_toStartOf="@id/ic_ai_tool"
+            app:layout_constraintTop_toBottomOf="@id/ic_ai_tool" />
+
+
+        <ImageView
+            android:id="@+id/ic_collection"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginEnd="53dp"
+            android:background="@drawable/background_app"
+            android:src="@drawable/ic_ghibli_collection"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tv_collection"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Collection"
+            android:textColor="#A8A8A8"
+            app:layout_constraintEnd_toEndOf="@id/ic_collection"
+            app:layout_constraintStart_toStartOf="@id/ic_collection"
+            app:layout_constraintTop_toBottomOf="@id/ic_collection" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

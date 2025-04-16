@@ -4,7 +4,6 @@ import android.content.Intent
 import androidx.fragment.app.activityViewModels
 import com.devapp.xgame.R
 import com.devapp.xgame.base.BaseFragment
-import com.devapp.xgame.common.checkIfFragmentAttached
 import com.devapp.xgame.common.sendMail
 import com.devapp.xgame.common.setSingleClick
 import com.devapp.xgame.databinding.FragmentSettingBinding

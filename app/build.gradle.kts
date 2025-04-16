@@ -22,6 +22,11 @@ android {
         val contentProviderAuthority = "${applicationId}.fileprovider"
         manifestPlaceholders["contentProviderAuthority"] = contentProviderAuthority
         buildConfigField("String", "CONTENT_PROVIDER_AUTHORITY", "\"$contentProviderAuthority\"")
+        buildConfigField(
+            "String",
+            "GEMINI_API_KEY",
+            "\"AIzaSyDYxdfLeP1hep00z38VKnjzWtGP214hkm8\""
+        )
     }
 
     buildTypes {
@@ -79,6 +84,8 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
+    implementation("com.google.ai.client.generativeai:generativeai:0.9.0")
+    implementation ("androidx.constraintlayout:constraintlayout:2.1.4")
 
     //firebase
     implementation(platform("com.google.firebase:firebase-bom:33.7.0"))

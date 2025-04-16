@@ -9,6 +9,9 @@ object Constants {
         const val VOICE_CHANGER = "VOICE_CHANGER"
         const val VOICE_CHANGER_URL = "https://prod.vca.bralyvn.com/"
     }
+//    object Ghibli{
+//        const val
+//    }
 
     object Event {
         const val SPLASH_SCREEN = "splash_screen"

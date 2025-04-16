@@ -31,6 +31,7 @@
         android:layout_centerVertical="true"
         android:layout_marginStart="8dp"
         android:text="@string/text_language"
+        android:textColor="@color/white"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toEndOf="@+id/image"
         app:layout_constraintTop_toTopOf="parent" />

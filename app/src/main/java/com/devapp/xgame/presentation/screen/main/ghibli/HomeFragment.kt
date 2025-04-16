@@ -1,60 +1,73 @@
 package com.devapp.xgame.presentation.screen.main.ghibli
 
-import android.os.Bundle
-import androidx.fragment.app.Fragment
-import android.view.LayoutInflater
-import android.view.View
-import android.view.ViewGroup
+import androidx.core.content.ContextCompat
+import androidx.viewpager2.widget.ViewPager2
 import com.devapp.xgame.R
+import com.devapp.xgame.base.BaseFragment
+import com.devapp.xgame.common.setSingleClick
+import com.devapp.xgame.databinding.FragmentHomeBinding
+import com.devapp.xgame.presentation.screen.main.ghibli.adapter.HomePagerAdapter
 
-// TODO: Rename parameter arguments, choose names that match
-// the fragment initialization parameters, e.g. ARG_ITEM_NUMBER
-private const val ARG_PARAM1 = "param1"
-private const val ARG_PARAM2 = "param2"
+class HomeFragment : BaseFragment<FragmentHomeBinding>(FragmentHomeBinding::inflate) {
+    override fun FragmentHomeBinding.initView() {
 
-/**
- * A simple [Fragment] subclass.
- * Use the [HomeFragment.newInstance] factory method to
- * create an instance of this fragment.
- */
-class HomeFragment : Fragment() {
-    // TODO: Rename and change types of parameters
-    private var param1: String? = null
-    private var param2: String? = null
-
-    override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
-        arguments?.let {
-            param1 = it.getString(ARG_PARAM1)
-            param2 = it.getString(ARG_PARAM2)
-        }
     }
 
-    override fun onCreateView(
-        inflater: LayoutInflater, container: ViewGroup?,
-        savedInstanceState: Bundle?
-    ): View? {
-        // Inflate the layout for this fragment
-        return inflater.inflate(R.layout.fragment_home, container, false)
-    }
+    override fun FragmentHomeBinding.initListener() {
 
-    companion object {
-        /**
-         * Use this factory method to create a new instance of
-         * this fragment using the provided parameters.
-         *
-         * @param param1 Parameter 1.
-         * @param param2 Parameter 2.
-         * @return A new instance of fragment HomeFragment.
-         */
-        // TODO: Rename and change types and number of parameters
-        @JvmStatic
-        fun newInstance(param1: String, param2: String) =
-            HomeFragment().apply {
-                arguments = Bundle().apply {
-                    putString(ARG_PARAM1, param1)
-                    putString(ARG_PARAM2, param2)
+        binding.viewPager.adapter = HomePagerAdapter(this@HomeFragment)
+        binding.viewPager.isUserInputEnabled = true
+        binding.viewPager.registerOnPageChangeCallback(object : ViewPager2.OnPageChangeCallback() {
+            override fun onPageSelected(position: Int) {
+                super.onPageSelected(position)
+                binding.icAi.setSingleClick {
+                    binding.viewPager.currentItem = 0
+                }
+                binding.icAiTool.setSingleClick {
+                    binding.viewPager.currentItem = 1
+                }
+                binding.icCollection.setSingleClick {
+                    binding.viewPager.currentItem = 2
+                }
+                if (position == 0) {
+                    binding.icAi.setImageResource(R.drawable.ic_ghibli_ai_select)
+                    binding.tvAi.setTextColor(ContextCompat.getColor(requireContext(), R.color.white))
+
+                    binding.icAiTool.setImageResource(R.drawable.ic_ghibli_hub)
+                    binding.tvTool.setTextColor(ContextCompat.getColor(requireContext(), R.color.color_ghibli_unselect))
+
+                    binding.icCollection.setImageResource(R.drawable.ic_ghibli_collection)
+                    binding.tvCollection.setTextColor(ContextCompat.getColor(requireContext(), R.color.color_ghibli_unselect))
+                } else if (position == 1) {
+                    binding.icAiTool.setImageResource(R.drawable.ic_ghibli_hub_select)
+                    binding.tvTool.setTextColor(ContextCompat.getColor(requireContext(), R.color.white))
+
+                    binding.icAi.setImageResource(R.drawable.ic_ghibli_ai)
+                    binding.tvAi.setTextColor(ContextCompat.getColor(requireContext(), R.color.color_ghibli_unselect))
+
+                    binding.icCollection.setImageResource(R.drawable.ic_ghibli_collection)
+                    binding.tvCollection.setTextColor(ContextCompat.getColor(requireContext(), R.color.color_ghibli_unselect))
+
+                }else{
+                    binding.icCollection.setImageResource(R.drawable.ic_ghibli_collection_select)
+                    binding.tvCollection.setTextColor(ContextCompat.getColor(requireContext(), R.color.white))
+
+                    binding.icAi.setImageResource(R.drawable.ic_ghibli_ai)
+                    binding.tvAi.setTextColor(ContextCompat.getColor(requireContext(), R.color.color_ghibli_unselect))
+
+                    binding.icAiTool.setImageResource(R.drawable.ic_ghibli_hub)
+                    binding.tvTool.setTextColor(ContextCompat.getColor(requireContext(), R.color.color_ghibli_unselect))
                 }
             }
+        })
+
+    }
+
+    override fun initObserver() {
     }
 }
+
+data class TabItem(
+    val iconRes: Int,
+    val title: String
+)

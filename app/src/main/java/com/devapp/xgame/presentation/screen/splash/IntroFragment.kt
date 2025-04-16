@@ -4,6 +4,7 @@ import android.annotation.SuppressLint
 import android.util.Log
 import android.view.MotionEvent
 import android.view.View
+import android.widget.TextView
 import androidx.viewpager2.widget.ViewPager2
 import androidx.viewpager2.widget.ViewPager2.SCROLL_STATE_IDLE
 import com.devapp.xgame.R
@@ -39,18 +40,18 @@ class IntroFragment :
     private var itemList = arrayListOf(
         IntroPager(
             name = R.string.title_intro_1,
-            des = R.string.sub_title_intro_1,
-            image = R.drawable.img_intro_3
+            des = R.string.title_intro_1,
+            image = R.drawable.intro_ghibli1
         ),
         IntroPager(
-            name = R.string.title_intro_2,
-            des = R.string.sub_title_intro_2,
-            image = R.drawable.img_intro_1
+            name = R.string.title_intro_1,
+            des = R.string.title_intro_1,
+            image = R.drawable.intro_ghibli2
         ),
         IntroPager(
-            name = R.string.title_intro_3,
-            des = R.string.sub_title_intro_3,
-            image = R.drawable.img_intro_2
+            name = R.string.title_intro_1,
+            des = R.string.title_intro_1,
+            image = R.drawable.intro_ghibli3
         )
     )
 
@@ -60,7 +61,16 @@ class IntroFragment :
         }
         showNativeAd()
         setUpPager()
+        binding.viewPager.registerOnPageChangeCallback(object : ViewPager2.OnPageChangeCallback() {
+            override fun onPageSelected(position: Int) {
+                super.onPageSelected(position)
 
+                val isLastPage = position == binding.viewPager.adapter?.itemCount?.minus(1)
+                val nextButtonText = if (isLastPage == true) "Start" else "Next"
+
+                binding.tvNext.text = nextButtonText
+            }
+        })
     }
 
     @SuppressLint("ClickableViewAccessibility")
@@ -136,28 +146,20 @@ class IntroFragment :
             }, {
                 adLoadFail = true
             })
-            binding.viewPager.adapter = pagerAdapter
-            if (!PreferenceHelper.getInstance().get(Constants.ADS.IS_SHOW_INTRO_3, false)) {
-                itemList.removeAt(itemList.lastIndex)
-                binding.dotIndicator.setDotCount(2)
-            } else {
-                if (PreferenceHelper.getInstance().get(Constants.NATIVE_INTRO_LOADED, false)) {
-                    itemList.add(2, IntroPager(name = 0, des = 0, image = 0))
-                    binding.dotIndicator.setDotCount(4)
-                }
-            }
 
+            // Đảm bảo không bị thay đổi itemList
+            binding.dotIndicator.setDotCount(itemList.size)
             pagerAdapter?.updateList(itemList)
+
+            binding.viewPager.adapter = pagerAdapter
             binding.viewPager.registerOnPageChangeCallback(onPageChangeListener)
-            binding.viewPager
-                .setOnTouchListener { _, motionEvent ->
-                    when (motionEvent.action) {
-                        MotionEvent.ACTION_MOVE -> {
-                            Log.d("ViewPager", "Action Move")
-                        }
-                    }
-                    false
+
+            binding.viewPager.setOnTouchListener { _, motionEvent ->
+                if (motionEvent.action == MotionEvent.ACTION_MOVE) {
+                    Log.d("ViewPager", "Action Move")
                 }
+                false
+            }
         }
     }
 
@@ -168,13 +170,13 @@ class IntroFragment :
             activity?.let {
                 ADSManager.instance.showFullAdsCircle(it, Placement.ADS_FULL_INTRO.txt) { adState ->
                     if (adState == AdState.AD_CLOSE || adState == AdState.AD_SHOW_FAIL) {
-                        navigateNoAdsTo(R.id.homeFakeCallFragment)
+                        navigateNoAdsTo(R.id.homeFragment)
                     }
                 }
             }
 
         } else {
-            navigateNoAdsTo(R.id.homeFakeCallFragment)
+            navigateNoAdsTo(R.id.homeFragment)
         }
     }
 

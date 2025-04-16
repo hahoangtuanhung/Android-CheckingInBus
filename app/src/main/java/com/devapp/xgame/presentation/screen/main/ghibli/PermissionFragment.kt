@@ -1,60 +1,94 @@
 package com.devapp.xgame.presentation.screen.main.ghibli
 
+import android.Manifest
+import android.content.pm.PackageManager
 import android.os.Bundle
-import androidx.fragment.app.Fragment
-import android.view.LayoutInflater
-import android.view.View
-import android.view.ViewGroup
+import android.widget.Toast
+import androidx.activity.result.ActivityResultLauncher
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.core.content.ContextCompat
 import com.devapp.xgame.R
+import com.devapp.xgame.base.BaseFragment
+import com.devapp.xgame.common.setSingleClick
+import com.devapp.xgame.databinding.FragmentPermissionBinding
 
-// TODO: Rename parameter arguments, choose names that match
-// the fragment initialization parameters, e.g. ARG_ITEM_NUMBER
-private const val ARG_PARAM1 = "param1"
-private const val ARG_PARAM2 = "param2"
+class PermissionFragment : BaseFragment<FragmentPermissionBinding>(FragmentPermissionBinding::inflate) {
+    private lateinit var permissionLauncher: ActivityResultLauncher<String>
 
-/**
- * A simple [Fragment] subclass.
- * Use the [PermissionFragment.newInstance] factory method to
- * create an instance of this fragment.
- */
-class PermissionFragment : Fragment() {
-    // TODO: Rename and change types of parameters
-    private var param1: String? = null
-    private var param2: String? = null
-
+    private val permissions = arrayOf(
+        Manifest.permission.CAMERA,
+        Manifest.permission.READ_EXTERNAL_STORAGE
+    )
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        arguments?.let {
-            param1 = it.getString(ARG_PARAM1)
-            param2 = it.getString(ARG_PARAM2)
+
+        permissionLauncher = registerForActivityResult(ActivityResultContracts.RequestPermission()) { isGranted ->
+            if (isGranted) {
+                updateSwitchStates()
+                binding.btnContinuePermission.isEnabled = hasPermissions()
+            } else {
+                Toast.makeText(requireContext(), "Permission denied", Toast.LENGTH_SHORT).show()
+                updateSwitchStates()
+            }
         }
     }
 
-    override fun onCreateView(
-        inflater: LayoutInflater, container: ViewGroup?,
-        savedInstanceState: Bundle?
-    ): View? {
-        // Inflate the layout for this fragment
-        return inflater.inflate(R.layout.fragment_permission, container, false)
+    override fun FragmentPermissionBinding.initView() {
+        updateSwitchStates()
+        btnContinuePermission.isEnabled = hasPermissions()
+
+        // Nếu đã có đầy đủ quyền, tự động chuyển qua Gallery
+        if (hasPermissions()) {
+            val bundle = Bundle().apply {
+                putString("YOUR_STYLE", arguments?.getString("YOUR_STYLE"))
+            }
+            navController.navigate(R.id.galleryFragment, bundle)
+        }
     }
 
-    companion object {
-        /**
-         * Use this factory method to create a new instance of
-         * this fragment using the provided parameters.
-         *
-         * @param param1 Parameter 1.
-         * @param param2 Parameter 2.
-         * @return A new instance of fragment PermissionFragment.
-         */
-        // TODO: Rename and change types and number of parameters
-        @JvmStatic
-        fun newInstance(param1: String, param2: String) =
-            PermissionFragment().apply {
-                arguments = Bundle().apply {
-                    putString(ARG_PARAM1, param1)
-                    putString(ARG_PARAM2, param2)
-                }
+    override fun FragmentPermissionBinding.initListener() {
+        switchCamera.setOnCheckedChangeListener { _, isChecked ->
+            if (isChecked && !isPermissionGranted(Manifest.permission.CAMERA)) {
+                requestPermission(Manifest.permission.CAMERA)
             }
+        }
+
+        switchPhotos.setOnCheckedChangeListener { _, isChecked ->
+            if (isChecked && !isPermissionGranted(Manifest.permission.READ_EXTERNAL_STORAGE)) {
+                requestPermission(Manifest.permission.READ_EXTERNAL_STORAGE)
+            }
+        }
+
+        btnContinuePermission.setSingleClick {
+            if (hasPermissions()) {
+                val bundle = Bundle().apply {
+                    putString("YOUR_STYLE", arguments?.getString("YOUR_STYLE"))
+                }
+                navController.navigate(R.id.galleryFragment, bundle)
+            } else {
+                Toast.makeText(requireContext(), "Please grant all permissions", Toast.LENGTH_SHORT).show()
+            }
+        }
+    }
+
+    override fun initObserver() {}
+
+    private fun isPermissionGranted(permission: String): Boolean {
+        return ContextCompat.checkSelfPermission(requireContext(), permission) == PackageManager.PERMISSION_GRANTED
+    }
+
+    private fun hasPermissions(): Boolean {
+        return isPermissionGranted(Manifest.permission.CAMERA) &&
+                isPermissionGranted(Manifest.permission.READ_EXTERNAL_STORAGE)
+    }
+
+    private fun requestPermission(permission: String) {
+        Toast.makeText(requireContext(), "Requesting permission...", Toast.LENGTH_SHORT).show()
+        permissionLauncher.launch(permission)
+    }
+
+    private fun updateSwitchStates() {
+        binding.switchCamera.isChecked = isPermissionGranted(Manifest.permission.CAMERA)
+        binding.switchPhotos.isChecked = isPermissionGranted(Manifest.permission.READ_EXTERNAL_STORAGE)
     }
 }

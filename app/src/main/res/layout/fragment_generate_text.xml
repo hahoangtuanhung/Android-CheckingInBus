@@ -1,14 +1,413 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".presentation.screen.main.ghibli.GenerateTextFragment">
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_marginBottom="40dp"
+    android:paddingVertical="32dp"
+    android:background="@drawable/background_app"
+    tools:context=".presentation.screen.main.ghibli.GenerateTextFragment"
+    android:focusableInTouchMode="true">
 
-    <!-- TODO: Update blank fragment layout -->
     <TextView
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:text="@string/hello_blank_fragment" />
+        android:id="@+id/tv_ai_art"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="24dp"
+        android:fontFamily="@font/inter_bold"
+        android:gravity="center"
+        android:text="Text To Ghibli"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        app:layout_constraintDimensionRatio="10:1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
 
-</FrameLayout>
+    <ImageView
+        android:id="@+id/ic_ghibli_setting"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginEnd="24dp"
+        android:src="@drawable/ic_ghibli_setting"
+        app:layout_constraintBottom_toBottomOf="@id/tv_ai_art"
+        app:layout_constraintEnd_toEndOf="@id/tv_ai_art"
+        app:layout_constraintTop_toTopOf="@id/tv_ai_art" />
+
+    <ImageView
+        android:id="@+id/ic_ghibli_back"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginStart="12dp"
+        android:src="@drawable/ic_ghibli_back"
+        app:layout_constraintBottom_toBottomOf="@id/tv_ai_art"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tv_ai_art" />
+    <ImageView
+        android:id="@+id/uploadImg"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintDimensionRatio="2:1"
+        android:src="@drawable/bg_ghibli_edit_text"
+        android:background="@drawable/bg_ghibli_edit_text"
+        app:layout_constraintTop_toBottomOf="@id/tv_ai_art"
+        android:layout_margin="16dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+    <ImageView
+        android:id="@+id/ic_upload"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:src="@drawable/ic_ghibli_upload"
+        app:layout_constraintTop_toTopOf="@id/uploadImg"
+        app:layout_constraintStart_toStartOf="@id/uploadImg"
+        app:layout_constraintEnd_toEndOf="@id/uploadImg"
+        app:layout_constraintBottom_toBottomOf="@id/uploadImg"
+        />
+    <ImageView
+        android:id="@+id/img_selected"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toTopOf="@id/uploadImg"
+        app:layout_constraintStart_toStartOf="@id/uploadImg"
+        app:layout_constraintEnd_toEndOf="@id/uploadImg"
+        app:layout_constraintBottom_toBottomOf="@id/uploadImg"
+        />
+    <TextView
+        android:id="@+id/tv_up"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Upload Image"
+        android:textColor="@color/white"
+        app:layout_constraintTop_toBottomOf="@id/ic_upload"
+        app:layout_constraintStart_toStartOf="@id/ic_upload"
+        app:layout_constraintEnd_toEndOf="@id/ic_upload"
+        android:layout_marginTop="8dp"/>
+    <TextView
+        android:id="@+id/tv_idea"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Type your idea"
+        android:textSize="16sp"
+        android:textColor="@color/white"
+        app:layout_constraintTop_toBottomOf="@id/uploadImg"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_margin="16dp"
+        />
+    <ImageView
+        android:id="@+id/ic_random"
+        android:layout_width="56dp"
+        android:layout_height="32dp"
+        app:layout_constraintTop_toTopOf="@id/tv_idea"
+        app:layout_constraintBottom_toBottomOf="@id/tv_idea"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:src="@drawable/ic_ghibli_random"
+        android:layout_marginEnd="16dp"/>
+
+    <EditText
+        android:id="@+id/edt"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintDimensionRatio="2:1"
+        android:background="@drawable/bg_ghibli_edit_text"
+        app:layout_constraintTop_toBottomOf="@id/tv_idea"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_margin="16dp"
+        android:hint="Describe the scene you want to create"
+        android:textColor="@color/white"
+        android:textColorHint="#5CFFFFFF"
+        android:padding="8dp"
+        android:gravity="top"
+        />
+
+    <ImageView
+        android:id="@+id/frame_1_1"
+        android:layout_width="87dp"
+        android:layout_height="44dp"
+        android:src="@drawable/bg_ghibli_unselect"
+        app:layout_constraintDimensionRatio="2:1"
+        app:layout_constraintTop_toBottomOf="@id/edt"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1:1"
+        android:textSize="20sp"
+        android:fontFamily="@font/grandstander_medium"
+        android:textColor="@color/white"
+        android:layout_marginEnd="16dp"
+        app:layout_constraintTop_toTopOf="@id/frame_1_1"
+        app:layout_constraintEnd_toEndOf="@id/frame_1_1"
+        app:layout_constraintBottom_toBottomOf="@id/frame_1_1"/>
+    <ImageView
+        android:id="@+id/square"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/ic_ghibli_square"
+        app:layout_constraintStart_toStartOf="@id/frame_1_1"
+        app:layout_constraintTop_toTopOf="@id/frame_1_1"
+        app:layout_constraintBottom_toBottomOf="@id/frame_1_1"
+        android:layout_marginStart="12dp"/>
+
+    <ImageView
+        android:id="@+id/frame_9_16"
+        android:layout_width="87dp"
+        android:layout_height="44dp"
+        android:src="@drawable/bg_ghibli_unselect"
+        app:layout_constraintDimensionRatio="2:1"
+        app:layout_constraintTop_toBottomOf="@id/edt"
+        app:layout_constraintStart_toEndOf="@id/frame_1_1"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="9:16"
+        android:textSize="20sp"
+        android:fontFamily="@font/grandstander_medium"
+        android:textColor="@color/white"
+        android:layout_marginEnd="8dp"
+        app:layout_constraintTop_toTopOf="@id/frame_9_16"
+        app:layout_constraintEnd_toEndOf="@id/frame_9_16"
+        app:layout_constraintBottom_toBottomOf="@id/frame_9_16"/>
+    <ImageView
+        android:id="@+id/ver"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/ic_ghibli_rec_ver"
+        app:layout_constraintStart_toStartOf="@id/frame_9_16"
+        app:layout_constraintTop_toTopOf="@id/frame_9_16"
+        app:layout_constraintBottom_toBottomOf="@id/frame_9_16"
+        android:layout_marginStart="12dp"/>
+
+    <ImageView
+        android:id="@+id/frame_16_9"
+        android:layout_width="87dp"
+        android:layout_height="44dp"
+        android:src="@drawable/bg_ghibli_unselect"
+        app:layout_constraintDimensionRatio="2:1"
+        app:layout_constraintTop_toBottomOf="@id/edt"
+        app:layout_constraintStart_toEndOf="@id/frame_9_16"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="16:9"
+        android:textSize="20sp"
+        android:fontFamily="@font/grandstander_medium"
+        android:textColor="@color/white"
+        android:layout_marginEnd="8dp"
+        app:layout_constraintTop_toTopOf="@id/frame_16_9"
+        app:layout_constraintEnd_toEndOf="@id/frame_16_9"
+        app:layout_constraintBottom_toBottomOf="@id/frame_16_9"/>
+    <ImageView
+        android:id="@+id/hor"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/ic_ghibli_rec_hor"
+        app:layout_constraintStart_toStartOf="@id/frame_16_9"
+        app:layout_constraintTop_toTopOf="@id/frame_16_9"
+        app:layout_constraintBottom_toBottomOf="@id/frame_16_9"
+        android:layout_marginStart="12dp"/>
+
+    <ImageView
+        android:id="@+id/btnGenerate"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintDimensionRatio="12:2"
+        android:src="@drawable/btn_ghibli_gen"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="32dp"
+        app:layout_constraintTop_toBottomOf="@id/frame_1_1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        />
+<!--phan xu ly anh gen-->
+
+
+    <ImageView
+        android:id="@+id/imgUserPhoto"
+        android:layout_width="264dp"
+        android:layout_height="320dp"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/img_ghibli_gen_form"
+        android:scaleType="centerCrop"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/tvProgress"
+        app:layout_constraintTop_toBottomOf="@id/ic_ghibli_back" />
+
+    <TextView
+        android:id="@+id/tvProgress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="40%"
+        android:textColor="@color/white"
+        android:textSize="14sp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/imgUserPhoto"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        />
+
+    <View
+        android:id="@+id/bg_progress"
+        android:layout_width="0dp"
+        android:layout_height="24dp"
+        android:layout_marginBottom="32dp"
+        android:background="@drawable/bg_progress"
+        app:layout_constraintTop_toBottomOf="@id/tvProgress"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:scaleType="fitXY"
+        app:layout_constraintDimensionRatio="280:20" />
+
+    <com.google.android.material.progressindicator.LinearProgressIndicator
+        android:id="@+id/progressBar"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:indeterminate="false"
+        android:indeterminateOnly="false"
+        android:max="100"
+        android:paddingHorizontal="7dp"
+        android:paddingVertical="5dp"
+        android:progress="0"
+        app:indicatorColor="#15FF00"
+        app:trackColor="@android:color/transparent"
+        app:trackCornerRadius="100dp"
+        app:trackThickness="14dp"
+        app:layout_constraintBottom_toBottomOf="@id/bg_progress"
+        app:layout_constraintEnd_toEndOf="@id/bg_progress"
+        app:layout_constraintStart_toStartOf="@id/bg_progress"
+        app:layout_constraintTop_toTopOf="@id/bg_progress"/>
+
+    <!-- Queue position & ETA -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/queueInfoLayout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:gravity="center"
+        app:layout_constraintTop_toBottomOf="@id/progressBar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="144dp"
+            android:layout_height="176dp"
+            android:orientation="vertical"
+            android:background="@drawable/bg_ghibli_gen"
+            android:padding="12dp"
+            android:layout_marginStart="24dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent">
+
+            <ImageView
+                android:id="@+id/ic_bear"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                app:layout_constraintDimensionRatio="2:1"
+                android:src="@drawable/ic_bear_heart"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"/>
+
+            <TextView
+                android:id="@+id/tv_rq_que"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Your request\nposition in queue"
+                android:textColor="@color/white"
+                android:fontFamily="@font/inter_medium"
+                android:textSize="12sp"
+                android:gravity="center"
+                app:layout_constraintTop_toBottomOf="@id/ic_bear"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"/>
+
+            <TextView
+                android:id="@+id/tvQueue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="68"
+                android:textColor="@color/purple_200"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:layout_marginTop="16dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_rq_que"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="144dp"
+            android:layout_height="176dp"
+            android:orientation="vertical"
+            android:background="@drawable/bg_ghibli_gen"
+            android:padding="12dp"
+            android:layout_marginEnd="24dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <ImageView
+                android:id="@+id/ic_ghibli_clock"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:src="@drawable/ic_ghibli_clock"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintDimensionRatio="2:1"
+                />
+
+            <TextView
+                android:id="@+id/tv_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Time estimated\nuntil done"
+                android:textColor="@color/white"
+                android:fontFamily="@font/inter_medium"
+                android:textSize="12sp"
+                android:gravity="center"
+                app:layout_constraintTop_toBottomOf="@id/ic_ghibli_clock"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <TextView
+                android:id="@+id/tvTimeRemaining"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="00:04:12"
+                android:textColor="@color/purple_200"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:layout_marginTop="16dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_time"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/anim_scan_ghibli"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:lottie_rawRes="@raw/anim_scan_ghibli"
+        app:lottie_loop="true"
+        android:scaleType="centerCrop"
+        app:layout_constraintTop_toTopOf="@id/imgUserPhoto"
+        app:layout_constraintStart_toStartOf="@id/imgUserPhoto"
+        app:layout_constraintBottom_toBottomOf="@id/imgUserPhoto"
+        app:layout_constraintEnd_toEndOf="@id/imgUserPhoto"
+        />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

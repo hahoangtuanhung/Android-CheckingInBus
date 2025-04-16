@@ -1,60 +1,100 @@
 package com.devapp.xgame.presentation.screen.main.ghibli
 
+import android.content.ContentUris
+import android.content.Context
+import android.net.Uri
 import android.os.Bundle
-import androidx.fragment.app.Fragment
-import android.view.LayoutInflater
-import android.view.View
-import android.view.ViewGroup
+import android.provider.MediaStore
+import android.util.Log
+import androidx.activity.OnBackPressedCallback
+import androidx.fragment.app.activityViewModels
+import androidx.recyclerview.widget.GridLayoutManager
 import com.devapp.xgame.R
+import com.devapp.xgame.base.BaseFragment
+import com.devapp.xgame.common.setSingleClick
+import com.devapp.xgame.databinding.FragmentGalleryBinding
+import com.devapp.xgame.presentation.screen.main.ghibli.adapter.GalleryAdapter
 
-// TODO: Rename parameter arguments, choose names that match
-// the fragment initialization parameters, e.g. ARG_ITEM_NUMBER
-private const val ARG_PARAM1 = "param1"
-private const val ARG_PARAM2 = "param2"
-
-/**
- * A simple [Fragment] subclass.
- * Use the [GalleryFragment.newInstance] factory method to
- * create an instance of this fragment.
- */
-class GalleryFragment : Fragment() {
-    // TODO: Rename and change types of parameters
-    private var param1: String? = null
-    private var param2: String? = null
+class GalleryFragment : BaseFragment<FragmentGalleryBinding>(FragmentGalleryBinding::inflate) {
+    private val imageUris = mutableListOf<Uri>()
+    private lateinit var adapter: GalleryAdapter
+    private var yourStyle: String? = null
+    private val sharedViewModel: SharedGhibliViewModel by activityViewModels()
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        arguments?.let {
-            param1 = it.getString(ARG_PARAM1)
-            param2 = it.getString(ARG_PARAM2)
+        yourStyle = arguments?.getString("YOUR_STYLE")
+    }
+
+    override fun FragmentGalleryBinding.initView() {
+        adapter = GalleryAdapter { selectedImageUri ->
+            val bundle = Bundle().apply {
+                putString("YOUR_STYLE", yourStyle)
+                putString("SELECTED_IMAGE", selectedImageUri.toString())
+            }
+            if (sharedViewModel.style.value=="ImageToImage"||sharedViewModel.style.value=="TextToImage") {
+                navController.navigate(R.id.generateTextFragment, bundle)
+            } else {
+                navController.navigate(R.id.generateFragment, bundle)
+            }
+        }
+
+        recyclerView.layoutManager = GridLayoutManager(requireContext(), 3)
+        recyclerView.adapter = adapter
+        loadGalleryImages(requireContext())
+    }
+
+    override fun FragmentGalleryBinding.initListener() {
+        // Handle system back button
+        requireActivity().onBackPressedDispatcher.addCallback(
+            viewLifecycleOwner,
+            object : OnBackPressedCallback(true) {
+                override fun handleOnBackPressed() {
+                    navigateBack()
+                }
+            }
+        )
+
+        // Handle back button in UI
+        icBack.setSingleClick {
+            navigateBack()
         }
     }
 
-    override fun onCreateView(
-        inflater: LayoutInflater, container: ViewGroup?,
-        savedInstanceState: Bundle?
-    ): View? {
-        // Inflate the layout for this fragment
-        return inflater.inflate(R.layout.fragment_gallery, container, false)
+    private fun navigateBack() {
+        val bundle = Bundle().apply {
+            putString("CATEGORY", sharedViewModel.category.value)
+        }
+        navController.navigateUp()
+        navController.navigateUp()
     }
 
-    companion object {
-        /**
-         * Use this factory method to create a new instance of
-         * this fragment using the provided parameters.
-         *
-         * @param param1 Parameter 1.
-         * @param param2 Parameter 2.
-         * @return A new instance of fragment GalleryFragment.
-         */
-        // TODO: Rename and change types and number of parameters
-        @JvmStatic
-        fun newInstance(param1: String, param2: String) =
-            GalleryFragment().apply {
-                arguments = Bundle().apply {
-                    putString(ARG_PARAM1, param1)
-                    putString(ARG_PARAM2, param2)
-                }
+    override fun initObserver() {}
+
+    private fun loadGalleryImages(context: Context) {
+        Log.d("GalleryFragment", "Starting to load gallery images")
+        val uri = MediaStore.Images.Media.EXTERNAL_CONTENT_URI
+        val cursor = context.contentResolver.query(
+            uri, null, null, null,
+            MediaStore.Images.Media.DATE_ADDED + " DESC"
+        )
+
+        cursor?.use {
+            val index = it.getColumnIndexOrThrow(MediaStore.Images.Media._ID)
+            val uris = mutableListOf<Uri>()
+            while (it.moveToNext()) {
+                val id = it.getLong(index)
+                val imageUri = ContentUris.withAppendedId(uri, id)
+                uris.add(imageUri)
             }
+            Log.d("GalleryFragment", "Loaded ${uris.size} images")
+            adapter.submitList(uris)
+        } ?: run {
+            Log.e("GalleryFragment", "Failed to load images: cursor is null")
+        }
+    }
+
+    override fun onDestroyView() {
+        super.onDestroyView()
     }
 }

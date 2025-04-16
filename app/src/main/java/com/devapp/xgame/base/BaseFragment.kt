@@ -72,31 +72,37 @@ abstract class BaseFragment<T : ViewBinding>(private val bindingInflater: (Layou
     }
 
     protected fun navigateTo(
-        id: Int, destinationId: Int = 0, inclusive: Boolean = false, complete: () -> Unit = {}
+        id: Int,
+        destinationId: Int = 0,
+        inclusive: Boolean = false,
+        bundle: Bundle? = null,
+        complete: () -> Unit = {}
     ) {
         handleActionAds {
             checkIfFragmentAttached {
                 complete.invoke()
                 try {
                     val navOptions = if (inclusive) {
-                        NavOptions.Builder().setPopUpTo(
-                            destinationId, true
-                        ) // Xóa các Fragment trong backstack tới Fragment có `id`
-                            .setEnterAnim(R.anim.enter_from_right).setExitAnim(R.anim.exit_to_left)
-                            .setPopEnterAnim(R.anim.enter_from_left)
-                            .setPopExitAnim(R.anim.exit_to_right).build()
-                    } else {
-                        NavOptions.Builder().setEnterAnim(R.anim.enter_from_right)
+                        NavOptions.Builder()
+                            .setPopUpTo(destinationId, true)
+                            .setEnterAnim(R.anim.enter_from_right)
                             .setExitAnim(R.anim.exit_to_left)
                             .setPopEnterAnim(R.anim.enter_from_left)
-                            .setPopExitAnim(R.anim.exit_to_right).build()
+                            .setPopExitAnim(R.anim.exit_to_right)
+                            .build()
+                    } else {
+                        NavOptions.Builder()
+                            .setEnterAnim(R.anim.enter_from_right)
+                            .setExitAnim(R.anim.exit_to_left)
+                            .setPopEnterAnim(R.anim.enter_from_left)
+                            .setPopExitAnim(R.anim.exit_to_right)
+                            .build()
                     }
-                    findNavController().navigate(id, null, navOptions)
+                    findNavController().navigate(id, bundle, navOptions)
                 } catch (e: Exception) {
                     Log.e("Error", "Error: $e")
-                    findNavController().navigate(id, null, navOptions)
+                    findNavController().navigate(id, bundle, navOptions)
                 }
-
             }
         }
     }

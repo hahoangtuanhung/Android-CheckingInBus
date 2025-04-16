@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <navigation xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/nav_graph"
     app:startDestination="@id/splashFragment">
 
@@ -199,4 +200,57 @@
         app:exitAnim="@anim/exit_to_left"
         app:popEnterAnim="@anim/enter_from_left"
         app:popExitAnim="@anim/exit_to_right" />
+
+
+    <fragment
+        android:id="@+id/homeGhibliFragment"
+        android:name="com.devapp.xgame.presentation.screen.main.ghibli.HomeGhibliFragment"
+        android:label="HomeGhibliFragment" />
+
+    <fragment
+        android:id="@+id/listGhibliFragment"
+        android:name="com.devapp.xgame.presentation.screen.main.ghibli.ListGhibliFragment"
+        android:label="ListGhibliFragment" />
+
+    <fragment
+        android:id="@+id/guideGhibliFragment"
+        android:name="com.devapp.xgame.presentation.screen.main.ghibli.GuideFragment"
+        android:label="GuideGhibliFragment" />
+
+    <fragment
+        android:id="@+id/permissionFragment"
+        android:name="com.devapp.xgame.presentation.screen.main.ghibli.PermissionFragment"
+        android:label="PermissionFragment" />
+    <fragment
+        android:id="@+id/galleryFragment"
+        android:name="com.devapp.xgame.presentation.screen.main.ghibli.GalleryFragment"
+        android:label="GalleryFragment" />
+    <fragment
+        android:id="@+id/generateFragment"
+        android:name="com.devapp.xgame.presentation.screen.main.ghibli.FragmentGenerate"
+        android:label="GalleryFragment" />
+    <fragment
+        android:id="@+id/resultFragment"
+        android:name="com.devapp.xgame.presentation.screen.main.ghibli.ResultFragment"
+        tools:layout="@layout/fragment_result">
+        <argument
+            android:name="RESULT_IMAGE"
+            android:defaultValue=""
+            app:argType="string" />
+    </fragment>
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.devapp.xgame.presentation.screen.main.ghibli.HomeFragment"
+        android:label="HomeFragment" />
+    <fragment
+        android:id="@+id/generateTextFragment"
+        android:name="com.devapp.xgame.presentation.screen.main.ghibli.GenerateTextFragment"
+        android:label="GenerateTextFragment" />
+    <fragment android:id="@+id/collectionFragment"
+        android:name="com.devapp.xgame.presentation.screen.main.ghibli.CollectionFragment"
+        android:label="CollectionFragment"/>
+
+    <fragment android:id="@+id/imagePreviewFragment"
+                android:name="com.devapp.xgame.presentation.screen.main.ghibli.ImagePreviewFragment"
+        android:label="ImagePreviewFragment"/>
 </navigation>

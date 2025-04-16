@@ -55,7 +55,7 @@ class LanguageAdapter(
                 binding.textView.setTextColor(context.getColor(R.color.white))
             } else {
                 binding.viewItem.background = context.getDrawable(R.drawable.bg_item_language_unselected)
-                binding.textView.setTextColor(context.getColor(R.color.black))
+                binding.textView.setTextColor(context.getColor(R.color.white))
             }
         }
     }

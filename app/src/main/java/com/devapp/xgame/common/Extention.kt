@@ -18,7 +18,9 @@ import android.view.WindowInsets
 import android.view.WindowInsetsController
 import android.view.WindowManager
 import android.view.animation.AnimationUtils
+import android.view.inputmethod.InputMethodManager
 import android.widget.ImageView
+import android.widget.Toast
 import androidx.annotation.FloatRange
 import androidx.core.content.ContextCompat
 import androidx.core.view.doOnLayout
@@ -345,4 +347,6 @@ fun Context.setRandomItemBackground(view: View, drawable: Int, index: Int) {
 val Int.dp: Int
     get() = (this * Resources.getSystem().displayMetrics.density + 0.5f).toInt()
 
-
+fun Fragment.showToast(msg: String) {
+    Toast.makeText(requireContext(), msg, Toast.LENGTH_SHORT).show()
+}

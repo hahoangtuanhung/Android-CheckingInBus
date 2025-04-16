@@ -1,60 +1,99 @@
 package com.devapp.xgame.presentation.screen.main.ghibli
 
 import android.os.Bundle
-import androidx.fragment.app.Fragment
-import android.view.LayoutInflater
-import android.view.View
-import android.view.ViewGroup
+import android.os.Handler
+import android.os.Looper
+import androidx.activity.OnBackPressedCallback
+import androidx.recyclerview.widget.GridLayoutManager
+import androidx.viewpager2.widget.ViewPager2
 import com.devapp.xgame.R
+import com.devapp.xgame.base.BaseFragment
+import com.devapp.xgame.common.setSingleClick
+import com.devapp.xgame.databinding.FragmentListGhibliBinding
+import com.devapp.xgame.presentation.screen.dialog.LoadingDialog.Companion.dismiss
+import com.devapp.xgame.presentation.screen.main.ghibli.adapter.BannerAdapter
+import com.devapp.xgame.presentation.screen.main.ghibli.adapter.GhibliAdapter
 
-// TODO: Rename parameter arguments, choose names that match
-// the fragment initialization parameters, e.g. ARG_ITEM_NUMBER
-private const val ARG_PARAM1 = "param1"
-private const val ARG_PARAM2 = "param2"
+class ListGhibliFragment : BaseFragment<FragmentListGhibliBinding>(FragmentListGhibliBinding::inflate) {
 
-/**
- * A simple [Fragment] subclass.
- * Use the [ListGhibliFragment.newInstance] factory method to
- * create an instance of this fragment.
- */
-class ListGhibliFragment : Fragment() {
-    // TODO: Rename and change types of parameters
-    private var param1: String? = null
-    private var param2: String? = null
+    private lateinit var bannerAdapter: BannerAdapter
+    private val handler = Handler(Looper.getMainLooper())
 
-    override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
-        arguments?.let {
-            param1 = it.getString(ARG_PARAM1)
-            param2 = it.getString(ARG_PARAM2)
+    private val bannerImages = listOf(
+        R.drawable.banner_ghibli_ghibli,
+        R.drawable.banner_ghibli_disney,
+        R.drawable.banner_ghibli_anime,
+        R.drawable.banner_ghibli_cartoon
+    )
+
+    private val autoScrollRunnable = object : Runnable {
+        override fun run() {
+            scrollToNext()
         }
     }
 
-    override fun onCreateView(
-        inflater: LayoutInflater, container: ViewGroup?,
-        savedInstanceState: Bundle?
-    ): View? {
-        // Inflate the layout for this fragment
-        return inflater.inflate(R.layout.fragment_list_ghibli, container, false)
+    private fun scrollToNext() {
+        val next = (binding.bannerViewPager.currentItem + 1) % bannerImages.size
+        binding.bannerViewPager.setCurrentItem(next, true)
+    }
+    private var category: String = "ghibli"
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        category = arguments?.getString("CATEGORY") ?: "ghibli"
     }
 
-    companion object {
-        /**
-         * Use this factory method to create a new instance of
-         * this fragment using the provided parameters.
-         *
-         * @param param1 Parameter 1.
-         * @param param2 Parameter 2.
-         * @return A new instance of fragment ListGhibliFragment.
-         */
-        // TODO: Rename and change types and number of parameters
-        @JvmStatic
-        fun newInstance(param1: String, param2: String) =
-            ListGhibliFragment().apply {
-                arguments = Bundle().apply {
-                    putString(ARG_PARAM1, param1)
-                    putString(ARG_PARAM2, param2)
+    override fun FragmentListGhibliBinding.initView() {
+
+        // banner
+        bannerAdapter = BannerAdapter(bannerImages)
+        bannerViewPager.adapter = bannerAdapter
+        dotsIndicator.setDotCount(bannerImages.size)
+
+        bannerViewPager.registerOnPageChangeCallback(object : ViewPager2.OnPageChangeCallback() {
+            override fun onPageSelected(position: Int) {
+                dotsIndicator.setSelectedDot(position)
+                handler.removeCallbacks(autoScrollRunnable)
+                handler.postDelayed(autoScrollRunnable, 3000) // Reset timer sau mỗi lần scroll
+            }
+        })
+
+        // rcv hien thi
+        val imageNames = requireContext().assets.list(category)?.toList() ?: emptyList()
+
+        val adapter = GhibliAdapter(imageNames, category) { fileName ->
+            val dialog = ChooseStyleDialog("$category/$fileName")
+            dialog.show(childFragmentManager, "ChooseStyleDialog")
+        }
+        rcvGhibliList.layoutManager = GridLayoutManager(requireContext(), 2)
+        rcvGhibliList.adapter = adapter
+    }
+
+    override fun FragmentListGhibliBinding.initListener() {
+        requireActivity().onBackPressedDispatcher.addCallback(
+            viewLifecycleOwner,
+            object : OnBackPressedCallback(true) {
+                override fun handleOnBackPressed() {
+                    navController.navigate(R.id.homeFragment)
+                    dismiss()
                 }
             }
+        )
+    }
+
+    override fun initObserver() {
+        binding.icGhibliBack.setSingleClick {
+            navigateTo(R.id.homeFragment)
+        }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        handler.postDelayed(autoScrollRunnable, 3000)
+    }
+
+    override fun onPause() {
+        super.onPause()
+        handler.removeCallbacks(autoScrollRunnable)
     }
 }

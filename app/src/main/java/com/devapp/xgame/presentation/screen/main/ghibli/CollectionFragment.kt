@@ -1,60 +1,79 @@
 package com.devapp.xgame.presentation.screen.main.ghibli
 
+import android.app.AlertDialog
 import android.os.Bundle
-import androidx.fragment.app.Fragment
-import android.view.LayoutInflater
-import android.view.View
-import android.view.ViewGroup
+import android.widget.Toast
+import androidx.lifecycle.lifecycleScope
+import androidx.recyclerview.widget.LinearLayoutManager
 import com.devapp.xgame.R
+import com.devapp.xgame.base.BaseFragment
+import com.devapp.xgame.common.setSingleClick
+import com.devapp.xgame.databinding.FragmentCollectionBinding
+import com.devapp.xgame.presentation.screen.main.ghibli.adapter.CollectionAdapter
+import com.devapp.xgame.presentation.screen.main.ghibli.data.AppDatabase
+import com.devapp.xgame.presentation.screen.main.ghibli.data.ImageEntity
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import java.io.File
 
-// TODO: Rename parameter arguments, choose names that match
-// the fragment initialization parameters, e.g. ARG_ITEM_NUMBER
-private const val ARG_PARAM1 = "param1"
-private const val ARG_PARAM2 = "param2"
+class CollectionFragment : BaseFragment<FragmentCollectionBinding>(FragmentCollectionBinding::inflate) {
+    private lateinit var adapter: CollectionAdapter
 
-/**
- * A simple [Fragment] subclass.
- * Use the [CollectionFragment.newInstance] factory method to
- * create an instance of this fragment.
- */
-class CollectionFragment : Fragment() {
-    // TODO: Rename and change types of parameters
-    private var param1: String? = null
-    private var param2: String? = null
+    override fun FragmentCollectionBinding.initView() {
+        val db = AppDatabase.getInstance(requireContext())
 
-    override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
-        arguments?.let {
-            param1 = it.getString(ARG_PARAM1)
-            param2 = it.getString(ARG_PARAM2)
+        lifecycleScope.launch {
+            val images = withContext(Dispatchers.IO) { db.imageDao().getAll() }
+
+            adapter = CollectionAdapter(
+                items = images.toMutableList(),
+                onDeleteClick = { imageEntity, position ->
+                    showDeleteDialog(imageEntity, position)
+                },
+                onItemClick = { imageEntity ->
+                    val bundle = Bundle().apply {
+                        putString("image_path", imageEntity.filePath)
+                    }
+                    navController.navigate(R.id.imagePreviewFragment, bundle)
+                }
+            )
+
+            recyclerView.layoutManager = LinearLayoutManager(requireContext())
+            recyclerView.adapter = adapter
         }
     }
 
-    override fun onCreateView(
-        inflater: LayoutInflater, container: ViewGroup?,
-        savedInstanceState: Bundle?
-    ): View? {
-        // Inflate the layout for this fragment
-        return inflater.inflate(R.layout.fragment_collection, container, false)
+    override fun FragmentCollectionBinding.initListener() {
+        icGhibliSetting.setSingleClick {
+            navigateTo(R.id.settingFragment)
+        }
+        banner.setSingleClick {
+            navigateTo(R.id.homeFragment)
+        }
     }
 
-    companion object {
-        /**
-         * Use this factory method to create a new instance of
-         * this fragment using the provided parameters.
-         *
-         * @param param1 Parameter 1.
-         * @param param2 Parameter 2.
-         * @return A new instance of fragment CollectionFragment.
-         */
-        // TODO: Rename and change types and number of parameters
-        @JvmStatic
-        fun newInstance(param1: String, param2: String) =
-            CollectionFragment().apply {
-                arguments = Bundle().apply {
-                    putString(ARG_PARAM1, param1)
-                    putString(ARG_PARAM2, param2)
+    override fun initObserver() {}
+
+    private fun showDeleteDialog(image: ImageEntity, position: Int) {
+        AlertDialog.Builder(requireContext())
+            .setTitle("Xoá ảnh")
+            .setMessage("Bạn có chắc muốn xoá ảnh này?")
+            .setPositiveButton("Xoá") { _, _ ->
+                lifecycleScope.launch {
+                    AppDatabase.getInstance(requireContext())
+                        .imageDao()
+                        .deleteById(image.id)
+
+                    File(image.filePath).delete()
+
+                    withContext(Dispatchers.Main) {
+                        adapter.removeItem(position)
+                        Toast.makeText(requireContext(), "Đã xoá ảnh", Toast.LENGTH_SHORT).show()
+                    }
                 }
             }
+            .setNegativeButton("Huỷ", null)
+            .show()
     }
 }

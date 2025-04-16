@@ -91,4 +91,12 @@
     <color name="color_492BA5">#492BA5</color>
     <color name="color_1A1A1A">#1A1A1A</color>
     <color name="color_9C5AE2">#9C5AE2</color>
+
+    <color name="color_ghibli_unselect">#A8A8A8</color>
+    <array name="gradient_colors">
+        <item>#D946EF</item>
+        <item>#A561F9</item>
+        <item>#3B82F6</item>
+    </array>
+
 </resources>

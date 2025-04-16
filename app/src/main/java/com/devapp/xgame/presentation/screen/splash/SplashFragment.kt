@@ -75,11 +75,11 @@ class SplashFragment : BaseFragment<FragmentSplashBinding>(FragmentSplashBinding
                                 }"
                             )
                         }
-                        ADSManager.instance.showSpaceAdsCircle(
-                            activity, binding.viewBanner, Placement.ADS_SPACE_SPLASH.txt
-                        ) { adState ->
-                            initAds()
-                        }
+//                        ADSManager.instance.showSpaceAdsCircle(
+//                            activity, binding.viewBanner, Placement.ADS_SPACE_SPLASH.txt
+//                        ) { adState ->
+//                            initAds()
+//                        }
                     }
                 }
             }
