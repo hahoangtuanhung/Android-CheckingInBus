@@ -56,25 +56,6 @@ object GeminiManager {
                 ?.inlineData?.data
 
             return generatedBase64 ?: throw Exception("No image in response")
-
-            // debug no img in response
-//            val candidate = body?.candidates?.firstOrNull()
-//            if (candidate == null) {
-//                throw Exception("No candidate found in response")
-//            }
-//
-//            val parts = candidate.content.parts
-//            if (parts.isEmpty()) {
-//                throw Exception("No parts in candidate content")
-//            }
-//
-//            val imagePart = parts.firstOrNull { it.inlineData != null }
-//            if (imagePart?.inlineData?.data == null) {
-//                throw Exception("No inline image data found in parts")
-//            }
-//
-//            val generatedBase64 = imagePart.inlineData.data
-//            return generatedBase64
         } else {
             throw Exception("Gemini API failed: ${response.code()}")
         }

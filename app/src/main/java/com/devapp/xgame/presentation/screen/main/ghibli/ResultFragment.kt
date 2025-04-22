@@ -3,18 +3,12 @@ package com.devapp.xgame.presentation.screen.main.ghibli
 import android.content.ContentValues
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
-import android.graphics.drawable.Drawable
 import android.os.Environment
 import android.provider.MediaStore
 import android.util.Base64
 import android.util.Log
-import android.view.MotionEvent
-import android.widget.FrameLayout
 import android.widget.Toast
 import androidx.lifecycle.lifecycleScope
-import com.bumptech.glide.Glide
-import com.bumptech.glide.request.target.CustomTarget
-import com.bumptech.glide.request.transition.Transition
 import com.devapp.xgame.R
 import com.devapp.xgame.base.BaseFragment
 import com.devapp.xgame.common.hide
@@ -26,13 +20,11 @@ import com.devapp.xgame.presentation.screen.main.ghibli.data.ImageEntity
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import java.io.ByteArrayOutputStream
 import java.io.File
 import java.io.FileOutputStream
 
 class ResultFragment : BaseFragment<FragmentResultBinding>(FragmentResultBinding::inflate) {
 
-    private var imageUrl: String? = null
     private var savedBitmap: Bitmap? = null
     private var isSucess = true
 
@@ -133,23 +125,6 @@ class ResultFragment : BaseFragment<FragmentResultBinding>(FragmentResultBinding
 
     override fun initObserver() {}
 
-    private fun saveImageToStorageAndDatabase(url: String) {
-        Glide.with(requireContext()).asBitmap().load(url).into(object : CustomTarget<Bitmap>() {
-                override fun onResourceReady(resource: Bitmap, transition: Transition<in Bitmap>?) {
-                    lifecycleScope.launch {
-                        val filePath = saveBitmapToExternalStorage(resource)
-                        if (filePath != null) {
-                            saveToRoomDatabase(filePath)
-                            Toast.makeText(requireContext(), "Image saved!", Toast.LENGTH_SHORT)
-                                .show()
-                        }
-                    }
-                }
-
-                override fun onLoadCleared(placeholder: Drawable?) {}
-            })
-    }
-
     private suspend fun saveBitmapToExternalStorage(bitmap: Bitmap): String? {
         return withContext(Dispatchers.IO) {
             try {
@@ -209,17 +184,6 @@ class ResultFragment : BaseFragment<FragmentResultBinding>(FragmentResultBinding
         lifecycleScope.launch(Dispatchers.IO) {
             db.imageDao().insert(entity)
         }
-    }
-
-    private fun saveBitmapToStorageAndDatabase(bitmap: Bitmap) {
-        val filename = "ghibli_image_${System.currentTimeMillis()}.png"
-        val outputStream = ByteArrayOutputStream()
-        bitmap.compress(Bitmap.CompressFormat.PNG, 100, outputStream)
-        val byteArray = outputStream.toByteArray()
-        requireContext().openFileOutput(filename, android.content.Context.MODE_PRIVATE).use {
-            it.write(byteArray)
-        }
-        Toast.makeText(requireContext(), "Image saved successfully", Toast.LENGTH_SHORT).show()
     }
 }
 

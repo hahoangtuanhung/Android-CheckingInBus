@@ -26,7 +26,16 @@ class GenerateTextFragment :
     private var selectedImageUri: Uri? = null
     private var genDone = false
     private var resultImageBase64: String? = null
-
+    private val promptSuggestions = listOf(
+        "A flying castle in a sea of clouds",
+        "A cozy forest village during sunset",
+        "A giant cat bus in a magical city",
+        "A peaceful tea house by a waterfall",
+        "A futuristic train through a cherry blossom field",
+        "A Ghibli-style floating island above the ocean",
+        "A small girl and a spirit dragon flying together",
+        "A magical bakery in the woods at night"
+    )
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -116,6 +125,11 @@ class GenerateTextFragment :
         icGhibliBack.setSingleClick {
             navController.popBackStack()
         }
+        binding.icRandom.setSingleClick {
+            val randomPrompt = promptSuggestions.random()
+            binding.edt.setText(randomPrompt)
+            binding.edt.setSelection(randomPrompt.length)
+        }
     }
 
     override fun initObserver() {}
@@ -193,24 +207,25 @@ class GenerateTextFragment :
 
     // Call API Image To Image
     private fun genImgToImg() {
-        val uri = selectedImageUri
-        val prompt = binding.edt.text.toString().trim()
-
-        if (uri == null) {
-            showToast("Vui lòng chọn ảnh trước.")
-            return
-        }
-
-        if (prompt.isEmpty()) {
-            showToast("Vui lòng nhập mô tả.")
-            return
-        }
-
         lifecycleScope.launch {
             try {
+                val uri = selectedImageUri
+                val prompt = binding.edt.text.toString().trim()
+
+                if (uri == null) {
+                    showToast("Vui lòng chọn ảnh trước.")
+                    return@launch
+                }
+
+                if (prompt.isEmpty()) {
+                    showToast("Vui lòng nhập mô tả.")
+                    return@launch
+                }
                 resultImageBase64 =
-                    GeminiManager.generateTextToImageBase64(requireContext(), prompt)
+                    GeminiManager.generateImageBase64(requireContext(),uri , prompt)
+                sharedViewModel.setIsSuccess(true)
             } catch (e: Exception) {
+                sharedViewModel.setIsSuccess(false)
                 e.printStackTrace()
                 showToast("Lỗi khi tạo ảnh: ${e.message}")
                 resultImageBase64 = null
