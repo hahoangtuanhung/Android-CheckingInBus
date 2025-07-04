@@ -7,14 +7,44 @@ import com.devapp.xgame.base.BaseFragment
 import com.devapp.xgame.common.setSingleClick
 import com.devapp.xgame.databinding.FragmentHomeBinding
 import com.devapp.xgame.presentation.screen.main.ghibli.adapter.HomePagerAdapter
+import com.devapp.xgame.utils.iaa.ADSManager
+import com.devapp.xgame.utils.iaa.utils.AdState
+import com.devapp.xgame.utils.iaa.utils.Placement
 
 class HomeFragment : BaseFragment<FragmentHomeBinding>(FragmentHomeBinding::inflate) {
     override fun FragmentHomeBinding.initView() {
+        // Load banner ads
+        ADSManager.instance.loadSpaceAdsCircle(requireContext(), Placement.ADS_BN_HOME.txt) { success ->
+            if (success) {
+                // Show banner ads when loaded successfully
+                showBannerAds()
+            }
+        }
+    }
 
+    private fun showBannerAds() {
+        activity?.let { activity ->
+            ADSManager.instance.showSpaceAdsCircle(
+                activity,
+                binding.bannerContainer,
+                Placement.ADS_BN_HOME.txt
+            ) { adState ->
+                when (adState) {
+                    AdState.AD_SHOW -> {
+                        binding.bannerContainer.visibility = android.view.View.VISIBLE
+                    }
+                    AdState.AD_SHOW_FAIL -> {
+                        binding.bannerContainer.visibility = android.view.View.GONE
+                    }
+                    AdState.AD_CLOSE -> {
+                        binding.bannerContainer.visibility = android.view.View.GONE
+                    }
+                }
+            }
+        }
     }
 
     override fun FragmentHomeBinding.initListener() {
-
         binding.viewPager.adapter = HomePagerAdapter(this@HomeFragment)
         binding.viewPager.isUserInputEnabled = true
         binding.viewPager.registerOnPageChangeCallback(object : ViewPager2.OnPageChangeCallback() {
@@ -47,8 +77,7 @@ class HomeFragment : BaseFragment<FragmentHomeBinding>(FragmentHomeBinding::infl
 
                     binding.icCollection.setImageResource(R.drawable.ic_ghibli_collection)
                     binding.tvCollection.setTextColor(ContextCompat.getColor(requireContext(), R.color.color_ghibli_unselect))
-
-                }else{
+                } else {
                     binding.icCollection.setImageResource(R.drawable.ic_ghibli_collection_select)
                     binding.tvCollection.setTextColor(ContextCompat.getColor(requireContext(), R.color.white))
 
@@ -60,10 +89,15 @@ class HomeFragment : BaseFragment<FragmentHomeBinding>(FragmentHomeBinding::infl
                 }
             }
         })
-
     }
 
     override fun initObserver() {
+    }
+
+    override fun onResume() {
+        super.onResume()
+        // Reload banner ads when fragment resumes
+        showBannerAds()
     }
 }
 

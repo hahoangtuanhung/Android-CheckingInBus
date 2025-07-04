@@ -8,18 +8,22 @@ import android.provider.MediaStore
 import android.util.Log
 import androidx.activity.OnBackPressedCallback
 import androidx.fragment.app.activityViewModels
+import androidx.navigation.fragment.findNavController
 import androidx.recyclerview.widget.GridLayoutManager
 import com.devapp.xgame.R
 import com.devapp.xgame.base.BaseFragment
 import com.devapp.xgame.common.setSingleClick
 import com.devapp.xgame.databinding.FragmentGalleryBinding
+import com.devapp.xgame.presentation.screen.dialog.LoadingDialog.Companion.dismiss
 import com.devapp.xgame.presentation.screen.main.ghibli.adapter.GalleryAdapter
+import kotlin.getValue
 
 class GalleryFragment : BaseFragment<FragmentGalleryBinding>(FragmentGalleryBinding::inflate) {
     private val imageUris = mutableListOf<Uri>()
     private lateinit var adapter: GalleryAdapter
     private var yourStyle: String? = null
     private val sharedViewModel: SharedGhibliViewModel by activityViewModels()
+
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -32,11 +36,9 @@ class GalleryFragment : BaseFragment<FragmentGalleryBinding>(FragmentGalleryBind
                 putString("YOUR_STYLE", yourStyle)
                 putString("SELECTED_IMAGE", selectedImageUri.toString())
             }
-            if (sharedViewModel.style.value=="ImageToImage"||sharedViewModel.style.value=="TextToImage") {
-                navController.navigate(R.id.generateTextFragment, bundle)
-            } else {
-                navController.navigate(R.id.generateFragment, bundle)
-            }
+            if (sharedViewModel.style.value=="ImageToImage"||sharedViewModel.style.value=="TextToImage") {navController.navigate(R.id.generateTextFragment, bundle)}
+            else{
+            navController.navigate(R.id.generateFragment, bundle)}
         }
 
         recyclerView.layoutManager = GridLayoutManager(requireContext(), 3)
@@ -45,28 +47,20 @@ class GalleryFragment : BaseFragment<FragmentGalleryBinding>(FragmentGalleryBind
     }
 
     override fun FragmentGalleryBinding.initListener() {
-        // Handle system back button
         requireActivity().onBackPressedDispatcher.addCallback(
             viewLifecycleOwner,
             object : OnBackPressedCallback(true) {
                 override fun handleOnBackPressed() {
-                    navigateBack()
+                    // Vô hiệu callback này trước khi gọi để tránh loop
+                    this.remove()
+                    findNavController().navigateUp()
                 }
             }
         )
 
-        // Handle back button in UI
         icBack.setSingleClick {
-            navigateBack()
+            findNavController().navigateUp()
         }
-    }
-
-    private fun navigateBack() {
-        val bundle = Bundle().apply {
-            putString("CATEGORY", sharedViewModel.category.value)
-        }
-        navController.navigateUp()
-        navController.navigateUp()
     }
 
     override fun initObserver() {}
